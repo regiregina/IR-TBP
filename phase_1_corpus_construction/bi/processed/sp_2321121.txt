@@ -1,0 +1,99 @@
+Sumber Data
+​Departemen Komunikasi​
+8/17/2021 3:00 PM
+BI Luncurkan Standar Nasional Open API Pembayaran dan Uji Coba Interkoneksi QRIS & Thai QR Payment
+Siaran Pers
+Page Image
+Page Content
+​
+No.23/211/DKom
+Bank Indonesia (BI) meluncurkan Standar Nasional Open API
+1
+Pembayaran (SNAP) serta uji coba
+sandbox
+Standar Nasional QR Code pembayaran Indonesia (QRIS) dengan Thailand (
+Thai QR Payment
+). Kegiatan peluncuran dilaksanakan secara virtual bertepatan dengan HUT Kemerdekaan RI, pada hari ini (17/8) dengan mengangkat tema “Mengakselerasi Ekonomi dan Keuangan Digital Bagi Pertumbuhan dan Percepatan Ekonomi Negeri".  SNAP merupakan standar nasional yang ditetapkan BI atas seperangkat protokol dan instruksi yang memfasilitasi interkoneksi antaraplikasi secara terbuka dalam pemrosesan transaksi pembayaran. Penetapan SNAP bertujuan menciptakan industri sistem pembayaran yang sehat, kompetitif, dan inovatif sehingga dapat menyediakan layanan sistem pembayaran kepada masyarakat yang efisien, aman dan andal. Penyusunan SNAP dilakukan oleh Asosiasi Sistem Pembayaran Indonesia (ASPI) dengan membentuk
+Working Group
+(WG) Nasional. Sementara itu, pengembangan QRIS Antarnegara dengan Thailand diharapkan dapat menjadi tonggak baru dalam memfasilitasi aktivitas masyarakat kedua negara,  khususnya bagi wisatawan kedua negara.
+Gubernur BI, Perry Warjiyo, menyampaikan insiatif yang dilakukan BI merupakan bentuk sinergi inovasi digitalisasi untuk kemajuan negeri, sebagai hadiah untuk peringatan kemerdekaan RI. “Kita sedang menorehkan sejarah, tidak hanya untuk masa sekarang, juga untuk masa yang akan datang. Semoga sinergi inovasi bagi negeri ini semakin nyata untuk mengisi kemerdekaan Republik Indonesia serta memajukan perekonomian Indonesia," ungkap Gubernur Perry. Kartika Wirjoatmodjo, Ketua Umum Perhimpunan Bank Nasional (Perbanas), dalam kesempatan yang sama menyampaikan penerapan standar nasional dalam digitalisasi sistem pembayaran dapat mendorong optimalisasi inovasi layanan perbankan sekaligus mendorong percepatan pemulihan ekonomi nasional. Ketua Asosiasi Sistem Pembayaran Indonesia (ASPI), Santoso Liem, menyampaikan kedua inisiatif yang dilakukan BI menjadi sarana reformasi lanskap digitalisasi untuk Indonesia Tangguh, Indonesia Maju. Ketua Asosiasi FinTech Indonesia (Aftech), Pandu Patria Sjahrir, turut menyampaikan komitmen Aftech untuk terus mendukung inisiatif BI sebagai implementasi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2025.
+Implementasi SNAP merupakan salah satu tahapan penting dalam rangka mengakselerasi
+open banking
+di area sistem pembayaran. Inisiatif ini merupakan tindak lanjut dari visi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2025 untuk terus mendorong akselerasi digitalisasi ekonomi dan keuangan nasional antara lain melalui inisiatif
+open banking
+. Penerapan standar ini diharapkan dapat menciptakan integrasi, interkoneksi, interoperabilitas antar penyelenggara API sehingga mendorong efisiensi sistem pembayaran. Sejalan dengan praktik di beberapa negara, standardisasi Open
+API Pembayaran diharapkan akan mengurangi fragmentasi industri serta mendorong akselerasi digitalisasi ekonomi dan keuangan di Indonesia. Penyusunan SNAP didahului dengan penerbitan
+Consultative Paper
+Standar Open API Pembayaran oleh Bank Indonesia pada triwulan I 2020.
+Terwujudnya interoperabilitas dan interkoneksi Standar Nasional QR Code Indonesia (QRIS) dan Thailand (Thai
+QR Payment
+) merupakan kolaborasi dan sinergi antara BI, Bank of Thailand, ASPI, lembaga
+switching
+kedua negara, Bank
+Appointed Cross Currency Dealers
+(ACCD) dan Penyedia Jasa Pembayaran. Interkoneksi
+switching to switching
+dibangun antar
+switching
+kedua negara yaitu Rintis, Artajasa, Jalin dan Alto dari Indonesia dengan  National ITMX (NITMX) dari Thailand. Adapun penyelesaian transaksi dilakukan dengan menggunakan mata uang lokal antar kedua negara (
+Local Currency Settlement
+/LCS) melalui Bank ACCD Indonesia yaitu BCA, BNI, BRI dan Bank ACCD Thailand yaitu Bangkok Bank (BBL), Bank of Ayudhya (Krungsri), CIMB Thai Bank (CIMBT). Fase komersial penuh QR Antarnegara dengan Thailand akan dilakukan pada kuartal pertama tahun 2022.
+Jakarta, 17 Agustus 2021
+Kepala Departemen Komunikasi
+Erwin Haryono
+Direktur Eksekutif
+Informasi tentang Bank Indonesia
+Telp. 021-131, Email : bicara@bi.go.id
+1
+Open Application Programming Interface
+: API yang digunakan secara terbuka yang akses keterhubungannya diberikan berdasarkan perjanjian kerja sama antara penyedia layanan dan pengguna layanan dalam pemrosesan transaksi pembayaran.
+Lampiran
+Attachments
+Lampiran 1
+​
+Tanya Jawab Penerbitan Standar Nasional Open API Pembayaran (SNAP).pdf
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+8/17/2021 3:34 PM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

@@ -1,0 +1,301 @@
+Sumber Data
+Departemen Komunikasi​
+12/7/2023 5:00 PM
+Kegiatan Operasional Bank Indonesia Jelang Hari Raya Natal dan Akhir Tahun 2023
+Siaran Pers
+Page Image
+Page Content
+​​
+​
+No. 25/329
+/DKOM
+Sebagaimana pedoman Pemerintah terkait Hari Libur Nasional dan Cuti Bersama 2023 dalam SKB 3 Menteri[1] serta dalam rangka menyediakan infrastruktur bagi pelayanan transaksi perbankan untuk pelaksanaan penerimaan dan pengeluaran negara pada akhir tahun Anggaran 2023, pemenuhan kebutuhan transaksi masyarakat dan dunia usaha, jelang Hari Raya Natal dan akhir tahun 2023, BI menetapkan kegiatan operasional sebagai berikut:
+Kegiatan operasional Sistem Bank Indonesia
+Real Time Gross Settlement
+(BI-RTGS), Bank Indonesia
+Scripless Securities Settlement System
+(BI-SSSS), Bank Indonesia
+Electronic Trading Platform
+(BI-ETP), dan Sistem Kliring Nasional Bank Indonesia (SKNBI) dalam rangka Tutup Buku Anggaran Bank Indonesia dan Pemerintah tahun 2023 sebagai berikut:
+Tanggal 19 s.d 28 Desember 2023 diperpanjang selama 1 jam.
+Tanggal 29 Desember 2023 diperpanjang selama 5,5 jam.
+​​Dengan perpanjangan dimaksud, maka jam operasional BI-RTGS, BI-SSSS, BI-ETP, dan SKNBI pada 19 s.d. 29 Desember 2023 menjadi sebagai berikut (dalam WIB):
+Jam Operasional Sistem BI-RTGS, BI-SSSS, dan BI-ETP
+No.​
+Jam Operasional
+Saat Ini
+19 s.d 28
+Des 2023
+29 Des 2023
+​​Perpanjangan​ Jam Operasional Desember 2023
+​ ​
+1 Jam
+5,5 Jam
+1
+Buka Layanan
+06.30
+06.30
+06.30
+2
+Transaksi antar Peserta
+(Nasabah/TSA/ Penerimaan Negara)
+s.d. 16.30
+s.d. 17.30
+s.d 22.00
+3
+Cut-Off Warning
+BI-RTGS, BI-SSSS, BI-ETP
+17.00
+18.00
+22.30
+4
+Pre Cut-Off
+BI-RTGS dan BI-SSSS
+18.00
+19.00
+23.00
+5
+Cut-Off
+BI-ETP
+18.00
+19.00
+23.00
+6
+Cut Off
+BI-SSSS
+18.30
+19.30
+23.30
+7
+Cut-Off
+Sistem BI-RTGS
+19.00
+20.00
+23.30
+Jam Operasional SKNBI
+Jam Operasional SKNBI​​
+Saat Ini
+19 s.d 28
+Des 2023
+29 Des 2023
+Perpanjangan Jam Operasi​onal Des 2023
+​​
+1 Jam
+5,5 Jam
+Setelmen Layanan Transfer Dana dan Pembayaran Reguler
+9 kali
+(08.00 s.d 16.45)
+9 kali
+(08.00 s.d 17.45)
+9 kali
+(08.00 s.d 22.15)
+Pengiriman DKE
+16.30
+17.30
+22.00
+Setelmen Kliring Warkat Debit
+4 zona
+(12.00 s.d 15.30)
+Tetap
+Tetap
+Setelmen Pengembalian Prefund Kredit
+17.00
+18.00
+22.30
+Setelmen Layanan Penagihan Reguler
+16.00
+Tetap
+Tetap
+Setelmen Pengembalian Prefund Debit
+16.30
+Tetap
+Tetap
+Mulai tanggal
+02 Januari 2024
+, layanan transaksi melalui Sistem BI-RTGS, BI-SSSS, BI-ETP, dan SKNBI kembali diadakan sesuai jadwal operasional yang berlaku.
+Layanan Kas
+No.
+Kegiata​n
+Tanggal
+Keterangan
+1​
+Penyetoran/Penarikan untuk perbankan
+Batas akhir tgl 27 Desember 2023
+-
+2
+Penukaran uang rusak, cacat dan lusuh serta uang yang dicabut dan ditarik dari peredaran
+Batas akhir tgl 14 Desember 2023
+Setiap Hari Kamis Pukul 08.00 - 11.30 WIB
+3
+Penjualan URK (Uang Rupiah Khusus)/
+uncut notes
+Batas akhir tgl 11 Desember 2023
+-
+4
+Layanan Klarifikasi Uang rupiah yang diragukan keasliannya
+Batas akhir tgl 14 Desember 2023
+Setiap hari Selasa dan Kamis Pukul 08.00 - 11.30 WIB
+5
+Layanan Kas keliling
+Batas akhir Tgl 13 Desember 2023
+-
+Tanggal 28 s.d. 30 Desember 2023 seluruh kegiatan layanan kas tidak beroperasi. Layanan kas akan dibuka kembali Selasa, 2 Januari 2024.​
+Transaksi Operasi Moneter Rupiah dan Valas
+Transaksi Operasi Moneter Rupiah
+No.​
+Instrumen
+Semula
+Menjadi
+K​eterangan
+1
+Term Repo Konvensional
+10.00-10.30 WIB
+​​​​​​​​Tetap
+​
+​
+​ ​ ​ ​ ​ ​ ​ ​
+​​​Sesuai jadwal OPT Reguler yang ​diumumkan
+​
+​ ​ ​
+2
+PaSBI
+10.00-10.30 WIB
+3
+Reverse Repo Surat Berharga Negara (RR SBN)
+13.30-14.00 WIB
+4
+SRBI
+13.30-14.00 WIB
+5
+Sukuk Bank Indonesia
+15.00-15.30 WIB
+6
+Fine Tune
+(
+Term Deposit
+dan Repo)
+09.00-16.00 WIB
+Dapat setiap hari
+​
+7
+Jual/Beli SBN di pasar sekunder
+09.00-16.00 WIB
+8
+Deposit Facility
+(DF)/Fasilitas Simpanan Bank Indonesia Syariah (FASBIS)
+16.00-17.30 WIB
+​​Setiap hari​
+​ ​
+9
+Lending Facility
+(LF)/FLisBI
+16.00-18.00 WIB
+10
+Early Redemption TD
+15.00-17.00 WIB
+Transaksi Operasi Moneter Valas
+No.​​​
+Instrumen
+Semula
+Menjadi
+Keterangan
+1
+Transaksi Jual Beli Valas
+09.00 – 15.00 WIB
+​​​​​​​​​
+​Teta​p
+​ ​ ​ ​ ​ ​ ​ ​ ​ ​
+​​​​​​​​​
+Sesuai jadwal OPT Valas yang diumumkan
+​ ​ ​ ​ ​ ​ ​ ​ ​ ​​
+2
+Transaksi Rollover Domestic Non- Deliverable Forward
+09.40 – 09.45 WIB
+3
+Lelang Domestic Non-Deliverable Forward siang
+14.25 – 14.30 WIB
+4
+Term Deposit (TD) Valas Konvensional non Overnight (O/N)
+10.00 – 11.00 WIB
+5
+TD Valas Syariah
+10.00 – 11.00 WIB
+6
+TD Valas Overnight (O/N)
+14.00 – 15.00 WIB
+7
+TD Valas Jangka Pendek (2D-6D)
+14.00 – 15.00 WIB
+8
+Foreign Exchange (FX) Swap
+10.00 – 11.00 WIB
+9
+Swap Hedging
+14.00 – 15.00 WIB
+10
+Sekuritas Valas Bank Indonesia (SVBI)
+14.00 – 15.00 WIB
+11
+Sukuk Valas Bank Indonesia (SUVBI)
+14.00 – 15.00 WIB
+Kegiatan Operasional
+Jakarta Interbank Offered Rate
+(JIBOR) dan
+Indonesia Overnight Index Average
+(IndONIA)
+Publikasi JIBOR dan IndONIA serta JISDOR dan Kurs Acuan Non USD/IDR tidak ada perubahan jadwal dan dipublikasikan setiap hari kerja;
+Penyampaian kuotasi JIBOR oleh bank kontributor dilakukan setiap hari kerja;
+Selanjutnya, pelaksanaan kegiatan operasional perbankan menjadi pertimbangan dan kewenangan masing-masing Bank.
+Jakarta, 7 Desember 2023​
+Narahubung
+Kepala Departemen Komunikasi
+Erwin Haryono
+Direktur Eksekutif​
+[1]
+SKB 3 Menteri Nomor 624 Tahun 2023, Nomor 2 Tahun 2023, Nomor 2 Tahun 2023 tentang Perubahan Kedua Atas Keputusan Bersama Menteri Agama, Menteri Ketenagakerjaan, dan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi Nomor 1066 Tahun 2023​, Nomor 3 Tahun 2023, Nomor 3 Tahun 2023, Tentang Hari Libur Nasional dan Cuti Bersama Tahun 2023
+Lampiran
+Attachments
+Lampiran 1
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+​
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB​​​​
+​
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+12/11/2023 9:01 AM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

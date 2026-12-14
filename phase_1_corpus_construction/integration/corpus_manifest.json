@@ -1,0 +1,61 @@
+{
+  "corpus_version": "corpus-v1",
+  "created": "2026-12-13",
+  "docs": 2706,
+  "docs_by_source": {
+    "bi.go.id": 2399,
+    "wikipedia_id": 307
+  },
+  "passages": 11885,
+  "bi_docs_by_year": {
+    "2016": 108,
+    "2017": 106,
+    "2018": 103,
+    "2019": 99,
+    "2020": 104,
+    "2021": 343,
+    "2022": 349,
+    "2023": 346,
+    "2024": 278,
+    "2025": 310,
+    "2026": 253
+  },
+  "rdg_decisions": 133,
+  "rdg_by_year": {
+    "2016": 12,
+    "2017": 12,
+    "2018": 13,
+    "2019": 12,
+    "2020": 12,
+    "2021": 12,
+    "2022": 12,
+    "2023": 12,
+    "2024": 12,
+    "2025": 12,
+    "2026": 12
+  },
+  "policy_rate_src": {
+    "title": 124,
+    "text": 9
+  },
+  "config": {
+    "passage_target_chars": 1400,
+    "passage_max_chars": 1800,
+    "minhash": {
+      "shingle_words": 5,
+      "perm": 128,
+      "jaccard": 0.8
+    }
+  },
+  "sha256": {
+    "source_register.csv": "4fd44e4ec5ec1eea37b85a38c362f56abede89687f4da19963d9aef0844f2ceb",
+    "passages_v1.csv": "e71b2445c6527d6d110950070240117c7feaf52b2aac947698931ac7fb26ac72",
+    "minhash_duplicate_pairs_final.csv": "01fbfa11118dbaa3646694010b7f64890d3fc273d3b271c4800fcfb3edccc501",
+    "wiki_passages.jsonl": "cd3208f6aeeac49aa67cd33db40c2cd78a2d9f338a041dc4e54aa41a0b6a79d4",
+    "wiki_docs.jsonl": "fd62d02a67c22d49a01bbfc9d1821eb08fffbe18cbb2400e72a4479bf1a4e6e8"
+  },
+  "sha256_original": {
+    "source_register.csv": "317c97f08a822aa53e0e9c2508da75591183173eed26b0629999d9fee1c86943"
+  },
+  "register_paths": "relative"
+}

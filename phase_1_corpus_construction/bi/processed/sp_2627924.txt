@@ -1,0 +1,148 @@
+Sumber Data
+​
+​​​​
+​
+​
+​​​​​​​​​​​Departemen Komunikasi​​​​​​​​​
+​
+​
+​
+​
+​
+​
+​
+​
+​
+​
+12/21/2024 10:00 AM
+Bank Indonesia Sediakan Tiga Layanan Baru BI-FAST
+Siaran Pers
+Press Releases
+Page Image
+Page Content
+No.26/279/DKom
+Bank Indonesia (BI) menyediakan 3 layanan baru pada BI-FAST yang merupakan tahapan pengembangan BI-FAST Fase I Tahap 2 (21/12), setelah implementasi Tahap 1 sebelumnya pada 21 Desember 2021 dengan layanan Transfer Kredit Individual. Ketiga layanan baru tersebut yakni layanan transfer secara kolektif (
+bulk transfer
+), pembayaran atas dasar permintaan (
+request for payment
+), dan transfer debit secara langsung (
+direct debit
+), sudah dapat digunakan mulai hari ini, bertepatan dengan ulang tahun BI-FAST ke-3. Perluasan layanan ini merupakan salah satu implementasi visi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2030 untuk menciptakan ekosistem sistem pembayaran ritel serta mendukung ekonomi-keuangan digital yang
+integrated
+,
+interoperable,
+dan
+interconnected
+(3i). Penyediaan layanan baru ini merupakan kerjasama BI bersama  industri Sistem Pembayaran dalam mendorong inklusi keuangan dan menciptakan infrastruktur SP ritel yang lebih efisien, memenuhi kebutuhan masyarakat dan dunia usaha dalam bertransaksi, serta mewujudkan terciptanya layanan sistem pembayaran yang cepat, mudah, murah, aman, dan andal (CEMUMUAH).
+Secara lebih rinci, ketiga layanan baru BI-FAST yaitu:
+Pertama,
+layanan transfer secara kolektif
+(bulk transfer)
+merupakan solusi pengiriman dana dari satu pengirim ke banyak penerima sekaligus, paling sedikit 20 transaksi dalam satu instruksi
+bulk
+.
+Bulk transfer
+dapat digunakan untuk pembayaran gaji karyawan, pembayaran kepada vendor, dan pembayaran dividen. Layanan ini dirancang untuk mendukung efisiensi dalam pengelolaan transaksi dalam volume besar, baik bagi pelaku usaha maupun institusi lainnya.
+Kedua, layanan pembayaran atas dasar permintaan
+(request for payment)
+yakni layanan yang menawarkan kemudahan bagi penerima dana untuk mengirimkan permintaan pembayaran kepada pengirim dana.
+Request for Payment
+dapat dimanfaatkan untuk berbagai kebutuhan seperti penagihan pembayaran
+invoice
+dan penagihan pembayaran perorangan.
+Ketiga, layanan transfer debit secara langsung
+(direct debit)
+, layanan ini menghadirkan kemudahan pembayaran tagihan rutin secara otomatis. Melalui layanan ini, nasabah dapat memberikan otorisasi pendebitan rekening secara langsung untuk pembayaran seperti pembayaran listrik dan air, cicilan
+leasing
+serta premi asuransi. Implementasi layanan BI-FAST Fase I Tahap 2 dilakukan secara bertahap sesuai kesiapan peserta BI-FAST (bank/non bank). Pada tahap awal layanan BI-FAST tersebut akan diimplementasikan oleh 9 peserta (
+lampiran)
+.
+Bank Indonesia menetapkan skema harga layanan BI-FAST Fase I Tahap 2 yang terdiri atas: (i) harga
+bulk transfer
+Rp16 per transaksi yang dibebankan kepada peserta pengirim, dan maksimal Rp2.100 per transaksi yang dibebankan oleh peserta pengirim kepada nasabah pengirim; (ii) harga
+request for payment
+Rp19 per transaksi yang dibebankan kepada peserta pengirim, dan maksimal Rp2.500 per transaksi yang dibebankan oleh peserta pengirim kepada nasabah pengirim; serta (iii) harga
+direct debit
+Rp19 per transaksi yang dibebankan kepada peserta penerima, dan maksimal Rp2.500 per transaksi yang dibebankan oleh peserta penerima kepada nasabah penerima.
+Bank Indonesia juga menetapkan batas maksimal nominal transaksi layanan BI-FAST Fase I Tahap 2, sebesar maksimal Rp250 juta per transaksi. Penetapan batas maksimal nominal transaksi BI-FAST tersebut mempertimbangkan prinsip kompetisi, keamanan, dan mitigasi risiko. Peserta dapat menetapkan batas maksimal nominal transaksi lebih rendah ke nasabahnya sesuai dengan
+risk appetite
+peserta.
+Penguatan layanan BI-FAST merupakan salah satu upaya Bank Indonesia untuk terus mendorong akselerasi digitalisasi ekonomi dan keuangan nasional melalui infrastruktur
+fast payment
+yang akan menjadi
+game changer
+untuk mengantisipasi perkembangan transaksi digital ke depan, termasuk dalam memfasilitasi transaksi lintas negara. Bank Indonesia mengajak seluruh pelaku industri sistem pembayaran, baik dari sektor perbankan maupun lembaga non-bank, untuk memanfaatkan layanan BI-FAST, untuk bersama mewujudkan sistem pembayaran yang inklusif, efisien, dan adaptif terhadap perkembangan teknologi.
+Jakarta, 21 Desember 2024
+Departemen Komunikasi
+Ramdan Denny Prakoso
+Direktur Eksekutif
+Lampiran
+Attachments
+Lampiran 1
+​​
+Peserta Layanan BI-FAST Fase I Tahap 2.pdf
+Lampiran 2
+​​
+Tanya Jawab​ Lay​anan BI-FAST Fase I ​Tahap 2.pdf
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+​
+​
+​
+​
+​
+​
+​
+​
+​
+​
+​
+​
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB​
+​
+​
+​​​
+​
+​
+​
+​
+​
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+12/21/2024 1:57 PM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

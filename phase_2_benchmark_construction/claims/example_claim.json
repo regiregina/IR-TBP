@@ -1,0 +1,16 @@
+{
+  "claim_id": "te-0001",
+  "claim_text": "Pada Januari 2024, BI 7-Day Reverse Repo Rate berada di level 6,00%.",
+  "as_of": "2024-01-31",
+  "label": "SUPPORTED",
+  "gold_atoms": [{"subject": "BI 7-Day Reverse Repo Rate", "predicate": "level", "object": "6.00", "time": "2024-01-31"}],
+  "topic": "moneter",
+  "slice": "easy",
+  "conflict_type": "none",
+  "event_id": "rdg_2024-01-17",
+  "nei_reason": "",
+  "author": "A",
+  "guideline_version": "v1",
+  "source_doc_ids": [],
+  "template": ""
+}

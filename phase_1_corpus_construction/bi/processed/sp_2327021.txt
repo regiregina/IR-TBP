@@ -1,0 +1,184 @@
+Sumber Data
+Departemen Komunikasi​
+10/22/2021 12:00 PM
+BI Segera Luncurkan BI-FAST pada Desember 2021
+Siaran Pers
+Page Image
+Page Content
+No.23/
+270
+/DKom
+Bank Indonesia (BI) segera meluncurkan BI-FAST pada Desember 2021, yang pada tahap awal difokuskan untuk layanan transfer kredit individual. BI-FAST dibangun untuk mendukung konsolidasi industri dan integrasi Ekonomi dan Keuangan Digital (EKD) nasional secara
+end-to-end
+, bersifat
+national driven
+sebagai wujud implementasi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2025, dan mendukung tercapainya sistem pembayaran yang cepat, murah, mudah, aman, dan andal (CEMUMUAH). Implementasi BI-FAST juga selaras dengan arah kebijakan Bank Indonesia ke depan, baik di sektor moneter, makroprudensial, serta sistem pembayaran dan pengelolaan uang Rupiah, untuk mendukung terciptanya ekosistem digital yang
+integrated
+,
+interoperable
+, dan
+interconnected
+(3i). Dalam mengimplementasikan BI-FAST, BI menetapkan kebijakan sebagai berikut:
+Kepesertaan BI-FAST terbuka bagi bank, Lembaga Selain Bank (LSB), dan pihak lain, sepanjang memenuhi kriteria umum dan khusus yang telah ditetapkan.
+Penetapan 22 calon Peserta
+Batch
+1  pada Desember 2021 dan 22 calon Peserta
+Batch
+2 pada Januari 2022.
+Penyediaan infrastruktur BI-FAST oleh Peserta dapat dilakukan secara: (i) independen, (ii) subindependen (afiliasi), atau (iii)
+sharing
+antar-Peserta/Pihak Ketiga, sesuai persyaratan yang berlaku.
+Penetapan batas maksimal nominal transaksi BI-FAST pada implementasi awal ditetapkan sebesar Rp250 juta per transaksi dan akan dievaluasi secara berkala.
+Penetapan skema harga BI-FAST dari BI ke Peserta ditetapkan Rp19 per transaksi dan dari Peserta ke nasabah ditetapkan maksimal Rp2.500 per transaksi, yang akan direviu secara berkala.
+Bank Indonesia terus memperkuat sinergi kebijakan dan implementasi BI-FAST dengan pelaku industri, dalam rangka mengintegrasikan EKD nasional dan mewujudkan terciptanya layanan sistem pembayaran yang CEMUMUAH, untuk mengakselerasi pemulihan ekonomi dan mendorong pertumbuhan, serta inklusi ekonomi dan keuangan.
+Arus digitalisasi ekonomi dan keuangan terjadi di hampir seluruh aspek kehidupan
+. Pola konsumsi bergeser menggunakan
+platform
+digital dan menuntut metode pembayaran yang serba
+mobile
+, cepat, mudah, murah, dan pada saat yang sama tetap aman. Meluasnya pandemi COVID-19 menciptakan tantangan baru namun juga membuka sejumlah peluang. Digitalisasi menjadi kunci untuk akselerasi pemulihan ekonomi nasional sekaligus mendorong pertumbuhan ekonomi lebih tinggi. Untuk menjawab tantangan digitalisasi di seluruh aspek kehidupan masyarakat, Bank Indonesia menerbitkan BSPI 2025.
+Dalam BSPI 2025, inovasi digital sistem pembayaran ritel diarahkan untuk mewujudkan layanan sistem pembayaran yang CEMUMUAH.
+BI-FAST akan menjadi
+backbone
+infrastruktur sistem pembayaran ritel masa depan, yang mengakselerasi pembayaran menggunakan berbagai instrumen dan kanal secara
+real time
+, aman, mudah, dan beroperasi 24/7. Pada tahap awal di Desember 2021, implementasi BI-FAST fokus pada layanan transfer kredit individual[1]. Selanjutnya, layanan BI-FAST akan diperluas secara bertahap mencakup layanan
+bulk credit
+,
+direct debit
+, dan
+request for payment
+[2]
+.
+Bank Indonesia menetapkan kebijakan kepesertaan BI-FAST.
+Kepesertaan BI-FAST terbuka bagi industri sistem pembayaran baik bank maupun LSB dan pihak lainnya, sepanjang memenuhi kriteria yang ditetapkan. Kriteria umum kepesertaan mencakup pemenuhan aspek kelembagaan, aspek kinerja keuangan, dan aspek kapabilitas sistem informasi. Terdapat pula adanya kriteria khusus 3C, yaitu
+Contribution
+(Kontribusi terhadap EKD),
+Capability
+(kemampuan permodalan dan likuiditas), dan
+Collaboration
+(dukungan terhadap kebijakan BI kedepan). Peserta juga harus memenuhi kriteria
+Champion in Readiness
+yang antara lain diukur dari kesiapan
+people, process, technology,
+serta kesiapan sebagai pengelola dana.
+Berdasarkan penilaian terhadap kriteria kepesertaan, komitmen, dan kesiapan calon
+P
+eserta, termasuk pemenuhan aspek
+people, process,
+dan
+technology,
+Bank Indonesia menetapkan
+22 calon
+P
+eserta
+Batch
+1
+pada
+Desember 2021 (Lampiran 1)
+dan 22 calon Peserta Batch 2 pada Januari 2022 (Lampiran 2)
+.
+Selanjutnya, penetapan Peserta
+Batch
+1 dan Batch 2 akan dilakukan setelah calon Peserta memenuhi
+threshold
+checkpoint
+4 dan lolos
+Industrial
+Test
+. Bagi calon Peserta lainnya yang belum masuk sebagai calon Peserta
+Batch
+1 dan
+Batch
+2,
+Bank Indonesia tetap membuka gelombang-gelombang berikutnya untuk menjadi Peserta BI-FAST.
+Bank Indonesia menetapkan kebijakan penyediaan infrastruktur BI-FAST oleh Peserta, yang dapat dilakukan secara (i) independen, (ii) subindependen (afiliasi) dan (iii)
+sharing
+antar-Peserta/Pihak Ketiga, sesuai persyaratan yang berlaku.
+Penyediaan infrastruktur secara independen dilakukan oleh Peserta secara mandiri, sementara subindependen (afiliasi) dilakukan melalui kerja sama antara Peserta dengan Peserta lain dalam satu grup perusahaan.
+Sharing
+antar-Peserta/Pihak Ketiga dilakukan melalui kerja sama antara Peserta dengan peserta lain diluar grup atau dengan Pihak Ketiga.
+Bank Indonesia menetapkan batas maksimal nominal transaksi BI-FAST secara bertahap, dengan tahap awal s.d. Rp250 juta per transaksi.
+Penetapan batas maksimal nominal transaksi BI-FAST tersebut mempertimbangkan prinsip efisiensi dan efektivitas, inovasi dan kompetisi, inklusivitas,
+customer oriented
+, review berkala, serta keamanan dan mitigasi risiko. Batas maksimal tersebut akan dievaluasi secara berkala, dengan memperhatikan: (i) kelancaran sistem BI-FAST baik di Penyelenggara maupun Peserta; (ii) memberikan waktu
+shifting
+transaksi dari SKNBI ke BI-FAST; dan (iii) kesesuaian dengan aspek CEMUMUAH.
+Bank Indonesia
+juga
+menetapkan s
+kema harga BI-FAST dengan mempertimbangkan pelaksanaan tugas dan kewenangan di bidang sistem pembayaran, penyediaan infrastruktur publik yang efisien dan mendukung
+layanan
+sistem pembayaran yang CEMUMUAH, percepatan EKD, dan tetap menjaga keberlangsungan industri.
+Skema
+harga
+yang ditetapkan terdiri atas: (i) harga dari Penyelenggara ke Peserta sebesar Rp19,- per transaksi; dan (ii) harga maksimal dari Peserta ke Nasabah sebesar Rp2.500 per transaksi, atau sedikit lebih rendah dari skema harga SKNBI. Skema harga akan diturunkan secara bertahap berdasarkan evaluasi secara berkala. Diharapkan, penetapan harga ke peserta maupun ke nasabah tersebut dapat memberikan ruang bagi keberlangsungan industri sistem pembayaran, sekaligus menyediakan infrastruktur publik yang efisien dan mendukung percepatan EKD nasional.
+Jakarta, 22 Oktober 2021
+Erwin Haryono
+Direktur Eksekutif
+Informasi tentang Bank Indonesia
+Telp. 021-131, Email : bicara@bi.go.id
+[1] Transfer kredit individual adalah perintah pemindahan dana dari satu nasabah pengirim ke satu nasabah penerima (
+one to one
+).
+[2]
+Bulk Credit
+adalah perintah pemindahan dana dari satu nasabah pengirim ke beberapa nasabah penerima dalam satu instruksi (
+one to many
+), contohnya pembayaran gaji.
+Direct Debit
+adalah layanan penagihan secara berkala atau rutin berdasarkan mandat pendebitan rekening (
+standing instruction
+) yang telah disetujui oleh nasabah yang akan didebit rekeningnya, contohnya pembayaran tagihan listrik berkala.
+Request for Payment
+adalah layanan yang meneruskan informasi permintaan transfer dana dari nasabah penerima kepada nasabah pengirim dan memproses transaksi transfer dana berdasarkan persetujuan nasabah pengirim atas informasi permintaan tranfer dana dimaksud.
+Lampiran
+Attachments
+Lampiran 1
+​​
+Tanya Jawab Siaran Pers​.pdf
+Lampiran 2
+Lampiran 1 Siaran Pers
+Lampiran 3
+Lampiran 2 Siaran Pers
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+3/11/2025 11:51 AM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

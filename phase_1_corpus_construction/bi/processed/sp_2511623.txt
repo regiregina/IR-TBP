@@ -1,0 +1,101 @@
+Sumber Data
+​Departemen Komunikasi​
+5/8/2023 10:30 AM
+Indonesia dan Malaysia Meluncurkan Interkoneksi Pembayaran Antarnegara Berbasis QR Code
+Siaran Pers
+Page Image
+Page Content
+​
+SIARAN PERS BERSAMA
+No.25/
+116
+/DKom
+Bank Indonesia (BI) dan Bank Negara Malaysia (BNM) pada hari ini meresmikan implementasi interkoneksi pembayaran antara Indonesia dengan Malaysia menggunakan QR
+Code
+. Peluncuran ini merupakan tindak lanjut dari fase uji coba yang
+telah sukses dilakukan sejak 27 Januari 2022
+.
+Interkoneksi pembayaran dengan menggunakan QR
+Code
+ini melibatkan partisipasi sejumlah lembaga keuangan[1], termasuk lembaga selain bank, yang semakin bertambah. Hal ini memungkinkan lebih banyak penduduk Indonesia dan Malaysia untuk melakukan pembayaran ritel di kedua negara dengan cara memindai
+Quick Response Code Indonesian Standard
+(QRIS) atau DuitNow QR
+Code
+[2] di toko atau pedagang fisik atau online yang menggunakan layanan dari penyedia jasa pembayaran yang berpartisipasi dalam skema ini.
+Gubernur Bank Indonesia, Perry Warjiyo pada kesempatan ini menyampaikan, “Terhubungnya pembayaran QR lintas negara antara Indonesia dan Malaysia merupakan bukti nyata penguatan kerja sama dalam kerangka
+Regional Payment Connectivity
+(RPC) untuk mendorong pembayaran lintas negara yang lebih cepat, lebih murah, lebih transparan, dan lebih inklusif, terutama bagi usaha mikro, kecil, dan menengah. Interkoneksi ini juga sejalan dengan inisiatif G20 dalam mengembangkan Peta Jalan Penguatan Pembayaran Lintas Batas, sekaligus menjadi sebuah capaian yang signifikan dari Keketuaan Indonesia di ASEAN tahun 2023, serta menjadi
+milestone
+implementasi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2025. Kerja sama ini akan memberikan lebih banyak pilihan bagi pengguna layanan transaksi pembayaran lintas batas sekaligus menjadi kunci untuk meningkatkan efisiensi, mendorong inklusi ekonomi dan keuangan digital di kawasan, serta mendukung stabilitas makroekonomi dengan mendorong penggunaan mata uang lokal secara lebih luas untuk transaksi bilateral dalam Kerangka Transaksi Mata Uang Lokal."
+Gubernur Bank Negara Malaysia, Nor Shamsiah Mohd Yunus menyampaikan, “ASEAN kini lebih terhubung dari sebelumnya. Semakin banyak pengguna dari Malaysia dan Indonesia yang akan merasakan manfaat dari pembayaran lintas batas yang lebih, aman, mudah dan efisien.  Hal ini berpotensi mendorong aktivitas ekonomi, termasuk sektor pariwisata di kedua negara. Interkoneksi pembayaran ini akan mendukung perluasan pasar bagi sebagian pelaku usaha dan memfasilitasi peningkatan penyelesaian pembayaran menggunakan mata uang lokal sehingga memberikan dampak keuangan yang positif. Interkoneksi pembayaran dengan QR antara Indonesia dan Malaysia ini melengkapi interkoneksi pembayaran bilateral yang berkembang di ASEAN yang akan berkontribusi terhadap ASEAN yang lebih dinamis dan pengembangan kawasan lebih lanjut kawasan sebagai pusat pertumbuhan."
+Kerja sama ini akan memperkuat hubungan ekonomi yang erat antara Indonesia dan Malaysia.  Hal tersebut akan mendukung pemulihan ekonomi pasca-pandemi yang lebih inklusif dan lebih kuat. Pada saat pariwisata internasional mendapatkan momentum, interkoneksi pembayaran diharapkan tidak hanya memberikan kenyamanan yang lebih besar bagi para wisatawan, tetapi juga memberikan manfaat bagi sektor pariwisata dan ritel kedua negara.
+Keberhasilan peluncuran kerja sama interkoneksi pembayaran ini merupakan hasil kolaborasi yang erat antar pelaku industri yang difasilitasi oleh BI dan BNM bekerja sama dengan Asosiasi Sistem Pembayaran Indonesia ASPI (termasuk penyelenggara infrastruktur sistem pembayaran yang menjadi anggota ASPI[3]), PayNet[4], dan lembaga keuangan yang berpartisipasi.  BI dan BNM menyambut partisipasi dari lebih banyak lembaga keuangan untuk semakin memperluas ekosistem pembayaran lintas batas.
+[1}
+Penyedia Jasa Pembayaran yang berpartisipasi dari Indonesia (sebagai
+issuer
+)
+: Bank Sinarmas, DANA, Bank Permata, Bank CIMB Niaga, Bank Pembangunan Daerah (BPD) Bali, Bank Syariah Indonesia, LinkAja, Bank Central Asia, Ottocash, Bank Mega.
+Penyedia Jasa Pembayaran yang berpartisipasi dari Indonesia (sebagai
+acquirer
+)
+: Bank Sinarmas, DANA, Bank Permata, Bank CIMB Niaga, Bank Pembangunan Daerah (BPD) Bali, LinkAja, Bank Central Asia, Ottocash, Bank Mega, Bank Mandiri, Bank Rakyat Indonesia, Bank Negara Indonesia, Gopay, OVO, BPD Jawa Barat & Banten, Bank Nationalnobu, Bank Danamon Indonesia, Bank Maybank Indonesia, BPD DIY, BPD Provinsi Jawa Timur, i-Saku, BPD Sumatera Barat, BPD Sulawesi Selatan dan Sulawesi Barat, Artha Graha International, Bank DKI, BPD Jambi, BPD NTT, Astrapay, GV e-money, BPD Kaltimtara, DOKU, BPD Kalimantan Barat, BPD NTB Syariah, BPD Papua, Bank Multiartha Sentosa, BPD Lampung, Kaspro, Dipay, Bank Neo Commerce, PACcash, Paprika Multi Media, Bank DBS Indonesia, Virgoku, BPD Jawa Tengah, ShopeePay Indonesia.
+Lembaga Keuangan yang berpartisipasi dari Malaysia (sebagai
+issuer
+)
+: CIMB Bank Berhad, Hong Leong Bank Berhad, Malayan Banking Berhad, Public Bank Berhad, TNG Digital Sdn. Bhd.
+Lembaga Keuangan yang berpartisipasi dari Malaysia (sebagai
+acquirer
+)
+: Ambank Malaysia Berhad, Boost, Hong Leong Bank Berhad, Malayan Banking Berhad, Public Bank Berhad, Razer Merchant Services Sdn. Bhd., TNG Digital Sdn. Bhd., United Overseas Bank Malaysia Berhad.
+[2] Quick Response Code Indonesian Standard (QRIS) dan DuitNow QR adalah solusi kode QR nasional masing-masing untuk Indonesia dan Malaysia. ​Solusi ini memungkinkan pedagang untuk menerima pembayaran pelanggan dari berbagai lembaga keuangan yang berpartisipasi (bank dan penyedia sistem pembayaran) menggunakan kode QR terpadu
+[3] Alto, Artajasa, Jalin and Rintis
+[​​4] Payments Network Malaysia Sdn. Bhd. (PayNet) adalah Malaysia's Penyelenggara Infrastruktur Pembayaran yang menyelenggarakan DuitNow QR.
+​
+​
+Lampiran
+Attachments
+Lampiran 1
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+​
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB​
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+2/19/2024 8:31 AM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

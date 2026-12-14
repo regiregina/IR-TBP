@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# data besar / bisa dibangun ulang
+phase_1_corpus_construction/bi/raw/
+phase_1_corpus_construction/wikipedia/raw/
+**/source_register.bak_*.csv
+**/source_register.before_relative.csv
+backups/
+indexes/
+logs/
+*.zip
+*.tar.gz
+
+terminal_output.txt
+tests/source_register_before_merge.csv

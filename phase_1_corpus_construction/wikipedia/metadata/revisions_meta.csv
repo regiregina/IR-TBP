@@ -1,0 +1,946 @@
+pageid,title,kelompok,revid,parentid,timestamp,size,minor,comment,rev_sha1,is_baseline
+10458,Bank Indonesia,campuran,10307010,9287473,2015-10-03 12:24:55+00:00,18543,False,/* Sejarah */,97bb1f11bf82aef452e232cfd411fc71ac0d8630,True
+10458,Bank Indonesia,campuran,10638401,10307010,2016-01-28 01:00:58+00:00,18559,False,reviewed,a2fe249fc0a600759d333bd37ea3d5d876d14aaf,False
+10458,Bank Indonesia,campuran,10638417,10638401,2016-01-28 01:01:18+00:00,18619,False,correcting,07bee345d3e2fcbce65c64e167ca1ae3a99139c3,False
+10458,Bank Indonesia,campuran,11508944,10638417,2016-04-13 02:51:14+00:00,18681,False,,14a70aef7f9570ed6b0daf8955621327f1fcb1fa,False
+10458,Bank Indonesia,campuran,11534065,11508944,2016-04-25 10:50:23+00:00,17375,False,,eaa3587471bd58438df44c4e65505ab3f420d244,False
+10458,Bank Indonesia,campuran,11591675,11534065,2016-05-20 07:43:15+00:00,17372,True,Bot: Penggantian teks otomatis  (-{{Official| +{{resmi|),b17fb299928689c0a939ee2bc62bfb8285f10e2d,False
+10458,Bank Indonesia,campuran,11665135,11591675,2016-06-17 04:45:53+00:00,17372,True,Bot: Penggantian teks otomatis  (-Amandemen +Amendemen),8f354babb357f9588ea87822c5093f68d75cef14,False
+10458,Bank Indonesia,campuran,11665138,11665135,2016-06-17 04:46:20+00:00,17372,True,Bot: Penggantian teks otomatis  (-amandemen +amendemen),f545ea79fa7d242337765ed5fa454d79b448c3dd,False
+10458,Bank Indonesia,campuran,11665805,11665138,2016-06-17 07:18:14+00:00,17372,True,Bot: Penggantian teks otomatis  (-Hindia-Belanda +Hindia Belanda),375d55ea945b87f2cac0622969e4dda5df564ff2,False
+10458,Bank Indonesia,campuran,12009268,11665805,2016-10-31 16:16:34+00:00,17431,True,Logo,880388d87306180c0f5353d1d1b9d9f397c8c3f4,False
+10458,Bank Indonesia,campuran,12028402,12009268,2016-11-04 23:53:34+00:00,17665,False,Penambahan pranala,d8a2b3a1967b0527455545cf3684852308b9e447,False
+10458,Bank Indonesia,campuran,12054042,12028402,2016-11-20 06:31:56+00:00,17721,False,,e4b824cbf7c9b8f2c469582665e2c25521e8ba1c,False
+10458,Bank Indonesia,campuran,12054044,12054042,2016-11-20 06:33:25+00:00,17665,True,Mengembalikan suntingan [[Special:Contributions/114.125.108.40|114.125.108.40]] ([[User talk:114.125.108.40|pembicaraan]]) ([[Project:Huggle|HG]]) (3.1.22),d8a2b3a1967b0527455545cf3684852308b9e447,False
+10458,Bank Indonesia,campuran,12055473,12054044,2016-11-20 23:05:04+00:00,17691,False,,1f7307b242a655741f3d9a9ee84c74a84dd2924b,False
+10458,Bank Indonesia,campuran,12055474,12055473,2016-11-20 23:06:34+00:00,17695,False,,d2915f291a38eb5846d7ccf4cdc8cea4a160928f,False
+10458,Bank Indonesia,campuran,12059518,12055474,2016-11-22 23:41:49+00:00,17665,False,Menolak 2 perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/120.188.72.42|120.188.72.42]]) dan mengembalikan revisi 12054044 oleh Kenrick95: Perubahan bersifat merusak,d8a2b3a1967b0527455545cf3684852308b9e447,False
+10458,Bank Indonesia,campuran,12113589,12059518,2016-12-26 08:28:13+00:00,17680,False,,daad211b172059ab3cf1805e1238314819aba242,False
+10458,Bank Indonesia,campuran,12113624,12113589,2016-12-26 08:59:54+00:00,17869,False,,285e8547ecdcce8480eeac0d5fdeeb4d8815a9bd,False
+10458,Bank Indonesia,campuran,12175963,12113624,2017-01-22 06:26:36+00:00,17854,True,Bot: Perubahan kosmetika,99dcd3776ddb465df34f2dd7093d175612d6aa8c,False
+10458,Bank Indonesia,campuran,13352853,12175963,2017-11-25 10:42:35+00:00,17840,False,,d85831a3606f0c982a49104f72ceb00fa1aa4ba4,False
+10458,Bank Indonesia,campuran,13352868,13352853,2017-11-25 10:46:56+00:00,17854,True,←Suntingan [[Special:Contributions/114.125.42.251|114.125.42.251]] ([[User talk:114.125.42.251|bicara]]) dibatalkan ke versi terakhir oleh [[User:HsfBot|HsfBot]],99dcd3776ddb465df34f2dd7093d175612d6aa8c,False
+10458,Bank Indonesia,campuran,13823289,13352868,2018-04-09 07:39:48+00:00,17831,False,/* Tiga Pilar Utama */,58325668f529aa5fd3b817e6a59f3b351e1c549e,False
+10458,Bank Indonesia,campuran,13874789,13823289,2018-05-02 12:58:54+00:00,17847,False,,efe011dc1a800f62045e4f731aa40553771925ac,False
+10458,Bank Indonesia,campuran,13964176,13874789,2018-06-09 08:43:46+00:00,17844,False,,8534c6651736aa2320ccd50ac89f32e577974664,False
+10458,Bank Indonesia,campuran,13964179,13964176,2018-06-09 08:45:33+00:00,17841,False,/* Para Gubernur Bank Indonesia */,6215fa3074146877f0281dd396b5aecee1c2013a,False
+10458,Bank Indonesia,campuran,13964182,13964179,2018-06-09 08:46:13+00:00,17840,False,,080f8b27bc06152df5789a31e17f38f387a0f68f,False
+10458,Bank Indonesia,campuran,14175404,13964182,2018-09-10 03:08:08+00:00,17912,False,Pemilik Bank Indonesia,5639ea7ad51aa6238e06145fa9c453e74c29d35f,False
+10458,Bank Indonesia,campuran,14183230,14175404,2018-09-13 11:10:42+00:00,17964,False,/* Para Gubernur Bank Indonesia */,05974acb909a50118118d5bb741514a2d7c4e98d,False
+10458,Bank Indonesia,campuran,14183232,14183230,2018-09-13 11:11:26+00:00,17946,False,/* Para Gubernur Bank Indonesia */,6efca9739fbbe376cfd03aabbbd81a0dec4a4666,False
+10458,Bank Indonesia,campuran,14378555,14183232,2018-11-06 16:45:53+00:00,17949,True,Bot: Perubahan kosmetika,f85d1fcf67949d89aea46b4ab61e7329bd7d30f5,False
+10458,Bank Indonesia,campuran,14751642,14378555,2019-02-06 04:31:29+00:00,17960,False,/* Sejarah */,6cb836be8ed4952f51b263c305bd409bfea8e41b,False
+10458,Bank Indonesia,campuran,14835837,14751642,2019-02-24 06:21:02+00:00,17953,False,,972e3175af4abf8b3840b112b68cc98ce2681a64,False
+10458,Bank Indonesia,campuran,14835855,14835837,2019-02-24 06:27:57+00:00,17960,False,Membalikkan revisi 14835837 oleh [[Special:Contributions/115.178.253.202|115.178.253.202]] ([[User talk:115.178.253.202|bicara]]),6cb836be8ed4952f51b263c305bd409bfea8e41b,False
+10458,Bank Indonesia,campuran,14884085,14835855,2019-03-12 04:16:54+00:00,17960,False,"Typo ""Perry Warjoyo"" menjadi ""Perry Warjiyo""
+Pengejaan benar untuk nama Gubernur BI saat ini",0d7d7517d34136c0dbcb63c5baa3f31efa7c57a9,False
+10458,Bank Indonesia,campuran,14905976,14884085,2019-03-19 14:23:36+00:00,18027,False,/* Tiga Pilar Utama */,46bb60884b093466a440f67ff9d5da742451b00f,False
+10458,Bank Indonesia,campuran,14934120,14905976,2019-03-23 12:25:14+00:00,18047,False,Merevisi Gubernur BI per 2018,7e7ded562c9a3051f47d519dc729b7db6c015f71,False
+10458,Bank Indonesia,campuran,14941241,14934120,2019-03-26 07:45:20+00:00,18028,True,Bot: Perubahan kosmetika,a295ad036a983b6b27f597b52e9f55af628b5511,False
+10458,Bank Indonesia,campuran,15082359,14941241,2019-05-17 21:36:06+00:00,18039,False,,9a873a19bb112779fbec8406d2dded49b13481a4,False
+10458,Bank Indonesia,campuran,15084801,15082359,2019-05-19 03:42:30+00:00,17960,False,/* Status dan Kedudukan Bank Indonesia */,0d7d7517d34136c0dbcb63c5baa3f31efa7c57a9,False
+10458,Bank Indonesia,campuran,15084994,15084801,2019-05-19 05:37:24+00:00,18039,True,←Suntingan [[Special:Contributions/36.70.156.113|36.70.156.113]] ([[User talk:36.70.156.113|bicara]]) dibatalkan ke versi terakhir oleh [[User:114.125.119.10|114.125.119.10]],9a873a19bb112779fbec8406d2dded49b13481a4,False
+10458,Bank Indonesia,campuran,15087146,15084994,2019-05-20 05:05:23+00:00,18051,False,,a0c3915d9c041467673095ed4aedcb0e315cba66,False
+10458,Bank Indonesia,campuran,15087673,15087146,2019-05-20 08:54:49+00:00,18033,True,,a15c299ecc8ed8efe52fb011c68cf8daaf84cce4,False
+10458,Bank Indonesia,campuran,15089805,15087673,2019-05-21 07:53:54+00:00,18031,False,"Kepemilikan Bank Indonesia diperjelas dari hanya Independen, menjadi milik Republik Indonesia namun memiliki status lembaga negara yang independen sesuai dengan UUD 1945 Pasal 23D dan UU No. 23 Tahun 1999",7dfbffa018048358aa9d6b5951c67d8a507a4e26,False
+10458,Bank Indonesia,campuran,15090604,15089805,2019-05-21 16:10:45+00:00,18038,False,"Penyebutan jabatan Mirza Adityaswara menjadi ""Deputi Gubernur Senior"" dan penegasan status kelembagaan Bank Indonesia sebagai lembaga negara yang independen sesuai UUD Pasal 23D dan UU 23 Tahun 1999.",ce17677f553eff7a26c66f3c9bc0631a5da4a37d,False
+10458,Bank Indonesia,campuran,15090682,15090604,2019-05-21 17:17:50+00:00,19367,False,Bagian pendahuluan di halaman ini dilakukan penyuntingan editorial sesuai EYD serta penambahan referensi.,88e6871bf77a716009b28fb2a27bef26c81b93c8,False
+10458,Bank Indonesia,campuran,15090701,15090682,2019-05-21 17:34:57+00:00,19367,False,,1ef41057276500c7f21a74db38eeb023088305b3,False
+10458,Bank Indonesia,campuran,15095160,15090701,2019-05-24 00:04:10+00:00,19364,True,Bot: Perubahan kosmetika,8766a6da8825872edd045f8606f4f14de64c2cd5,False
+10458,Bank Indonesia,campuran,15205823,15095160,2019-06-12 06:08:09+00:00,19357,False,"Tiga pilar Bank Indonesia, typo",d37433982f47df30adf6a73fba1a563007eaaac3,False
+10458,Bank Indonesia,campuran,15211548,15205823,2019-06-13 08:46:02+00:00,19376,False,/* Sejarah */,42bc7a253aa94197813b694d362a1086e353d2c8,False
+10458,Bank Indonesia,campuran,15211744,15211548,2019-06-13 09:28:39+00:00,19357,True,←Suntingan [[Special:Contributions/180.254.48.129|180.254.48.129]] ([[User talk:180.254.48.129|bicara]]) dibatalkan ke versi terakhir oleh [[User:180.249.118.102|180.249.118.102]],d37433982f47df30adf6a73fba1a563007eaaac3,False
+10458,Bank Indonesia,campuran,15224247,15211744,2019-06-15 00:14:23+00:00,19331,False,,964cc1b33f26e1b2cd71f417205e8845e15e7aa9,False
+10458,Bank Indonesia,campuran,15224435,15224247,2019-06-15 00:39:08+00:00,19590,False,Referensi,adf06f4502c931e20c51f5435ccf8c8b789930e4,False
+10458,Bank Indonesia,campuran,15224452,15224435,2019-06-15 00:41:08+00:00,19589,False,Kesalahan pengetikan,400694ee4a02864ad379930c7e41d9d477ffbf7f,False
+10458,Bank Indonesia,campuran,15224461,15224452,2019-06-15 00:42:06+00:00,19591,False,,76e4092a905b4d3d581d45bb468607d6d479f083,False
+10458,Bank Indonesia,campuran,15224614,15224461,2019-06-15 01:03:59+00:00,19766,False,Penambahan pranala pada referensi,5d76cd2b660ccea6f2a72d6d6a497eff135b1aa2,False
+10458,Bank Indonesia,campuran,15252570,15224614,2019-06-23 01:08:26+00:00,19738,False,/* Status dan Kedudukan Bank Indonesia */Salah pengetikan,68e3a2324332a7ba1420b6e922d90b141067751f,False
+10458,Bank Indonesia,campuran,15254252,15252570,2019-06-23 04:43:50+00:00,19772,False,,648292791c879e615e26d400781b8d89907b751e,False
+10458,Bank Indonesia,campuran,15293831,15254252,2019-06-29 10:56:31+00:00,20834,True,"Penambahan daftar nama Deputi Gubernur BI saat ini, perbaikan EYD, dan mempertajam bagian Status dan Kedudukan Bank Indonesia sebagai Lembaga Negara yang Independen.",1b5c515910eaa0b0eb8fc06baa806c330792c0b6,False
+10458,Bank Indonesia,campuran,15302329,15293831,2019-06-30 23:44:26+00:00,20833,True,Bot: Perubahan kosmetika,5a8b7830c9b4725b17898597543d37bb209fbcbd,False
+10458,Bank Indonesia,campuran,15304249,15302329,2019-07-01 14:34:06+00:00,20817,True,"Memperbaiki kesalahan hyperlink ""Agus Martowardojo"". Sebelumnya diarahkan ke ""Darmin Nasution.""",c16085b3e20629707f3c0e9302a870ab2599caa2,False
+10458,Bank Indonesia,campuran,15304289,15304249,2019-07-01 14:52:05+00:00,20848,True,"Penambahan hyperlink ""Daftar Gubernur Bank Indonesia""",f9f1809fdfb75bd0f7031706d722ece805bd7528,False
+10458,Bank Indonesia,campuran,15305951,15304289,2019-07-02 08:36:23+00:00,22768,False,"Penambahan bagian ""Dasar Hukum Pendirian Bank Indonesia""",6c973ea3b9e5f13f7099b303d5ae11a8a5b1ca32,False
+10458,Bank Indonesia,campuran,15305965,15305951,2019-07-02 08:41:10+00:00,22767,False,Perbaikan diksi judul tingkat 2,86b15e0cc382a60902071f06a064764a5f6444ec,False
+10458,Bank Indonesia,campuran,15309492,15305965,2019-07-02 15:18:32+00:00,22774,True,Penyempurnaan EYD,344a23b3ffd06dfc3f9032a31ef6f53fbbc465b9,False
+10458,Bank Indonesia,campuran,15313908,15309492,2019-07-04 05:58:10+00:00,22733,False,"Tugas BI ke-3 adalah menjaga stabilitas sistem keuangan secara makroprudensial, mengingat bahwa fungsi pengawasan perbankan sudah dipindahkan ke OJK.",60c58ab9de0eda8499c058d5fd9952a633d6c6ac,False
+10458,Bank Indonesia,campuran,15321537,15313908,2019-07-06 09:10:16+00:00,22731,True,Bot: Perubahan kosmetika,a0a42fc5af2ed7084c23ed5ab502ec8e6da6cc4f,False
+10458,Bank Indonesia,campuran,15334389,15321537,2019-07-09 08:12:14+00:00,19364,False,,8766a6da8825872edd045f8606f4f14de64c2cd5,False
+10458,Bank Indonesia,campuran,15347147,15334389,2019-07-12 06:00:40+00:00,19915,False,Penambahan daftar nama Deputi Gubernur BI saat ini dan penambahan referensi pada bagian box Pemilik.,e7ad09d73e40930526ccb905603890a204511e23,False
+10458,Bank Indonesia,campuran,15347151,15347147,2019-07-12 06:03:01+00:00,19946,False,Penambahan daftar nama Deputi Gubernur BI saat ini dan penambahan referensi pada bagian box Pemilik.,147db6e4e25d16feea670e11a4b948f953889c0a,False
+10458,Bank Indonesia,campuran,15390521,15347151,2019-07-26 01:45:06+00:00,19945,False,/* Sejarah */,70cf3a07c40570b98879b57f7962039701fbd136,False
+10458,Bank Indonesia,campuran,15390551,15390521,2019-07-26 02:01:57+00:00,19946,False,Menolak perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/114.142.169.3|114.142.169.3]]) dan mengembalikan revisi 15347151 oleh Residenjkt,147db6e4e25d16feea670e11a4b948f953889c0a,False
+10458,Bank Indonesia,campuran,15391663,15390551,2019-07-26 12:53:07+00:00,19945,False,Pemutakhiran nama Deputi Gubernur Senior BI terkini dari Mirza Adityaswara menjadi Destry Damayanti.,dad8d06cd17fde60895a7b606a87e221f6b01ba3,False
+10458,Bank Indonesia,campuran,15392998,15391663,2019-07-27 04:48:29+00:00,19929,False,"Memperbaiki kesalahan hyperlink ""Agus Martowardojo"". Sebelumnya diarahkan ke ""Darmin Nasution.""",022ea80c94fc9cb217b067ab9aaed8bc0e62d148,False
+10458,Bank Indonesia,campuran,15415874,15392998,2019-08-02 13:26:17+00:00,19889,False,,8b5e4b13c367138de493b057ed8ca89d2ae97090,False
+10458,Bank Indonesia,campuran,15415884,15415874,2019-08-02 13:28:45+00:00,19310,False,,5c747f26e79863f6f62fd806f3dd8828276fedf0,False
+10458,Bank Indonesia,campuran,15415899,15415884,2019-08-02 13:32:52+00:00,19929,True,←Suntingan [[Special:Contributions/116.206.35.2|116.206.35.2]] ([[User talk:116.206.35.2|bicara]]) dibatalkan ke versi terakhir oleh [[User:Residenjkt|Residenjkt]],022ea80c94fc9cb217b067ab9aaed8bc0e62d148,False
+10458,Bank Indonesia,campuran,15432452,15415899,2019-08-07 04:38:59+00:00,21729,False,"Penambahan bagian ""Dasar Hukum Pendirian Bank Indonesia"" sebelum bagian Sejarah.",016eb40b005837dfe5a081686626f62a157cb7e9,False
+10458,Bank Indonesia,campuran,15433634,15432452,2019-08-07 13:19:40+00:00,21731,False,/* Tiga Pilar Utama */,97e44d4909b1530c50bfc2fdc3ca272df6406c32,False
+10458,Bank Indonesia,campuran,15447071,15433634,2019-08-13 01:33:47+00:00,21730,True,Penghilangan tanda baca koma yang lebih.,10925bed7e5a02dd89565f44126ef00f76c0470c,False
+10458,Bank Indonesia,campuran,15506342,15447071,2019-08-27 14:47:56+00:00,21738,False,/* Pranala luar */,536965bc09c8f28c9cee35489ed6dda24bc4ed79,False
+10458,Bank Indonesia,campuran,15517323,15506342,2019-08-30 15:08:36+00:00,21712,False,,116c3ea67bddebe1224a6fc85ad6e164a179ff00,False
+10458,Bank Indonesia,campuran,15604296,15517323,2019-09-23 11:52:22+00:00,21730,False,"Penghilangan, ""Republik Indonesia"" tidak tepat karena BI memiliki dual bentuk yakni sebagai badan hukum publik (law person/entity) sekaligus lembaga negara.",10925bed7e5a02dd89565f44126ef00f76c0470c,False
+10458,Bank Indonesia,campuran,16067237,15604296,2019-10-21 02:12:49+00:00,21732,False,"Karena tugas pengawasan bank telah berpindah ke OJK, pilar ketiga tugas Bank Indonesia adalah menjaga stabilitas sistem keuangan secara makroprudensial sebagaimana tertulis di UU no. 21 tahun 2011 tentang OJK.",33e3b93dc33ec79fbb4fa288a638bdb797aa7d79,False
+10458,Bank Indonesia,campuran,16067655,16067237,2019-10-21 04:59:38+00:00,21738,False,/* Tiga Pilar Utama */ koreksi typo,a19da82cedf6e2e61993de0278bd6ba4f7e1d6ad,False
+10458,Bank Indonesia,campuran,16070486,16067655,2019-10-22 01:31:10+00:00,21738,False,/* Dasar Hukum Pendirian Bank Indonesia */,0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16170176,16070486,2019-11-11 18:48:54+00:00,21791,False,Koreksi tugas BI pasca-UU OJK.,8305e949e2bbae3a3f061a1db0a991148b368f37,False
+10458,Bank Indonesia,campuran,16170180,16170176,2019-11-11 18:52:50+00:00,21745,True,,05c3e116487f12455c99eb992c87d2fac4b0ce9d,False
+10458,Bank Indonesia,campuran,16361286,16170180,2019-12-23 19:26:14+00:00,21738,False,,0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16361317,16361286,2019-12-23 20:23:53+00:00,25355,False,/* Sejarah */ penambahan informasi mengenai sejarah DJB,24208e68a8f3d99892a39ea3c75803d7e4780b73,False
+10458,Bank Indonesia,campuran,16361331,16361317,2019-12-23 20:37:47+00:00,25356,True,/* Sejarah */,cf51bf7455a0fe5113eb1a9f92fc2226081f06ac,False
+10458,Bank Indonesia,campuran,16372589,16361331,2019-12-25 03:19:28+00:00,25355,True,Bot: Perubahan kosmetika,d9804e1267e3e9308cd3a913880ea1de461b9fa3,False
+10458,Bank Indonesia,campuran,16427765,16372589,2020-01-08 10:15:07+00:00,25448,False,Menambahkan prana luar tentang Pinjaman uang ke Bank,9b2baa6e33f22b87088569d7e599f68e43022638,False
+10458,Bank Indonesia,campuran,16427820,16427765,2020-01-08 10:38:58+00:00,25355,True,Dikembalikan ke revisi 16372589 oleh [[Special:Contributions/AABot|AABot]] ([[User talk:AABot|bicara]]),d9804e1267e3e9308cd3a913880ea1de461b9fa3,False
+10458,Bank Indonesia,campuran,16463473,16427820,2020-01-19 04:27:56+00:00,25360,False,/* Sejarah */Perbaikan redaksional.,cfb25017279f5d4eae7353522743f1d39cdde617,False
+10458,Bank Indonesia,campuran,16468778,16463473,2020-01-21 04:19:20+00:00,25366,False,/* Dasar Hukum Pendirian Bank Indonesia anjay */,7ed7858ab9b4c747e77446a69e60301134fd959b,False
+10458,Bank Indonesia,campuran,16468782,16468778,2020-01-21 04:20:10+00:00,25372,False,/* Status dan Kedudukan Bank Indonesia */,26267915515e31692373f2c96f609e1df633c0e6,False
+10458,Bank Indonesia,campuran,16468813,16468782,2020-01-21 04:27:33+00:00,25366,False,/* Dasar Hukum Pendirian Bank Indonesia */perbaikan vandalisme,ebce85edb229c038c7767ab5678fb23430944be0,False
+10458,Bank Indonesia,campuran,16487983,16468813,2020-01-27 01:51:19+00:00,25363,False,,66dbc4f86fb581cb7f7141923bf0c610b66733ae,False
+10458,Bank Indonesia,campuran,16487986,16487983,2020-01-27 01:52:07+00:00,25366,False,,ebce85edb229c038c7767ab5678fb23430944be0,False
+10458,Bank Indonesia,campuran,16487987,16487986,2020-01-27 01:52:29+00:00,25365,False,Perbaikan konten,4d6b2628116fb65549e9a7be84388e740e240cb6,False
+10458,Bank Indonesia,campuran,16487995,16487987,2020-01-27 01:57:18+00:00,25366,False,perbaikan konten,ebce85edb229c038c7767ab5678fb23430944be0,False
+10458,Bank Indonesia,campuran,16487996,16487995,2020-01-27 01:58:56+00:00,25364,False,perbaikan konten,cd0ba1e6a9af1b95667dddcbae552b9f141f9f0d,False
+10458,Bank Indonesia,campuran,16596833,16487996,2020-02-27 03:04:39+00:00,25358,False,,39e87b66ecf31a0a6fe88b671ca67a6148685c16,False
+10458,Bank Indonesia,campuran,16597094,16596833,2020-02-27 04:20:56+00:00,25354,False,,3449d0763748dbe7cc3cba695f9a27694114065c,False
+10458,Bank Indonesia,campuran,16597102,16597094,2020-02-27 04:25:02+00:00,25357,False,,f10f6590faf5431133c33e485fcfde58675442a7,False
+10458,Bank Indonesia,campuran,16597121,16597102,2020-02-27 04:32:07+00:00,25359,False,,8b0bc68e745acb808b041db0144d3d5d625ea6e2,False
+10458,Bank Indonesia,campuran,16597128,16597121,2020-02-27 04:34:08+00:00,25360,False,,6d4196007f217eb08bb8f3a1946441777f04d612,False
+10458,Bank Indonesia,campuran,16597131,16597128,2020-02-27 04:34:58+00:00,25338,False,,c75dafe435f527a751749fb75ad293365991cb1d,False
+10458,Bank Indonesia,campuran,16597144,16597131,2020-02-27 04:39:49+00:00,25357,False,,c2a8ca3eb486d645bc6e955e5b04932c726f8649,False
+10458,Bank Indonesia,campuran,16597349,16597144,2020-02-27 05:18:29+00:00,25351,False,/* Sebagai Lembaga Negara yang Independen */,b827aaf4a040458827a78f37237105082ae3ef0b,False
+10458,Bank Indonesia,campuran,16597805,16597349,2020-02-27 06:50:29+00:00,25349,False,,01fde16a735387e97ebb3827817250020b30d1dc,False
+10458,Bank Indonesia,campuran,16597809,16597805,2020-02-27 06:51:27+00:00,21738,True,,0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16598070,16597809,2020-02-27 08:16:38+00:00,21732,False,,a356d2045b89d93ef0da8de1c37b8d2b420533a3,False
+10458,Bank Indonesia,campuran,16598114,16598070,2020-02-27 08:27:28+00:00,21738,False,,0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16598205,16598114,2020-02-27 08:56:32+00:00,21743,False,Pulau Sumatera,33eee6f38785735b9edf5cedf36fb0fc8020b0dc,False
+10458,Bank Indonesia,campuran,16598326,16598205,2020-02-27 09:35:15+00:00,21723,False,,d44207bbf09c18d0ceabec74236589ed5dbd381e,False
+10458,Bank Indonesia,campuran,16598441,16598326,2020-02-27 10:12:26+00:00,21729,False,,6600161134adf977631942060c1234b703adc85f,False
+10458,Bank Indonesia,campuran,16598482,16598441,2020-02-27 10:29:16+00:00,21738,False,"Menolak 3 perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/202.67.35.11|202.67.35.11]], [[Istimewa:Kontribusi pengguna/36.84.244.2|36.84.244.2]] dan [[Istimewa:Kontribusi pengguna/202.67.38.6|202.67.38.6]]) dan mengembalikan revisi 16598114 oleh Azharfuad44",0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16599469,16598482,2020-02-27 15:15:10+00:00,21751,False,Sumber,97d59232c5b68f3f6ed01f32badba2ce638e6bbf,False
+10458,Bank Indonesia,campuran,16599478,16599469,2020-02-27 15:17:29+00:00,21768,False,,bdf2ffa9e470e6e183e954881e92b75cf31e36b7,False
+10458,Bank Indonesia,campuran,16599485,16599478,2020-02-27 15:19:54+00:00,21738,False,,0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16618989,16599485,2020-03-04 10:06:52+00:00,21768,False,Memang benar kan,2730cf2f4fa9315399d80e604ceaa59135906d69,False
+10458,Bank Indonesia,campuran,16619021,16618989,2020-03-04 10:18:17+00:00,21738,False,Membalikkan revisi 16618989 oleh [[Special:Contributions/140.213.132.61|140.213.132.61]] ([[User talk:140.213.132.61|bicara]]),0189a5943156b77742cb78796d1f1dfb686ef277,False
+10458,Bank Indonesia,campuran,16765908,16619021,2020-03-28 23:15:18+00:00,25399,True,Penambahan informasi mengenai sejarah DJB,ce6202b500783189ef5c2c1760cb23af4afdad94,False
+10458,Bank Indonesia,campuran,16765910,16765908,2020-03-28 23:21:56+00:00,25553,True,"Koreksi tugas BI pasca-UU OJK: UU OJK tidak menghilangkan tugas BI mengatur dan mengawasi perbankan. Akan tetapi, terjadi pembagian tugas makroprudensial dan mikroprudensial pasca-UU OJK.",623863fd7d7cf4fcea1fa2879bc45f2db29fc0e4,False
+10458,Bank Indonesia,campuran,16777857,16765910,2020-04-01 12:37:52+00:00,25549,True,Bot: Perubahan kosmetika,2cb10d2dc1ae4a85e01f9e8340197ed113de77ed,False
+10458,Bank Indonesia,campuran,16808972,16777857,2020-04-09 07:25:12+00:00,25545,True,replaced: komersil → komersial,bc643e94761afb341621fcef411d0b6b8d78d6fa,False
+10458,Bank Indonesia,campuran,16822918,16808972,2020-04-13 14:20:18+00:00,25545,False,,e4edfb8a6cd1e716e96dda720bba49ac5635bbfe,False
+10458,Bank Indonesia,campuran,16822926,16822918,2020-04-13 14:24:43+00:00,25545,True,←Suntingan [[Special:Contributions/36.79.254.24|36.79.254.24]] ([[User talk:36.79.254.24|bicara]]) dibatalkan ke versi terakhir oleh [[User:HsfBot|HsfBot]],bc643e94761afb341621fcef411d0b6b8d78d6fa,False
+10458,Bank Indonesia,campuran,16822979,16822926,2020-04-13 14:44:45+00:00,25545,False,,e4edfb8a6cd1e716e96dda720bba49ac5635bbfe,False
+10458,Bank Indonesia,campuran,16865694,16822979,2020-04-25 05:04:20+00:00,25501,True,,39f5bb9258c8af9b8376edf7aef80cb78eaa8719,False
+10458,Bank Indonesia,campuran,16924102,16865694,2020-05-10 19:19:14+00:00,25546,False,Koreksi kepemilikan BI.,ab4cbf5925338fa146204848d94492c49113a3a8,False
+10458,Bank Indonesia,campuran,16940045,16924102,2020-05-14 22:36:46+00:00,25577,False,,3fe865148b27205866dbc805b21384abfed09817,False
+10458,Bank Indonesia,campuran,16941383,16940045,2020-05-15 04:32:14+00:00,25565,False,,8aee6e384646091b1d1b249fa5090cda34659009,False
+10458,Bank Indonesia,campuran,16941395,16941383,2020-05-15 04:38:59+00:00,25559,False,,8712322ef7d0340bba9f003a4e996d8c3a5ec22f,False
+10458,Bank Indonesia,campuran,16942406,16941395,2020-05-15 08:57:17+00:00,25551,False,,a409e6aef781f00fbfa7f26e112dea1c7be5b994,False
+10458,Bank Indonesia,campuran,16942453,16942406,2020-05-15 09:29:53+00:00,25559,True,←Suntingan [[Special:Contributions/120.188.36.50|120.188.36.50]] ([[User talk:120.188.36.50|bicara]]) dibatalkan ke versi terakhir oleh [[User:114.5.217.27|114.5.217.27]],8712322ef7d0340bba9f003a4e996d8c3a5ec22f,False
+10458,Bank Indonesia,campuran,16942455,16942453,2020-05-15 09:31:43+00:00,25545,False,Menolak 8 perubahan teks terakhir dan mengembalikan revisi 16822926 oleh Dimas Laksani,bc643e94761afb341621fcef411d0b6b8d78d6fa,False
+10458,Bank Indonesia,campuran,16983684,16942455,2020-05-21 10:06:45+00:00,25559,False,,e529c21e5b1c78d62d003034b0760b83f63c23cf,False
+10458,Bank Indonesia,campuran,16983688,16983684,2020-05-21 10:07:45+00:00,25413,False,,902e6bb54d100680e9756692267fda90a001f287,False
+10458,Bank Indonesia,campuran,16983749,16983688,2020-05-21 10:39:14+00:00,25545,False,Menolak 2 perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/203.78.119.117|203.78.119.117]]) dan mengembalikan revisi 16942455 oleh ArdiPras95,bc643e94761afb341621fcef411d0b6b8d78d6fa,False
+10458,Bank Indonesia,campuran,17055787,16983749,2020-06-09 00:36:19+00:00,25590,False,perbaikan keterangan,dc4e60c10e0ad428ee4344220ef060e9dde637b0,False
+10458,Bank Indonesia,campuran,17055797,17055787,2020-06-09 00:48:00+00:00,25545,False,Membalikkan revisi 17055787 oleh [[Special:Contributions/182.1.232.109|182.1.232.109]] ([[User talk:182.1.232.109|bicara]]) tnp rjk,bc643e94761afb341621fcef411d0b6b8d78d6fa,False
+10458,Bank Indonesia,campuran,17384679,17055797,2020-09-09 00:22:36+00:00,25554,False,Update deputi gubernur terkini,0f24c1324436e5d14f8073a356df8b46f65cf769,False
+10458,Bank Indonesia,campuran,17725621,17384679,2020-12-18 01:04:46+00:00,25386,False,"Gunakan infobox yang sesuai ({{Infobox central bank}}), bukan {{infobox company}}",0e0f4fd1ff6bb47a954305300df4d783ede63c0f,False
+10458,Bank Indonesia,campuran,17998552,17725621,2021-02-19 03:22:26+00:00,25562,True,perubahan sedikit status dan kepemilikan sesuai sumber,ece3c881c04bad405a7c1b4bf949d53806f8f5cc,False
+10458,Bank Indonesia,campuran,18054609,17998552,2021-03-01 14:27:48+00:00,25386,False,Suntingan [[Special:Contributions/Abdul Ghani Albukhari|Abdul Ghani Albukhari]] dibatalkan dan yang terakhir oleh [[User talk:Abdul Ghani Albukhari|bicara]],0e0f4fd1ff6bb47a954305300df4d783ede63c0f,False
+10458,Bank Indonesia,campuran,18137344,18054609,2021-03-17 12:19:07+00:00,25379,True,Bot: Mengganti kategori Lembaga Negara Independen di Indonesia dengan [[:Kategori:Lembaga nonstruktural Indonesia|Lembaga nonstruktural Indonesia]],d02dccd7497ac031ecf3e980ccf59b342541a1e1,False
+10458,Bank Indonesia,campuran,18286729,18137344,2021-04-23 09:53:27+00:00,25406,False,Perincian Saham,e259982addc4f86ec1be81b0a675e9b3d3909b58,False
+10458,Bank Indonesia,campuran,18286740,18286729,2021-04-23 09:57:15+00:00,25440,False,,c9c14aebf556d6c4c974262546d0b61909d29df4,False
+10458,Bank Indonesia,campuran,18286760,18286740,2021-04-23 10:03:20+00:00,25379,True,[[Wikipedia:Pengembali revisi|Membatalkan]] suntingan oleh [[Istimewa:Kontribusi pengguna/182.1.19.108|182.1.19.108]] ([[Pembicaraan pengguna:182.1.19.108|bicara]]) ke revisi terakhir oleh OrophinBot: suntingan tidak membangun,d02dccd7497ac031ecf3e980ccf59b342541a1e1,False
+10458,Bank Indonesia,campuran,18304299,18286760,2021-04-27 08:37:58+00:00,25368,False,/* Para Gubernur Bank Indonesia */,fa4cab0f3bba0dedc7a8696d5bb3f1505da7b843,False
+10458,Bank Indonesia,campuran,18541968,18304299,2021-06-22 03:11:14+00:00,25362,True,v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Kesalahan jenjang Subbagian (Headline)),6aabe41956e7c3565849f7faddd0a90bad9501ed,False
+10458,Bank Indonesia,campuran,18554320,18541968,2021-06-23 07:48:44+00:00,25362,True,"v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Tanda baca setelah kode ""<nowiki></ref></nowiki>"")",f3a1941c0a3d9e098523eca9cedf18cea9615055,False
+10458,Bank Indonesia,campuran,18916479,18554320,2021-08-05 23:57:41+00:00,25373,False,,d0cbff4dd0d893a0fc76cf933e065da52d272a4d,False
+10458,Bank Indonesia,campuran,18916481,18916479,2021-08-05 23:58:54+00:00,25375,False,,cdbebf5384ecf6acca7f64b50342f5bf38b84b84,False
+10458,Bank Indonesia,campuran,18916499,18916481,2021-08-06 00:05:20+00:00,25372,False,,74f055330c87558a57132c2d76d7695e8221b592,False
+10458,Bank Indonesia,campuran,18957241,18916499,2021-08-11 09:11:34+00:00,25361,False,,99cac4b1e31190aa0bab21357ac0b66dabac3346,False
+10458,Bank Indonesia,campuran,18974923,18957241,2021-08-15 00:24:38+00:00,25360,False,,9a76c7f15228adc4cd061d0cce93e5fc0bfc15cb,False
+10458,Bank Indonesia,campuran,19040780,18974923,2021-08-29 19:32:38+00:00,25403,False,,3c3813c8491cf73f23401b225a952bd646073ce4,False
+10458,Bank Indonesia,campuran,19040786,19040780,2021-08-29 19:41:39+00:00,25344,False,,dd1ed607680c803a8dc9e8172c2547950dfefa6f,False
+10458,Bank Indonesia,campuran,19040816,19040786,2021-08-29 19:59:02+00:00,25462,False,,34a43934f264400335c3838842c0ac831f8856c9,False
+10458,Bank Indonesia,campuran,19040824,19040816,2021-08-29 20:03:28+00:00,25485,False,,07d867f3eb56cf96ecfd8e803dafb2a6076af9f3,False
+10458,Bank Indonesia,campuran,19040826,19040824,2021-08-29 20:06:35+00:00,25506,False,,e740d704420641cce55ac9731a7a6a1c500c7297,False
+10458,Bank Indonesia,campuran,19133711,19040826,2021-09-17 10:30:40+00:00,25514,False,,6bce7352882e584c6914ca4a51d52fe3c9fcea45,False
+10458,Bank Indonesia,campuran,19233840,19133711,2021-10-08 13:10:34+00:00,25519,False,,adda59194f15cf10c7320dcfe08f3eceb41e16d1,False
+10458,Bank Indonesia,campuran,19233982,19233840,2021-10-08 13:48:14+00:00,25514,True,Reverted 1 edit by [[Special:Contributions/36.82.17.136|36.82.17.136]] ([[User talk:36.82.17.136|talk]]) to last revision by 182.1.137.138,6bce7352882e584c6914ca4a51d52fe3c9fcea45,False
+10458,Bank Indonesia,campuran,19339263,19233982,2021-10-30 10:12:13+00:00,25511,False,,b9a8ec7ccb8098c30629290256f24ab68f693fea,False
+10458,Bank Indonesia,campuran,19339267,19339263,2021-10-30 10:13:31+00:00,25516,False,,8a781b65c40e24dc8e98933b8ecc59ec1091abf7,False
+10458,Bank Indonesia,campuran,19339277,19339267,2021-10-30 10:15:11+00:00,25516,False,,9fb3887b6344ada03a0b6cf29e89b73c4179e9aa,False
+10458,Bank Indonesia,campuran,19340287,19339277,2021-10-30 14:42:26+00:00,25521,False,"Ada orang iseng yg ganti, jd saya benerin sebisa saya",872d65bfd7e843fbdbe688f144ed75ec99bc314b,False
+10458,Bank Indonesia,campuran,19340350,19340287,2021-10-30 14:53:34+00:00,25521,False,,142cf4883e57e8b182d328d97e1efbda83d2952d,False
+10458,Bank Indonesia,campuran,19340367,19340350,2021-10-30 14:57:07+00:00,25515,False,Perbaikan nama gubernur,e765183159b0775728f4d84a671ab72aa556b632,False
+10458,Bank Indonesia,campuran,19342660,19340367,2021-10-31 06:46:57+00:00,25514,False,,6bce7352882e584c6914ca4a51d52fe3c9fcea45,False
+10458,Bank Indonesia,campuran,19344187,19342660,2021-10-31 14:33:56+00:00,25521,False,/* Sejarah */,85ff7168ecea49ad36a572e6efceba8787311d6c,False
+10458,Bank Indonesia,campuran,19418736,19344187,2021-11-16 13:41:06+00:00,25469,False,,66b8eb8812cc6d9699b52a7a81224d9536108eb1,False
+10458,Bank Indonesia,campuran,19420628,19418736,2021-11-17 01:31:19+00:00,25598,False,,b3b77c936c7dfdefb6c587e2433755d29c5ca5e7,False
+10458,Bank Indonesia,campuran,19474538,19420628,2021-11-28 05:46:08+00:00,25602,False,,29f165603e7f8b707418f9f9a8fdd2f9092d8e84,False
+10458,Bank Indonesia,campuran,19475139,19474538,2021-11-28 08:45:42+00:00,25598,False,Membalikkan revisi 19474538 oleh [[Special:Contributions/114.125.190.90|114.125.190.90]] ([[User talk:114.125.190.90|bicara]]) Redukdan....,b3b77c936c7dfdefb6c587e2433755d29c5ca5e7,False
+10458,Bank Indonesia,campuran,19615174,19475139,2021-12-28 05:47:19+00:00,25602,False,,5e07dbf0be69e8b770de88616034c33121d064e0,False
+10458,Bank Indonesia,campuran,20352055,19615174,2022-01-28 22:53:33+00:00,25616,False,,59615cb5cda5ac725c739460da09dc53b1b801b1,False
+10458,Bank Indonesia,campuran,20352180,20352055,2022-01-28 23:22:01+00:00,25602,True,revert (vandalism),5e07dbf0be69e8b770de88616034c33121d064e0,False
+10458,Bank Indonesia,campuran,20766690,20352180,2022-02-28 22:14:36+00:00,25602,False,,80aa17ce41fadad69a6737b3dc3aa7961c33a8ef,False
+10458,Bank Indonesia,campuran,21130161,20766690,2022-05-21 05:50:59+00:00,25606,False,,d63f9dd7aa53b10f1e6931e45babaf7603fc84bb,False
+10458,Bank Indonesia,campuran,21299021,21130161,2022-06-28 04:51:38+00:00,25681,False,,e137a8368134e2ee5e70130d59ac59698adc8e3b,False
+10458,Bank Indonesia,campuran,21343021,21299021,2022-07-07 00:49:07+00:00,25704,False,,d277dd35d5cd7950cf0eba9cb699a8e1d624e7d7,False
+10458,Bank Indonesia,campuran,21343036,21343021,2022-07-07 00:55:36+00:00,25768,False,/* Lihat pula */,4db42b1d9697a434995936fd4de957e836f8699a,False
+10458,Bank Indonesia,campuran,21673519,21343036,2022-09-18 03:19:21+00:00,25743,False,/* Para Gubernur Bank Indonesia */,9e872acf172b0eb4913efd33c4152de6b41bb37d,False
+10458,Bank Indonesia,campuran,21674123,21673519,2022-09-18 07:09:26+00:00,25747,False,,2d8378f7479db3e956c91d2e025568d42538f564,False
+10458,Bank Indonesia,campuran,21674125,21674123,2022-09-18 07:10:10+00:00,25754,False,,14650708bcbd473ef915e82a02b80a663795204e,False
+10458,Bank Indonesia,campuran,21674151,21674125,2022-09-18 07:19:45+00:00,25747,False,"Terdapat huruf yang mungkin tidak sengaja tertulis di awal paragraf pertama, semula tertulis ""Iiiii Bank Indonesia..."", kemudian menjadi ""Bank Indonesia..."".",2d8378f7479db3e956c91d2e025568d42538f564,False
+10458,Bank Indonesia,campuran,21830882,21674151,2022-10-23 15:46:00+00:00,25755,False,,fdbd021a09c6ed68171d1d524a323b0db3766859,False
+10458,Bank Indonesia,campuran,22017336,21830882,2022-11-19 11:22:55+00:00,26191,False,/* Sistem Pembayaran */,160ee67c2fd0eadf9d97c73e94a091cb87e8cb1f,False
+10458,Bank Indonesia,campuran,22279779,22017336,2022-12-11 03:45:49+00:00,26191,True,/* Sistem Pembayaran */clean up,7134fbca72f6dda9544b44ab196d6ee811f3f644,False
+10458,Bank Indonesia,campuran,22323958,22279779,2022-12-15 08:15:43+00:00,26195,False,Bank Indonesia Inflasi,6435f22a6a3edd4a6dbd89e5c0292794f61f0328,False
+10458,Bank Indonesia,campuran,22572049,22323958,2023-01-06 17:50:40+00:00,26198,False,,48d47d64851c7e361a939a2747e72ab123d17cd9,False
+10458,Bank Indonesia,campuran,22635752,22572049,2023-01-13 04:51:01+00:00,26721,False,Rescuing 3 sources and tagging 0 as dead.) #IABot (v2.0.9.3,83d7673877ba429771f724027abb1023dcb5e8c5,False
+10458,Bank Indonesia,campuran,22819613,22635752,2023-02-01 02:31:35+00:00,26721,False,.,045f8bf9053d92ce3bf1691ffe933cf35ff8c113,False
+10458,Bank Indonesia,campuran,23281550,22819613,2023-04-19 04:35:13+00:00,26722,True,,6913d904a403ee9e177746bd768f5074f241974f,False
+10458,Bank Indonesia,campuran,23566705,23281550,2023-05-23 17:54:48+00:00,26828,False,linknew media baca,ff25361e80712936fe0130b7086dacd7a36a8bf1,False
+10458,Bank Indonesia,campuran,23566724,23566705,2023-05-23 18:01:49+00:00,26722,True,Membatalkan 1 suntingan by [[Special:Contributions/2001:448A:3010:C56F:F90A:82A:EA7A:28AA|2001:448A:3010:C56F:F90A:82A:EA7A:28AA]] ([[User talk:2001:448A:3010:C56F:F90A:82A:EA7A:28AA|bicara]]): Spam link,6913d904a403ee9e177746bd768f5074f241974f,False
+10458,Bank Indonesia,campuran,23913055,23566724,2023-07-27 16:09:17+00:00,26729,False,Perbaikan,8f7997edaf5967a7ab9a1b48f6557a164d242f7d,False
+10458,Bank Indonesia,campuran,23926105,23913055,2023-07-30 04:12:09+00:00,26737,False,,10f58030fe9a4967d1eba983de1fc4c7b89d5918,False
+10458,Bank Indonesia,campuran,23926109,23926105,2023-07-30 04:14:32+00:00,26741,False,/* Para Gubernur Bank Indonesia */,01b8d08c3defe687bb21c12468df6916a93f0b6d,False
+10458,Bank Indonesia,campuran,23998700,23926109,2023-08-11 17:40:11+00:00,26836,False,,a9c37da3fe2127a6303be90062e2f008aa9bbc09,False
+10458,Bank Indonesia,campuran,23998701,23998700,2023-08-11 17:40:28+00:00,26841,False,,87b2da0df5c5dab5ee06c40474a7d072568927de,False
+10458,Bank Indonesia,campuran,23998704,23998701,2023-08-11 17:40:59+00:00,26732,False,,97511ab983d6772eaefcab6bc38db697861f9fac,False
+10458,Bank Indonesia,campuran,23998707,23998704,2023-08-11 17:41:18+00:00,26728,False,,3f2b2eddbc7213ea96acd7fd2d09b583637c718c,False
+10458,Bank Indonesia,campuran,23998710,23998707,2023-08-11 17:42:20+00:00,26733,False,,25d33c516c28ffb0273095331576ef7f1d79d1e4,False
+10458,Bank Indonesia,campuran,24011431,23998710,2023-08-13 15:39:49+00:00,26733,False,,0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24041120,24011431,2023-08-20 05:28:36+00:00,26747,False,/* Pranala luar */,ae7f37349e637a97d3d3744f7893821e2630b366,False
+10458,Bank Indonesia,campuran,24041398,24041120,2023-08-20 06:48:39+00:00,26733,False,Dikembalikan ke revisi 24011431 oleh [[Special:Contributions/Pratama26|Pratama26]] ([[User talk:Pratama26|bicara]]): -> bukan artikel tentang wilayah ([[WP:TW|🕵️‍♂️]]),0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24058090,24041398,2023-08-24 03:37:14+00:00,26730,False,,a2a9dac73d343c09d77d7078059210eddd833c7e,False
+10458,Bank Indonesia,campuran,24058111,24058090,2023-08-24 03:39:58+00:00,26733,False,Dikembalikan ke revisi 24041398 oleh [[Special:Contributions/Henri Aja|Henri Aja]] ([[User talk:Henri Aja|bicara]]) ([[WP:TW|TW]]),0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24058185,24058111,2023-08-24 04:01:36+00:00,26730,False,,a2a9dac73d343c09d77d7078059210eddd833c7e,False
+10458,Bank Indonesia,campuran,24058192,24058185,2023-08-24 04:02:31+00:00,26762,False,,304e497ab6635d9f421dfdec36d8957f0ab8dabb,False
+10458,Bank Indonesia,campuran,24058205,24058192,2023-08-24 04:04:39+00:00,26733,True,Mengembalikan suntingan oleh [[Special:Contributions/116.206.39.107|116.206.39.107]] ([[User talk:116.206.39.107|bicara]]) ke revisi terakhir oleh [[User:Stevannus rua|Stevannus rua]],0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24067700,24058205,2023-08-26 13:21:23+00:00,26737,False,,93ada2c11ea1a02917c2ab439392fc3fb7bb6fc6,False
+10458,Bank Indonesia,campuran,24414753,24067700,2023-10-03 05:15:11+00:00,26747,False,,047790732e838eb256e7dfec9cedf9509a5ebbef,False
+10458,Bank Indonesia,campuran,24415454,24414753,2023-10-03 06:09:32+00:00,26733,False,Dikembalikan ke revisi 24058205 oleh [[Special:Contributions/Dimas Laksani|Dimas Laksani]] ([[User talk:Dimas Laksani|bicara]]) ([[WP:TW|TW]]),0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24484167,24415454,2023-10-09 14:52:25+00:00,26843,False,,582949193fb68cc283ba5c3c74ca7d36e28be7a8,False
+10458,Bank Indonesia,campuran,24484764,24484167,2023-10-09 16:04:34+00:00,26733,False,Membatalkan 1 suntingan by [[Special:Contributions/Gibranalnn|Gibranalnn]] ([[User talk:Gibranalnn|bicara]]): -> rujukan/referensi? ([[WP:TW|🕵️‍♂️]]),0614899f9ef845033c72e064c709cd50856f8d9e,False
+10458,Bank Indonesia,campuran,24667189,24484764,2023-10-27 01:19:24+00:00,26749,False,,43909c859883e629c54c04cad401d5f575e3e24a,False
+10458,Bank Indonesia,campuran,24667205,24667189,2023-10-27 01:21:49+00:00,26807,False,/* Sejarah */,e8766063e843a8f468cbfdeb81facea84598672f,False
+10458,Bank Indonesia,campuran,24667224,24667205,2023-10-27 01:23:36+00:00,26806,False,/* Sejarah */,4d7497cdc2111b4cfe433b4410178b6983e25a81,False
+10458,Bank Indonesia,campuran,24720156,24667224,2023-11-01 07:07:13+00:00,26835,False,,5ff50c9bf5923ebd472363d975546b2742cc782a,False
+10458,Bank Indonesia,campuran,24721066,24720156,2023-11-01 09:14:37+00:00,26839,False,added the name of the owner of the Indonesian central bank,3304f9181aa1d361029044e3d3529d9f492dc0b0,False
+10458,Bank Indonesia,campuran,24725475,24721066,2023-11-01 14:42:54+00:00,26825,False,"sampai sekarang bi masih tidak diketahui siapa pemiliknya, pemerintah berusaha untuk membayar hutang ke bi dan imf dan voc",1098e6cf43ed02ed4ef09c1c5b7807c28fe4337d,False
+10458,Bank Indonesia,campuran,24725686,24725475,2023-11-01 14:49:13+00:00,26839,True,Mengembalikan suntingan oleh [[Special:Contributions/114.5.212.226|114.5.212.226]] ([[User talk:114.5.212.226|bicara]]) ke revisi terakhir oleh [[User:103.108.130.11|103.108.130.11]],3304f9181aa1d361029044e3d3529d9f492dc0b0,False
+10458,Bank Indonesia,campuran,24730620,24725686,2023-11-02 13:11:15+00:00,27113,False,,e425c2c5a8b716ec2c5134b7c860bb88602d84a5,False
+10458,Bank Indonesia,campuran,24730774,24730620,2023-11-02 14:06:32+00:00,26839,False,Membatalkan 1 suntingan by [[Special:Contributions/116.206.42.116|116.206.42.116]] ([[User talk:116.206.42.116|bicara]]) ([[WP:TW|🕵️‍♂️]]),3304f9181aa1d361029044e3d3529d9f492dc0b0,False
+10458,Bank Indonesia,campuran,24755966,24730774,2023-11-09 01:24:07+00:00,26864,False,,8147a0986eb5ddb01702b236f565e948c29798c3,False
+10458,Bank Indonesia,campuran,25181641,24755966,2024-01-17 20:53:19+00:00,26991,False,/* Sebagai Lembaga yang Independen. Kemilikan swasta.Rion Baralangi  Mewakili kelompok kecil / keluarga */,8682193b5e64a79f45ef5918f280a49a08464cad,False
+10458,Bank Indonesia,campuran,25181644,25181641,2024-01-17 20:55:59+00:00,26996,False,/* Sebagai Lembaga yang Independen. Kemilikan swasta.Berinisial RB or RI  Mewakili kelompok kecil / keluarga */,dbe85c2d98856ebf97303d33d6e415f84d5134c0,False
+10458,Bank Indonesia,campuran,25181648,25181644,2024-01-17 21:01:15+00:00,26990,False,,a8ad8878ba3fd724264a3d3bc7bbfcf787373749,False
+10458,Bank Indonesia,campuran,25195608,25181648,2024-01-20 12:01:40+00:00,26974,False,,a6858df0a66e0f648f1127c076505d9f374b7a03,False
+10458,Bank Indonesia,campuran,25196294,25195608,2024-01-20 14:39:13+00:00,26864,False,Dikembalikan ke revisi 24755966 oleh [[Special:Contributions/158.140.171.61|158.140.171.61]] ([[User talk:158.140.171.61|bicara]]) ([[WP:TW|🕵️‍♂️]]),8147a0986eb5ddb01702b236f565e948c29798c3,False
+10458,Bank Indonesia,campuran,25223757,25196294,2024-01-26 21:19:23+00:00,26865,False,,8958eff636173a7d1cfa568df3ddb46ce01d6364,False
+10458,Bank Indonesia,campuran,25317174,25223757,2024-02-16 13:51:19+00:00,26878,False,,222c099e041f10137e3f2a7a87f2bc6535864439,False
+10458,Bank Indonesia,campuran,25346179,25317174,2024-02-22 08:54:21+00:00,26968,False,,7530e35970f820923700276e81461fcc2b04b0ed,False
+10458,Bank Indonesia,campuran,25346180,25346179,2024-02-22 08:54:32+00:00,26950,False,,fdf4bc2b67ac2823d633c7ed43b4e2c76abba1a8,False
+10458,Bank Indonesia,campuran,25346184,25346180,2024-02-22 08:55:26+00:00,26980,False,,0a4dda473dc43eeb6ae2cc624723f7157e59d8bf,False
+10458,Bank Indonesia,campuran,25346189,25346184,2024-02-22 08:56:03+00:00,27044,False,,104a4b2a073a6064354f3c0c78fa842769898280,False
+10458,Bank Indonesia,campuran,25481416,25346189,2024-03-27 08:25:43+00:00,27039,False,,15b032ed34f91e90e1ba0e0926d22c8046961156,False
+10458,Bank Indonesia,campuran,25560790,25481416,2024-04-11 17:46:36+00:00,27044,False,Membatalkan 1 suntingan by [[Special:Contributions/168.235.203.223|168.235.203.223]] ([[User talk:168.235.203.223|bicara]]) ([[WP:TW|🕵️‍♂️]]),104a4b2a073a6064354f3c0c78fa842769898280,False
+10458,Bank Indonesia,campuran,25560795,25560790,2024-04-11 17:51:00+00:00,27031,False,Membalikkan revisi [[Special:Diff/25317174|25317174]] oleh [[Special:Contributions/116.96.77.94|116.96.77.94]] ([[User talk:116.96.77.94|bicara]]),146a37ea0ddafcc3d4aea21d6eb83b1e26692d0f,False
+10458,Bank Indonesia,campuran,25566614,25560795,2024-04-13 16:44:12+00:00,27029,False,/* Lihat pula */,277c9be624299f7cb4945907ec27124f06d21ab9,False
+10458,Bank Indonesia,campuran,25566616,25566614,2024-04-13 16:45:12+00:00,27028,False,/* Lihat pula */,dd3351c09f292fe1f5520b3ff0d45c3a8b9fc115,False
+10458,Bank Indonesia,campuran,25566696,25566616,2024-04-13 17:51:49+00:00,27031,True,Mengembalikan suntingan oleh [[Special:Contributions/182.1.132.111|182.1.132.111]] ([[User talk:182.1.132.111|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],146a37ea0ddafcc3d4aea21d6eb83b1e26692d0f,False
+10458,Bank Indonesia,campuran,25699385,25566696,2024-05-09 19:20:02+00:00,27026,False,,cfe8f552eb1b26f0acb3224cbb4308a9ceed1d98,False
+10458,Bank Indonesia,campuran,25699396,25699385,2024-05-09 19:31:31+00:00,27031,True,Membatalkan 1 suntingan oleh [[Special:Contributions/114.10.100.153|114.10.100.153]] ([[User talk:114.10.100.153|bicara]]) ke revisi terakhir oleh Henri Aja ([[WP:TW|🕵️‍♂️]]),146a37ea0ddafcc3d4aea21d6eb83b1e26692d0f,False
+10458,Bank Indonesia,campuran,25738774,25699396,2024-05-21 07:45:13+00:00,27026,False,,cfe8f552eb1b26f0acb3224cbb4308a9ceed1d98,False
+10458,Bank Indonesia,campuran,25738776,25738774,2024-05-21 07:45:47+00:00,27031,True,Membatalkan 1 suntingan oleh [[Special:Contributions/114.10.100.65|114.10.100.65]] ([[User talk:114.10.100.65|bicara]]) ke revisi terakhir oleh Henri Aja ([[WP:TW|🕵️‍♂️]]),146a37ea0ddafcc3d4aea21d6eb83b1e26692d0f,False
+10458,Bank Indonesia,campuran,25770437,25738776,2024-05-29 15:01:31+00:00,27331,False,,9d05a1a6c963130000b071c943e870911aa0395d,False
+10458,Bank Indonesia,campuran,25770485,25770437,2024-05-29 15:11:01+00:00,27348,False,,7283708a746a3e03b4346f769bb314081006aad3,False
+10458,Bank Indonesia,campuran,25797386,25770485,2024-06-05 10:21:11+00:00,27362,False,,b1b2770e04130c3ed5876ea4ee5192094cc65cf1,False
+10458,Bank Indonesia,campuran,26108283,25797386,2024-08-01 03:16:10+00:00,27363,False,,18b0bf36ece6b84b2cc80e0988721884b8179e01,False
+10458,Bank Indonesia,campuran,26355358,26108283,2024-09-27 12:05:57+00:00,27338,False,/* Dasar Hukum */,23531afa5894757cd15b0787402024363db4d239,False
+10458,Bank Indonesia,campuran,26355359,26355358,2024-09-27 12:06:38+00:00,27321,False,/* Status dan Kedudukan */,54a3099848216c54c0393e413016612b1e52d927,False
+10458,Bank Indonesia,campuran,26355360,26355359,2024-09-27 12:07:12+00:00,27306,False,/* Tugas dan tujuan */,af0b52aecf1c082eda1466d98fb96863c9aed461,False
+10458,Bank Indonesia,campuran,26355362,26355360,2024-09-27 12:07:33+00:00,27306,False,/* Status dan kedudukan */,fff763b275a4668dc5cc4ca17cda7414e8e0bd3f,False
+10458,Bank Indonesia,campuran,26355364,26355362,2024-09-27 12:07:55+00:00,27300,False,/* Pengaturan dan pengawasan */,9ad9bcb0758a576a9388f4b3d0ee4df5cdab7e05,False
+10458,Bank Indonesia,campuran,26355366,26355364,2024-09-27 12:08:16+00:00,27300,False,/* Status dan Kedudukan */,de17ffb619581a0f36357e89b68068bcc35f7746,False
+10458,Bank Indonesia,campuran,26355367,26355366,2024-09-27 12:08:34+00:00,27300,False,/* Tugas dan Tujuan */,0bd7bf0f53d42aa824640959491ea6d9bc31535e,False
+10458,Bank Indonesia,campuran,26355369,26355367,2024-09-27 12:08:57+00:00,27300,False,/* Pengaturan dan Pengawasan */,b84a918837cd35308fbb330f64092dc43b0081f3,False
+10458,Bank Indonesia,campuran,26355370,26355369,2024-09-27 12:09:17+00:00,27297,False,/* Dewan Gubernur */,8a2be03941bb0ec2beab84d6c24c8e9fa6463a1c,False
+10458,Bank Indonesia,campuran,26355381,26355370,2024-09-27 12:12:40+00:00,26620,False,/* Daftar Gubernur */,855540296d4b0c8defc9a3ff23515a810f59c22b,False
+10458,Bank Indonesia,campuran,26355382,26355381,2024-09-27 12:13:22+00:00,26540,False,/* Daftar Gubernur */,341769395d2b07e0f0446491cf143da4e57ff334,False
+10458,Bank Indonesia,campuran,26355446,26355382,2024-09-27 12:33:07+00:00,26944,False,/* Sejarah */,1ae937e5729e203020c694a63e2261a0b3a2fb1d,False
+10458,Bank Indonesia,campuran,26606666,26355446,2024-12-05 19:05:47+00:00,26979,False,L km,c59faef1a1214e726e2be343d9b775e73a329282,False
+10458,Bank Indonesia,campuran,26606685,26606666,2024-12-05 19:12:42+00:00,26944,True,Membatalkan 1 suntingan oleh [[Special:Contributions/114.125.253.149|114.125.253.149]] ([[User talk:114.125.253.149|bicara]]) ke revisi terakhir oleh UdinIbrahim,1ae937e5729e203020c694a63e2261a0b3a2fb1d,False
+10458,Bank Indonesia,campuran,26994210,26606685,2025-03-04 17:14:43+00:00,27077,False,/* Sejarah */,ce0bf6a1f0ccd92a44fedc8627a46599142968bd,False
+10458,Bank Indonesia,campuran,27158671,26994210,2025-04-18 09:45:01+00:00,27036,True,Menurut data terbaru,b43db3c6712d24ee6ffdc27354bb41300522a212,False
+10458,Bank Indonesia,campuran,27370448,27158671,2025-06-07 02:46:22+00:00,27037,True,merubah > mengubah,27a5b8766b9579f796f76172e2b19524421a7e85,False
+10458,Bank Indonesia,campuran,27488457,27370448,2025-07-02 08:41:11+00:00,27053,False,,12c2fe081013825c5c9a11fbafa1cbb9a1730cfd,False
+10458,Bank Indonesia,campuran,27488464,27488457,2025-07-02 08:42:48+00:00,27039,False,,888f46d91a2515e424db9d0c83e49bbd2534f676,False
+10458,Bank Indonesia,campuran,27488467,27488464,2025-07-02 08:43:52+00:00,27053,False,??,0d5c57ed2ce31376d474d197ee67648edcda2d9c,False
+10458,Bank Indonesia,campuran,27524284,27488467,2025-07-11 04:49:21+00:00,27034,True,,fba29caa091419a7201ed522ecb1bde0afad5d2f,False
+10458,Bank Indonesia,campuran,27558710,27524284,2025-07-16 12:52:18+00:00,27034,True,Suku bunga,351db0e6ecff23d6712dd32502bcf1985d8eae84,False
+10458,Bank Indonesia,campuran,27630857,27558710,2025-08-03 08:54:59+00:00,27037,False,Daftar gubernur BI,8ffd9dc18fb07ce26fdb466b4d598d4baeff4d25,False
+10458,Bank Indonesia,campuran,27644554,27630857,2025-08-06 20:10:35+00:00,28714,False,/* Otoritas Moneter */,1706fa0ad4010d6d389466efb961600c49e983fc,False
+10458,Bank Indonesia,campuran,27701554,27644554,2025-08-20 11:31:21+00:00,28714,True,,96fd93bf6909b16ae23f80e8195188da0523d7cd,False
+10458,Bank Indonesia,campuran,27707240,27701554,2025-08-22 00:42:34+00:00,28851,True,,aed905d54a038230a0e6cdeeb6985b4fb745034c,False
+10458,Bank Indonesia,campuran,27724324,27707240,2025-08-24 06:01:14+00:00,28851,True,[[Wikipedia:Bot|Bot]]: amandemen → amendemen ([[WP:BI]]),bbb5d560c1dbd07f69d03981fd12fd993da5c99d,False
+10458,Bank Indonesia,campuran,27833998,27724324,2025-09-17 08:57:11+00:00,28699,True,,2b7e127ebed5f1faca3e382d5eca4447341fcd9f,False
+10458,Bank Indonesia,campuran,27905542,27833998,2025-10-01 02:40:56+00:00,28752,False,/* Pranala luar */,5c8376353114248147fd94790a059a6950ce2a70,False
+10458,Bank Indonesia,campuran,27906182,27905542,2025-10-01 04:54:05+00:00,28751,False,/* Referensi */,14f961c5fdb58bcd73daa43fdd12d09109895561,False
+10458,Bank Indonesia,campuran,27959971,27906182,2025-10-13 04:24:03+00:00,28749,True,tercermin > tecermin,65fa3094b6525815074cd442ca049add74c79cc4,False
+10458,Bank Indonesia,campuran,28353052,27959971,2025-11-06 04:15:24+00:00,28750,True,apapun > apa pun,f8dd58628034062c3547bf39ac2517159f949508,False
+10458,Bank Indonesia,campuran,28380720,28353052,2025-11-08 03:50:07+00:00,28768,False,Nama,d099c9d70c2f21d5b916fc4a2c73cb6760ba71a2,False
+10458,Bank Indonesia,campuran,28380747,28380720,2025-11-08 03:52:43+00:00,28750,True,Mengembalikan suntingan oleh [[Special:Contributions/~2025-31824-36|~2025-31824-36]] ([[User talk:~2025-31824-36|bicara]]) ke revisi terakhir oleh [[User:Rachmat04|Rachmat04]],f8dd58628034062c3547bf39ac2517159f949508,False
+10458,Bank Indonesia,campuran,28440460,28380747,2025-11-13 03:40:50+00:00,28752,True,[[Wikipedia:Bot|Bot]]: namun (di tengah kalimat) → tetapi,08e13f1f15d9f9ddc6f49cd3f8852aa9dace8bf9,False
+10458,Bank Indonesia,campuran,28530494,28440460,2025-11-18 08:21:05+00:00,28770,False,,49ff7be37249e73caa3445d0649d8e734eaba020,False
+10458,Bank Indonesia,campuran,28530681,28530494,2025-11-18 08:27:46+00:00,28752,True,Mengembalikan suntingan oleh [[Special:Contributions/~2025-34545-53|~2025-34545-53]] ([[User talk:~2025-34545-53|bicara]]) ke revisi terakhir oleh [[User:HsfBot|HsfBot]],08e13f1f15d9f9ddc6f49cd3f8852aa9dace8bf9,False
+10458,Bank Indonesia,campuran,28693246,28530681,2025-12-13 04:21:36+00:00,28754,True,disamping > di samping,a2d93b86e8a4083c2303c07971c2d77ea52be889,False
+10458,Bank Indonesia,campuran,28783369,28693246,2026-01-06 01:35:22+00:00,28744,True,Commonscat,a28aa816227179ce18627a961f43f7c92f6e26d2,False
+10458,Bank Indonesia,campuran,28786275,28783369,2026-01-07 00:45:14+00:00,28801,False,,3bc4ba9596d0e57d988ea826c31d865eebbaed16,False
+10458,Bank Indonesia,campuran,28786278,28786275,2026-01-07 00:46:51+00:00,28744,False,,a28aa816227179ce18627a961f43f7c92f6e26d2,False
+10458,Bank Indonesia,campuran,28913201,28786278,2026-01-31 08:40:41+00:00,28837,True,/* Sejarah */,d0b819155072b4619178de573ecc9b9b6b597f67,False
+10458,Bank Indonesia,campuran,28922876,28913201,2026-02-03 12:27:20+00:00,28791,False,,b1e36ac8592ee3a26588c29bb8f9e108e318e0f7,False
+10458,Bank Indonesia,campuran,28922898,28922876,2026-02-03 12:35:36+00:00,28837,False,Batalkan revisi [[Special:Diff/28922876|28922876]] oleh [[Special:Contributions/~2026-75053-7|~2026-75053-7]] ([[User talk:~2026-75053-7|bicara]]),d0b819155072b4619178de573ecc9b9b6b597f67,False
+10458,Bank Indonesia,campuran,28936714,28922898,2026-02-06 11:06:09+00:00,28855,False,/* Pranala luar */,96a66dc21e1c645032800514f27eb63cfd0054b4,False
+10458,Bank Indonesia,campuran,28943206,28936714,2026-02-08 14:34:38+00:00,28962,False,/* Daftar Gubernur BI */,b7705a5884bb72c29dc978be20cc40f45dc01f83,False
+10458,Bank Indonesia,campuran,28956769,28943206,2026-02-13 11:06:32+00:00,29050,False,,968f757c6c845a952ba0eba5a5c537a5d3e0064c,False
+10458,Bank Indonesia,campuran,28956772,28956769,2026-02-13 11:09:38+00:00,28979,False,,5db46148802d7f74ce5bdcbaa03de414c406c4a1,False
+10458,Bank Indonesia,campuran,28971903,28956772,2026-02-18 03:59:03+00:00,28994,False,,e50e836b0dddb5dc57a8160559800e9fc614e1e1,False
+10458,Bank Indonesia,campuran,29185889,28971903,2026-05-02 03:24:18+00:00,28996,False,/* */ baku,51080ede2b18be0a9963840f0149b0f44fae40a8,False
+10458,Bank Indonesia,campuran,29242976,29185889,2026-05-18 04:59:04+00:00,29076,False,/* */ Wowo rupiah melemah orang di desa nggak pake dolar kok,32c26cac7f35286adf61f57cd727bae087bd79fc,False
+10458,Bank Indonesia,campuran,29242991,29242976,2026-05-18 05:04:19+00:00,28996,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-29770-26|~2026-29770-26]] ([[User talk:~2026-29770-26|bicara]]) ke revisi terakhir oleh [[User:HyperAnd|HyperAnd]],51080ede2b18be0a9963840f0149b0f44fae40a8,False
+10458,Bank Indonesia,campuran,29311116,29242991,2026-06-04 05:20:15+00:00,29070,False,,,False
+10458,Bank Indonesia,campuran,29311136,29311116,2026-06-04 05:25:09+00:00,28996,True,Vandalism — ⛩️ [[w:id:Pengguna:Rachmat04/Tengu.js|Tengu]],51080ede2b18be0a9963840f0149b0f44fae40a8,False
+10458,Bank Indonesia,campuran,29498880,29311136,2026-07-27 15:32:53+00:00,29578,False,+PJS Gubernur dan referensi,e195037b887efa8f5cdc0a7471418987da961a66,False
+10458,Bank Indonesia,campuran,29569798,29498880,2026-08-13 05:28:38+00:00,29568,False,MOS:NOBOLD,9438819cb93597ae38c6c5370fabff3d351eacc3,False
+10458,Bank Indonesia,campuran,29686827,29569798,2026-09-02 02:41:13+00:00,29569,True,,2348a9bc80b70a1b9dc8af2163f73c21365841c2,False
+10458,Bank Indonesia,campuran,29687163,29686827,2026-09-02 05:27:30+00:00,29545,False,Perbaikan,b0a96fa97735a351620bb93cc440335efaf5e69a,False
+10458,Bank Indonesia,campuran,29690335,29687163,2026-09-02 23:01:54+00:00,29606,False,perubahan gubernur bank indonesia,1971efd315a530a2eb0b560a366c56e3875d90f6,False
+10458,Bank Indonesia,campuran,29964566,29690335,2026-09-25 11:57:06+00:00,29607,True,Bot: mengganti {{Autocommonscat1}} dengan templat standar {{Commons category}},21e9399421c22829fe781b86ff460e06832ee823,False
+10458,Bank Indonesia,campuran,30003886,29964566,2026-09-29 14:18:43+00:00,29347,False,,69239810fe4f92c9bc0075c494d2a11e737d1c20,False
+10458,Bank Indonesia,campuran,30003891,30003886,2026-09-29 14:20:16+00:00,27395,False,,68249a6750dadb0dea267bafd1a6d13f5d9b6134,False
+10458,Bank Indonesia,campuran,30003893,30003891,2026-09-29 14:20:46+00:00,27360,False,,48d761c33dd0bf40d2c1dab28ce34eceb085f4a1,False
+10458,Bank Indonesia,campuran,30003925,30003893,2026-09-29 14:25:36+00:00,29607,False,/* */,21e9399421c22829fe781b86ff460e06832ee823,False
+10458,Bank Indonesia,campuran,30085455,30003925,2026-10-18 15:40:29+00:00,29693,True,,b41bed3b72a03a5498ec058473011bbe19dc53e8,False
+10458,Bank Indonesia,campuran,30119809,30085455,2026-10-29 18:40:49+00:00,29695,False,/* */ Biar keren,eb38195c08e149dfeca42e645735aecfe30edd28,False
+10458,Bank Indonesia,campuran,30119928,30119809,2026-10-29 20:13:39+00:00,29693,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-57735-26|~2026-57735-26]] ([[User talk:~2026-57735-26|bicara]]) ke revisi terakhir oleh [[User:Medelam|Medelam]],b41bed3b72a03a5498ec058473011bbe19dc53e8,False
+26036,Gubernur Bank Indonesia,kelembagaan,1977400,1579590,2009-01-24 23:04:26+00:00,40,False,←Mengalihkan ke [[Daftar Gubernur Bank Indonesia]],f37693829873de967ab888d992895a7ca110caf7,True
+26036,Gubernur Bank Indonesia,kelembagaan,28936611,1977400,2026-02-06 10:26:51+00:00,2427,False,Menghapus pengalihan ke [[Daftar Gubernur Bank Indonesia]],131f6ca4dd1d7c22d7a787ab0f086e90bebe70c4,False
+26036,Gubernur Bank Indonesia,kelembagaan,28936612,28936611,2026-02-06 10:27:35+00:00,2477,False,,32c4be00aa8fc9171ed2056d2dd55678dd18cea7,False
+26036,Gubernur Bank Indonesia,kelembagaan,28936662,28936612,2026-02-06 10:38:49+00:00,2459,False,,62580430f321f02156bd783ba597bfcb01c2f2a7,False
+26036,Gubernur Bank Indonesia,kelembagaan,28936663,28936662,2026-02-06 10:39:07+00:00,2477,False,,32c4be00aa8fc9171ed2056d2dd55678dd18cea7,False
+26036,Gubernur Bank Indonesia,kelembagaan,29503070,28936663,2026-07-29 03:59:18+00:00,2412,False,,bb7f41cdbf959bc3393626e0a51e31c0141f9519,False
+26036,Gubernur Bank Indonesia,kelembagaan,29503071,29503070,2026-07-29 04:00:28+00:00,2415,False,,96fd5584c9bf1ad539cdec92007e5c9a166eb0f9,False
+26036,Gubernur Bank Indonesia,kelembagaan,29504217,29503071,2026-07-29 09:50:09+00:00,2492,False,,f1cf93f25cba307927bc82cbc45b0c05dbeceff2,False
+26036,Gubernur Bank Indonesia,kelembagaan,29690928,29504217,2026-09-03 01:27:11+00:00,2496,False,/* */,c9b4c40ccc927d336fbecb0f8ee00425f7a79ab4,False
+44755,Agus Martowardojo,kelembagaan,10438596,10430080,2015-12-18 13:09:08+00:00,4635,False,Menolak 2 perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/Arie Sudiar|Arie Sudiar]] dan [[Istimewa:Kontribusi pengguna/ShareMan 15|ShareMan 15]]) dan mengembalikan revisi 10210411 oleh 36.79.63.71,30e94b89966e0645ce7465cb49de9c6d0db21f40,True
+44755,Agus Martowardojo,kelembagaan,10514456,10438596,2016-01-13 10:08:37+00:00,4636,True,Robot: Perubahan kosmetika,edfdb00d7f2196e6a0cab356c2463ca64e385bfe,False
+44755,Agus Martowardojo,kelembagaan,10803452,10514456,2016-02-04 10:22:13+00:00,4633,True,/* Referensi */minor cosmetic change,894d15944794346918ce66c9ab9fa19aa945010c,False
+44755,Agus Martowardojo,kelembagaan,11593871,10803452,2016-05-21 07:14:39+00:00,4612,True,cosmetic changes,648d4b07e036ab5edcea0bf434d03a8c1416a991,False
+44755,Agus Martowardojo,kelembagaan,11855693,11593871,2016-09-17 12:28:50+00:00,4612,False,,a343a5d24eebd47d04bc32be046da699b08012b0,False
+44755,Agus Martowardojo,kelembagaan,11856639,11855693,2016-09-18 03:02:22+00:00,4612,True,←Suntingan [[Special:Contributions/180.253.86.206|180.253.86.206]] ([[User talk:180.253.86.206|bicara]]) dibatalkan ke versi terakhir oleh [[User:Rachmat-bot|Rachmat-bot]],648d4b07e036ab5edcea0bf434d03a8c1416a991,False
+44755,Agus Martowardojo,kelembagaan,12090725,11856639,2016-12-12 03:08:54+00:00,4642,False,/* Referensi */,729153f75b76803c55b6592bf38c8a4073605bbe,False
+44755,Agus Martowardojo,kelembagaan,12599734,12090725,2017-03-04 13:32:18+00:00,4634,False,,96b086ba3d3ae2acd9c7b6426e0d538bb6b95179,False
+44755,Agus Martowardojo,kelembagaan,13116394,12599734,2017-08-13 08:05:39+00:00,4635,True,cosmetic changes,2f3d6900628cd657aba2150645dde07430dd3329,False
+44755,Agus Martowardojo,kelembagaan,13264308,13116394,2017-10-24 05:37:51+00:00,2895,False,validasi data atas permintaan belian dan mengacu website resmi Bank Indonesia,37eb410cba0e2c017ff45a9500e614bc655f854c,False
+44755,Agus Martowardojo,kelembagaan,13264328,13264308,2017-10-24 05:46:02+00:00,5080,False,,b6ddc5915f0b2c61db1a754178b3363722671707,False
+44755,Agus Martowardojo,kelembagaan,13264336,13264328,2017-10-24 05:50:00+00:00,5080,False,,86510a31be6a76ffb86f33b1b258037cfe4de08e,False
+44755,Agus Martowardojo,kelembagaan,13264342,13264336,2017-10-24 05:53:15+00:00,4990,False,permintaan dari bapak Agus agar mengacu pada website resmi BI. terima kasih,3ac6b888d41ad4ae65ddc9083ed3e97fd1b10afe,False
+44755,Agus Martowardojo,kelembagaan,13264347,13264342,2017-10-24 05:55:42+00:00,5002,False,permintaan dari bapak Agus,292db41e3174fe1e574801fa86c42666f12558e2,False
+44755,Agus Martowardojo,kelembagaan,13264455,13264347,2017-10-24 06:48:36+00:00,4635,False,Menolak 5 perubahan teks terakhir dan mengembalikan revisi 13116394 oleh Rachmat-bot,2f3d6900628cd657aba2150645dde07430dd3329,False
+44755,Agus Martowardojo,kelembagaan,13267698,13264455,2017-10-26 00:49:50+00:00,4699,False,Merubah foto Agus Marto agar lebih terbaru,3e92614ac46d6e603583ead033ab39e0aef276ea,False
+44755,Agus Martowardojo,kelembagaan,13268013,13267698,2017-10-26 03:46:47+00:00,6752,False,"Penambahan profil, dan prestasi yang baru saja di raih, penambahan segmen2 agar mudah dibaca",8e83b619c7bb4b911c40e7933150366b3392c505,False
+44755,Agus Martowardojo,kelembagaan,13268156,13268013,2017-10-26 04:53:29+00:00,6752,False,/* Pendidikan Informal */,afbdc285d0c321213652faf10d7e65ee1f240d19,False
+44755,Agus Martowardojo,kelembagaan,13335276,13268156,2017-11-22 20:11:46+00:00,6751,True,Bot: Perubahan kosmetika,52f235915cf6199ea85c6a2239e2e667966aa35c,False
+44755,Agus Martowardojo,kelembagaan,13354580,13335276,2017-11-25 22:11:49+00:00,6726,False,Berkas Agus_DW_Martowardojo.jpg dibuang karena dihapus dari Commons oleh Didym,67e23b35d978c9e9120108c4a6c33b462d5dd388,False
+44755,Agus Martowardojo,kelembagaan,13447829,13354580,2017-12-16 15:41:36+00:00,6710,False,,347d0647126e0fbb801dbd6341d6dcaff38f35d8,False
+44755,Agus Martowardojo,kelembagaan,13447835,13447829,2017-12-16 15:43:31+00:00,6710,False,/* Pengalaman kerja */,d3a1e4f7471c44bf34a2ac985ed9c6685a79bbd7,False
+44755,Agus Martowardojo,kelembagaan,13688884,13447835,2018-02-09 03:53:12+00:00,6634,False,,f98c4bf912463cb9f3c0e5587a14659f038c3c5d,False
+44755,Agus Martowardojo,kelembagaan,13689786,13688884,2018-02-09 13:06:14+00:00,6655,False,,fdaef50b84362c71f2010d01aca93d9beac25f11,False
+44755,Agus Martowardojo,kelembagaan,13689846,13689786,2018-02-09 13:37:33+00:00,6655,False,,4458785902b9ec69a1dbbaa2a89432d92cd65471,False
+44755,Agus Martowardojo,kelembagaan,13716611,13689846,2018-02-20 13:32:54+00:00,6704,True,Tambahan link beberapa institusi,b74b05744cb9a04306368a7595b5018d8adeee4a,False
+44755,Agus Martowardojo,kelembagaan,13765050,13716611,2018-03-14 01:30:18+00:00,6706,True,Bot: Penggantian teks otomatis (-karir; +karier),b76501d79be4ae862e8fd49ce77bdd7ed8a72f27,False
+44755,Agus Martowardojo,kelembagaan,13894633,13765050,2018-05-10 11:53:52+00:00,6723,False,,e56ea242b9ae09bd6a466bb0c41765fadfc5d4bd,False
+44755,Agus Martowardojo,kelembagaan,13894637,13894633,2018-05-10 11:54:20+00:00,6735,False,,4b4770bfcd3832aec93de6f53b88a27ebb345024,False
+44755,Agus Martowardojo,kelembagaan,13894640,13894637,2018-05-10 11:55:13+00:00,6735,False,,59666870fe67d4dddca4aa03d8f4f3db3e440c9f,False
+44755,Agus Martowardojo,kelembagaan,13894650,13894640,2018-05-10 11:58:21+00:00,6734,False,,f0a78159de575d1e50c142ce1c78f2638be8f6a1,False
+44755,Agus Martowardojo,kelembagaan,13929643,13894650,2018-05-25 08:11:15+00:00,7064,False,Penambahan nama dan konten,3fdb5dc6c5df047ca64070750330727889467c29,False
+44755,Agus Martowardojo,kelembagaan,13943161,13929643,2018-05-30 23:37:56+00:00,7034,False,,6325fb0bfb8fec5e074687267df141bad787a55b,False
+44755,Agus Martowardojo,kelembagaan,14020765,13943161,2018-07-07 08:01:08+00:00,6992,False,,1cc38c81bbbc441754072321072fc6bae70ec050,False
+44755,Agus Martowardojo,kelembagaan,14035114,14020765,2018-07-14 03:44:04+00:00,7035,False,,2c28838cf6f44e1e0985361325398ef407518553,False
+44755,Agus Martowardojo,kelembagaan,14085359,14035114,2018-08-06 03:11:44+00:00,7033,True,Bot: Perubahan kosmetika,5b2503298b3d6b71cfd22e6ceaaee6d183313ad0,False
+44755,Agus Martowardojo,kelembagaan,14277272,14085359,2018-10-12 13:11:04+00:00,7039,False,,579ac5627d82abf2d5e563998e0edf8340db5633,False
+44755,Agus Martowardojo,kelembagaan,14281921,14277272,2018-10-15 00:21:19+00:00,7033,False,Menolak perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/Yoshua Renaldo|Yoshua Renaldo]]) dan mengembalikan revisi 14085359 oleh HsfBot,5b2503298b3d6b71cfd22e6ceaaee6d183313ad0,False
+44755,Agus Martowardojo,kelembagaan,14467577,14281921,2018-11-23 05:21:33+00:00,7032,True,Bot: Penggantian teks otomatis  (-  + ),22efa9069d696b0036973b2378e508802c8d5045,False
+44755,Agus Martowardojo,kelembagaan,14498726,14467577,2018-11-26 10:28:40+00:00,7031,True,Bot: Perubahan kosmetika,1e7b7bb0b6395a935a20d9156b35a07e131fbffa,False
+44755,Agus Martowardojo,kelembagaan,14600473,14498726,2018-12-21 00:31:04+00:00,7027,False,/* Pengalaman kerja */Perbaikan kesalahan pengetikan,0327f53a69d86cbcf9b23e33787069a733374a33,False
+44755,Agus Martowardojo,kelembagaan,14600474,14600473,2018-12-21 00:32:06+00:00,7031,False,"/* Pengalaman kerja */Perbaikan kesalahan pengetikan, penambahan konten",1e7b7bb0b6395a935a20d9156b35a07e131fbffa,False
+44755,Agus Martowardojo,kelembagaan,14601085,14600474,2018-12-21 02:50:16+00:00,7030,True,Bot: Perubahan kosmetika,0409afd4105ff82008d2bb9c480e7f47d7b46e8c,False
+44755,Agus Martowardojo,kelembagaan,14682827,14601085,2019-01-21 07:07:41+00:00,7034,False,,af356a137618b60ee71c27d16b2ec67e973c665f,False
+44755,Agus Martowardojo,kelembagaan,14682830,14682827,2019-01-21 07:09:11+00:00,6998,False,,64a30c39fd10e6874a96264c8cde8a853dff944c,False
+44755,Agus Martowardojo,kelembagaan,14682831,14682830,2019-01-21 07:09:39+00:00,7035,True,Menambah [[Kategori:Gubernur Bank Indonesia]] menggunakan [[WP:HC|HotCat]],d6f00805149d6a55c6b11d7291e3da1c6c8b03f6,False
+44755,Agus Martowardojo,kelembagaan,14682838,14682831,2019-01-21 07:11:11+00:00,6999,False,,1b5f38a055650064f0aed3846bc484cfa0600d55,False
+44755,Agus Martowardojo,kelembagaan,14835843,14682838,2019-02-24 06:22:46+00:00,6991,False,,802a04f3759c7c3c25c6015f96ae7ca282a6c626,False
+44755,Agus Martowardojo,kelembagaan,14835857,14835843,2019-02-24 06:29:10+00:00,6999,False,Membalikkan revisi 14835843 oleh [[Special:Contributions/115.178.253.202|115.178.253.202]] ([[User talk:115.178.253.202|bicara]]),1b5f38a055650064f0aed3846bc484cfa0600d55,False
+44755,Agus Martowardojo,kelembagaan,14948544,14835857,2019-03-27 23:28:27+00:00,6988,False,,524c9ad7a5e468024724b10a0f65a2dd9d7cdfd1,False
+44755,Agus Martowardojo,kelembagaan,14948545,14948544,2019-03-27 23:28:51+00:00,6999,False,,1b5f38a055650064f0aed3846bc484cfa0600d55,False
+44755,Agus Martowardojo,kelembagaan,14957183,14948545,2019-03-31 05:36:35+00:00,7154,False,/* Referensi */,55f1d496c4bc57deb3709b11e4cadea9e82cf11d,False
+44755,Agus Martowardojo,kelembagaan,14957186,14957183,2019-03-31 05:37:21+00:00,7154,False,/* Referensi */,108d77d97cf17ec744c7e7b9c992f342ed8ca276,False
+44755,Agus Martowardojo,kelembagaan,14957241,14957186,2019-03-31 05:57:18+00:00,8411,False,,b8e5954a9ad993269ea2148651371bf83fe391c8,False
+44755,Agus Martowardojo,kelembagaan,16097224,14957241,2019-10-27 05:55:40+00:00,8414,False,,195579021446ee404e07becb8c006239ff4a1377,False
+44755,Agus Martowardojo,kelembagaan,16190469,16097224,2019-11-19 04:19:12+00:00,8412,True,/* Pendidikan */,730cf792923132b73a7ee54baf0fb5995d6d033f,False
+44755,Agus Martowardojo,kelembagaan,16281341,16190469,2019-12-09 06:56:17+00:00,8443,False,/* Referensi */,4043cf9da4095f38da92738ccda1c5d4a84cce20,False
+44755,Agus Martowardojo,kelembagaan,16281358,16281341,2019-12-09 07:00:20+00:00,8517,False,/* Referensi */,57613df337d0a849f955595ab078a2bc9275e91b,False
+44755,Agus Martowardojo,kelembagaan,17531751,16281358,2020-10-21 15:51:25+00:00,8732,False,/* Pengalaman kerja */,3ed87f6cb0c864009ccef68f7172461f5a928d77,False
+44755,Agus Martowardojo,kelembagaan,17531753,17531751,2020-10-21 15:52:14+00:00,8720,False,/* Pengalaman kerja */,c0bb572051115feeb82307313867e42fdf8afb14,False
+44755,Agus Martowardojo,kelembagaan,17531865,17531753,2020-10-21 16:57:29+00:00,8574,False,,a6abbe377397910fc1d0cd641edaa95b3eaad0ab,False
+44755,Agus Martowardojo,kelembagaan,17531873,17531865,2020-10-21 17:01:57+00:00,8720,False,,c0bb572051115feeb82307313867e42fdf8afb14,False
+44755,Agus Martowardojo,kelembagaan,17531929,17531873,2020-10-21 17:27:09+00:00,8574,False,/* Pengalaman kerja */,a6abbe377397910fc1d0cd641edaa95b3eaad0ab,False
+44755,Agus Martowardojo,kelembagaan,17533143,17531929,2020-10-22 05:38:10+00:00,8628,False,,4a609fac8e8340630d5d845bf60b8817f9991d5a,False
+44755,Agus Martowardojo,kelembagaan,17533173,17533143,2020-10-22 05:50:18+00:00,8844,False,/* Pengalaman kerja */,e4bb717a20c29539f15d3f7ded93d2f4c7f55dbf,False
+44755,Agus Martowardojo,kelembagaan,17533177,17533173,2020-10-22 05:51:52+00:00,8712,False,,1c36f68852c4c3cc5ba5ceffa2e7a752953807b0,False
+44755,Agus Martowardojo,kelembagaan,17533180,17533177,2020-10-22 05:52:28+00:00,8712,False,/* Pengalaman kerja */,bbee6c0b7ff2972bfc8a559c7a00bca781c58539,False
+44755,Agus Martowardojo,kelembagaan,17533190,17533180,2020-10-22 05:54:54+00:00,8775,False,/* Pengalaman kerja */,462b9615874c7da0b459c3723ff5fa0e6d054df3,False
+44755,Agus Martowardojo,kelembagaan,17533192,17533190,2020-10-22 05:55:21+00:00,8782,False,/* Pengalaman kerja */,fecc4f43ed884d7978390490959a30143a90fc7b,False
+44755,Agus Martowardojo,kelembagaan,17533193,17533192,2020-10-22 05:56:13+00:00,8759,False,/* Pengalaman kerja */,48bda7b51e9a003352e513cb78c63a8c11f75d79,False
+44755,Agus Martowardojo,kelembagaan,17533203,17533193,2020-10-22 06:00:09+00:00,8807,False,/* Pengalaman kerja */,ab0870e618ef4f85741869c67c86f3a8aa0a7e63,False
+44755,Agus Martowardojo,kelembagaan,17533213,17533203,2020-10-22 06:03:29+00:00,8759,False,/* Pengalaman kerja */,48bda7b51e9a003352e513cb78c63a8c11f75d79,False
+44755,Agus Martowardojo,kelembagaan,17534182,17533213,2020-10-22 11:53:13+00:00,8692,False,,40bf04147688015867dd765c8c580312e9f3b799,False
+44755,Agus Martowardojo,kelembagaan,17534691,17534182,2020-10-22 14:36:35+00:00,8574,False,/* Pengalaman kerja */,a6abbe377397910fc1d0cd641edaa95b3eaad0ab,False
+44755,Agus Martowardojo,kelembagaan,17578980,17534691,2020-11-05 14:20:30+00:00,8622,False,/* Pengalaman kerja */,6fefc6106289ae7748fa461c17e2aafd33680c0c,False
+44755,Agus Martowardojo,kelembagaan,18541527,17578980,2021-06-22 02:29:26+00:00,8618,True,v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Bagian dalam templat),4d2f4d64b4709e321c86eb84926e90f6369774a9,False
+44755,Agus Martowardojo,kelembagaan,19064406,18541527,2021-09-03 10:44:35+00:00,8677,False,/* Pengalaman kerja */,2d36281841562e839b7f0fa86a0d50a2008d8348,False
+44755,Agus Martowardojo,kelembagaan,19064408,19064406,2021-09-03 10:44:53+00:00,8681,False,/* Pengalaman kerja */,c620fd6ef7eafd42ab9d072eedb09605ed6abaa0,False
+44755,Agus Martowardojo,kelembagaan,19064421,19064408,2021-09-03 10:47:55+00:00,8745,False,/* Pengalaman kerja */,edd9f6d6b8ce2331fac72b1cf3859450cc53c78c,False
+44755,Agus Martowardojo,kelembagaan,19064435,19064421,2021-09-03 10:51:12+00:00,8618,False,/* Pengalaman kerja */,4d2f4d64b4709e321c86eb84926e90f6369774a9,False
+44755,Agus Martowardojo,kelembagaan,19064500,19064435,2021-09-03 11:23:46+00:00,8681,False,/* Pengalaman kerja */,c620fd6ef7eafd42ab9d072eedb09605ed6abaa0,False
+44755,Agus Martowardojo,kelembagaan,19064556,19064500,2021-09-03 11:43:40+00:00,8618,False,/* Pengalaman kerja */,4d2f4d64b4709e321c86eb84926e90f6369774a9,False
+44755,Agus Martowardojo,kelembagaan,19261560,19064556,2021-10-14 18:41:34+00:00,8769,False,,08d1a54e54fafae8e9fac10da2d6098f2f8c85f8,False
+44755,Agus Martowardojo,kelembagaan,19419882,19261560,2021-11-16 20:17:14+00:00,8859,False,,031152213de5386abbfbac531c9f325189883809,False
+44755,Agus Martowardojo,kelembagaan,19542448,19419882,2021-12-13 03:01:34+00:00,9209,False,,6b3c538b039a3698e10554d3ca95964fd094466a,False
+44755,Agus Martowardojo,kelembagaan,19542451,19542448,2021-12-13 03:02:25+00:00,9209,False,/* Pengalaman kerja */,50bd85c3aab2634432af9c2e83c3e977bbb1cec2,False
+44755,Agus Martowardojo,kelembagaan,19542466,19542451,2021-12-13 03:06:34+00:00,9209,False,/* Pengalaman kerja */,e54627605da1432516aa90ef7019603a7a6f0eb1,False
+44755,Agus Martowardojo,kelembagaan,19542498,19542466,2021-12-13 03:12:04+00:00,10037,False,,ce19ac3b294cd9be0356dce57b460db1e5885458,False
+44755,Agus Martowardojo,kelembagaan,20488098,19542498,2022-02-03 15:08:49+00:00,10041,True,,4164d04cd3a01efa42aaff8c48357704a5ce5a8f,False
+44755,Agus Martowardojo,kelembagaan,20530643,20488098,2022-02-09 13:10:20+00:00,10041,True,/* Referensi */[[Wikipedia:Bot|Bot]]: Perubahan kosmetika,c325da0783e251c33b9401c58ecd43274ee32771,False
+44755,Agus Martowardojo,kelembagaan,20535518,20530643,2022-02-09 16:21:18+00:00,10043,True,/* Referensi */merapikan templat stub,b29b5f7216cadf7f8123ed86cd183f0e45de4d68,False
+44755,Agus Martowardojo,kelembagaan,20799833,20535518,2022-03-06 13:40:25+00:00,10049,False,"Perbaikan kesalahan ketik, Perbaikan tata bahasa",b48c0a213e647c43dccf31b5344238618a6db658,False
+44755,Agus Martowardojo,kelembagaan,20831929,20799833,2022-03-12 11:01:45+00:00,10045,False,Menghapus pranala ke halaman yang dihapus Adri Martowardojo ([[WP:TW|TW]]),cc490440e732d83a4a31c2ce96752ce9575a1609,False
+44755,Agus Martowardojo,kelembagaan,21130121,20831929,2022-05-21 05:35:29+00:00,10049,False,,b48c0a213e647c43dccf31b5344238618a6db658,False
+44755,Agus Martowardojo,kelembagaan,21236848,21130121,2022-06-14 11:25:54+00:00,10009,False,Hapus icon bendera di kotak info per [[MOS:BENDERAINFOBOX|BENDERAINFOBOX]],002fb110f7da4f332e9afaefa8a3417597a60d29,False
+44755,Agus Martowardojo,kelembagaan,21572421,21236848,2022-08-24 17:16:16+00:00,9964,False,,27635aff028d404669a19c88c1ed0a6c873ce947,False
+44755,Agus Martowardojo,kelembagaan,21790590,21572421,2022-10-14 13:00:56+00:00,9970,True,~stub,f4c7eafb870c18905222dc6776a3df126a34edd0,False
+44755,Agus Martowardojo,kelembagaan,21807527,21790590,2022-10-17 10:09:39+00:00,10001,False,,d3836dfec798c7507d821c11e10fbdfcdb1b1743,False
+44755,Agus Martowardojo,kelembagaan,22110487,21807527,2022-11-26 20:38:15+00:00,9976,True,"/* Referensi */clean up, removed stub tag",da9629f345ece98258b9cd1da03a86d6447592fe,False
+44755,Agus Martowardojo,kelembagaan,23076597,22110487,2023-03-06 11:33:53+00:00,10113,False,,85e2a48c0bc6044a8a671370ad81748f9380004f,False
+44755,Agus Martowardojo,kelembagaan,23076610,23076597,2023-03-06 11:37:37+00:00,10103,False,,d7019d2b3e3624d6fff6942bafe7a46950a60d32,False
+44755,Agus Martowardojo,kelembagaan,23076616,23076610,2023-03-06 11:38:59+00:00,10115,False,/* Pengalaman kerja */,ea3d2e6580791415efa1fc7f12c5799cdefc71cf,False
+44755,Agus Martowardojo,kelembagaan,23076638,23076616,2023-03-06 11:44:25+00:00,10185,False,/* Pengalaman kerja */,52287e6628f20464809ea9d152653bea4c51df05,False
+44755,Agus Martowardojo,kelembagaan,23076644,23076638,2023-03-06 11:47:12+00:00,10258,False,/* Pendidikan Tinggi */,095a8e2e9713539f47690ef2a2a056938fa1941e,False
+44755,Agus Martowardojo,kelembagaan,23076668,23076644,2023-03-06 11:56:40+00:00,10302,False,/* Pengalaman kerja */,2e020e491262ebd89b30e8a4bbba57d75c98d2a5,False
+44755,Agus Martowardojo,kelembagaan,23076669,23076668,2023-03-06 11:57:09+00:00,10304,False,/* Pengalaman kerja */,43861465b846554f422ae8bfc0110eebe1e4fb79,False
+44755,Agus Martowardojo,kelembagaan,23081045,23076669,2023-03-07 13:10:56+00:00,10321,False,,3a43e07f2cae4064cedaec07811b2deb2252f326,False
+44755,Agus Martowardojo,kelembagaan,23081050,23081045,2023-03-07 13:11:36+00:00,10321,False,/* Pengalaman kerja */,759a9db47da5ad72066d18ec96e3893e50af1ea3,False
+44755,Agus Martowardojo,kelembagaan,23081056,23081050,2023-03-07 13:12:47+00:00,10340,False,/* Pengalaman kerja */,2978e3aa65f282256e2c42b104d8e48d504bd3b6,False
+44755,Agus Martowardojo,kelembagaan,23081074,23081056,2023-03-07 13:16:34+00:00,10353,False,/* Riwayat Pendidikan */,e99c3a860576275ac632a0f97f4e08d931489354,False
+44755,Agus Martowardojo,kelembagaan,23081081,23081074,2023-03-07 13:19:30+00:00,10377,False,,308b2861df7a6db4601f06e788c2cecb1b00d9ad,False
+44755,Agus Martowardojo,kelembagaan,23081097,23081081,2023-03-07 13:23:43+00:00,10397,False,,314ab7cb3d3f1f00b5c297620c3556e0530ade9a,False
+44755,Agus Martowardojo,kelembagaan,23123931,23081097,2023-03-17 14:26:08+00:00,10397,False,,cbd5a19e5a55a4908011256449726234906122d8,False
+44755,Agus Martowardojo,kelembagaan,23123936,23123931,2023-03-17 14:26:40+00:00,10397,False,,7be4b72896a36dd42b16fd6df126e2e78613e4ce,False
+44755,Agus Martowardojo,kelembagaan,23123946,23123936,2023-03-17 14:29:32+00:00,10249,False,,446f9edec8dfc73deba855c4aae59a09eb243071,False
+44755,Agus Martowardojo,kelembagaan,23362053,23123946,2023-05-02 07:51:38+00:00,10083,False,Kerapian,e4d625a7958f197354abec2d2de1fa94f19ea823,False
+44755,Agus Martowardojo,kelembagaan,23808998,23362053,2023-07-07 15:03:19+00:00,10274,False,Rescuing 1 sources and tagging 0 as dead.) #IABot (v2.0.9.5,095fe5924fa9acaff590da7042708140ed0b5a1b,False
+44755,Agus Martowardojo,kelembagaan,24359896,23808998,2023-09-29 07:39:00+00:00,10272,False,,4d2fe003b682d0006481429770428b59d9f60a60,False
+44755,Agus Martowardojo,kelembagaan,24708287,24359896,2023-10-31 04:08:53+00:00,11848,False,,0f8381ef5b4a96e7f10b8a09cc8a6d1f96401d15,False
+44755,Agus Martowardojo,kelembagaan,24708295,24708287,2023-10-31 04:10:17+00:00,11718,False,,85c7a0abfc54db7893342ffd2f643946bf79facb,False
+44755,Agus Martowardojo,kelembagaan,24708310,24708295,2023-10-31 04:11:44+00:00,11713,False,,cece829d702004f40eb980333ebf29ee5e224cd6,False
+44755,Agus Martowardojo,kelembagaan,24708422,24708310,2023-10-31 04:23:43+00:00,12031,False,,91b5c08e725c4b7775b3f73e7b1ee2cf4d4e11f6,False
+44755,Agus Martowardojo,kelembagaan,24708426,24708422,2023-10-31 04:24:07+00:00,12049,False,/* Galeri */,fef5776dcad7355d5e63e27ac99262f391e83dc4,False
+44755,Agus Martowardojo,kelembagaan,24708441,24708426,2023-10-31 04:25:13+00:00,12047,False,/* Galeri */,8e31acca53584bc6da250a6672efdfb878bf4e17,False
+44755,Agus Martowardojo,kelembagaan,24708456,24708441,2023-10-31 04:26:40+00:00,12042,False,,fe61e588e90286455e992ae11836a5903edeed32,False
+44755,Agus Martowardojo,kelembagaan,24708597,24708456,2023-10-31 04:46:09+00:00,12042,False,/* Pengalaman kerja */,e1960927ed29a25c5d3861375faf0097d744c987,False
+44755,Agus Martowardojo,kelembagaan,25254330,24708597,2024-02-02 01:32:59+00:00,12070,False,,2d33b77746158c25da957c51e2eb4f40fa2c0be2,False
+44755,Agus Martowardojo,kelembagaan,25709259,25254330,2024-05-12 23:33:23+00:00,12110,False,penambahan gelar sesuai title apa yang Beliau pernah raih,9bd2052777544d48b98875e8965478ce6abe9e86,False
+44755,Agus Martowardojo,kelembagaan,25709268,25709259,2024-05-12 23:41:18+00:00,12070,False,Membalikkan revisi [[Special:Diff/25709259|25709259]] oleh [[Special:Contributions/Dmirnovv|Dmirnovv]] ([[User talk:Dmirnovv|bicara]]) Tidak ada bukti yang jelas bahwa Beliau pernah mendapatkan gelar Doktor kehormatan,2d33b77746158c25da957c51e2eb4f40fa2c0be2,False
+44755,Agus Martowardojo,kelembagaan,26083947,25709268,2024-07-25 07:44:33+00:00,12092,False,,a4f9a5cb8e20ac1d69884003a61acbae85b52f6a,False
+44755,Agus Martowardojo,kelembagaan,26083951,26083947,2024-07-25 07:45:19+00:00,12096,False,/* Pengalaman kerja */  ([[Wikipedia:QuickEdit|QuickEdit]]),a1281596dd27dd9fabbc3a9aaacb1364bc250dd9,False
+44755,Agus Martowardojo,kelembagaan,26083970,26083951,2024-07-25 07:51:40+00:00,12096,False,,9ec5419d0c55fe361c179817511a2896109ad3ec,False
+44755,Agus Martowardojo,kelembagaan,26461033,26083970,2024-10-25 11:33:58+00:00,12099,False,gelar akademik nya gak usah dicantumkan,988689e5615aa180fa34a70cd61545f8ccdaa300,False
+44755,Agus Martowardojo,kelembagaan,26467811,26461033,2024-10-27 09:27:13+00:00,12169,False,/* cleanup */ -> tidak mencantumkan gelar akademik dalam kotak info,51aa4f08623bf3546fd2e4674b2433b3378984f3,False
+44755,Agus Martowardojo,kelembagaan,26739759,26467811,2025-01-05 03:46:54+00:00,12169,True,v2.05b - Perbaikan untuk [[PW:CW]] (Referensi sebelum tanda baca),65616b7944b0ba9f3af944e2f63a30591d28d505,False
+44755,Agus Martowardojo,kelembagaan,27345210,26739759,2025-06-01 09:43:19+00:00,12177,True,/* Pengalaman kerja */,4bfa2c5118be48b6e915d33bebacff23781f1b66,False
+44755,Agus Martowardojo,kelembagaan,28222639,27345210,2025-10-29 11:16:21+00:00,12193,False,,ce087fb990a3f0d05e4b9b57234a920295aa68d7,False
+44755,Agus Martowardojo,kelembagaan,28248501,28222639,2025-10-30 12:19:52+00:00,12231,False,,70cfeb99870264e3eca7902de1a3be9d23d5f6f4,False
+44755,Agus Martowardojo,kelembagaan,29498917,28248501,2026-07-27 15:46:40+00:00,12257,False,Ditambahkan tag {{[[Templat:Resume|Resume]]}},9c7b21ea73d6a3cde6b4fcce5ad88db2ffbf2e85,False
+44755,Agus Martowardojo,kelembagaan,29622795,29498917,2026-08-23 15:16:10+00:00,12089,True,[[Wikipedia:Bot|Bot]]: penggantian parameter templat: alma_mater → education,8ee2d6c99ffbecba5bb6077aa6c0e68322f7c989,False
+44755,Agus Martowardojo,kelembagaan,29650565,29622795,2026-08-28 01:21:34+00:00,12047,True,[[Wikipedia:Bot|Bot]]: perubahan kosmetika parameter templat: [[Templat:Infobox officeholder|Infobox officeholder]],d230d3836857c3a0f8e975db18a348a90c44b130,False
+44755,Agus Martowardojo,kelembagaan,29667164,29650565,2026-08-30 03:48:07+00:00,12048,False,,d65da5b4e8dc5d92f8dd891af71ac139ffd48717,False
+44755,Agus Martowardojo,kelembagaan,30087856,29667164,2026-10-19 10:34:09+00:00,12058,False,/* Referensi */,4eedadeba75687e8a76e5369a19a1afdcaf7b39c,False
+44755,Agus Martowardojo,kelembagaan,30089832,30087856,2026-10-20 04:14:34+00:00,12059,False,/* Referensi */,dec409bbab861521b280477aa02891fc19d1a434,False
+1556001,Mirza Adityaswara,kelembagaan,9593758,8275932,2015-07-12 17:46:09+00:00,4773,True,,64cad3b7f98a144b6e553873548675d37f37a9f0,True
+1556001,Mirza Adityaswara,kelembagaan,10514581,9593758,2016-01-13 10:26:52+00:00,4769,True,Robot: Perubahan kosmetika,1438def21c3169295566da99b5634dd2dfeab1a9,False
+1556001,Mirza Adityaswara,kelembagaan,10849021,10514581,2016-02-06 05:01:57+00:00,4750,True,/* top */minor cosmetic change,2364371b8e9869b8464b555647402af05076c55f,False
+1556001,Mirza Adityaswara,kelembagaan,10866369,10849021,2016-02-06 10:48:50+00:00,4753,True,/* Referensi */minor cosmetic change,4867f841249b2bffaa20d20fd2c9753fb248cb5d,False
+1556001,Mirza Adityaswara,kelembagaan,11593899,10866369,2016-05-21 07:20:52+00:00,4754,True,cosmetic changes,807b85f80b0b8ada0fd1e2c0a5b0af14b37eb58f,False
+1556001,Mirza Adityaswara,kelembagaan,12026061,11593899,2016-11-04 05:38:39+00:00,4752,True,Robot: Perubahan kosmetika,9d76380a746de4b2a91a9e09df30174e89f3bc1d,False
+1556001,Mirza Adityaswara,kelembagaan,13264390,12026061,2017-10-24 06:14:01+00:00,2830,False,permintaan dari bapak mirza,479cea2e5cc410ced5b2e74565ed606d48fb750c,False
+1556001,Mirza Adityaswara,kelembagaan,13264407,13264390,2017-10-24 06:17:07+00:00,2806,False,permintaan dari pak mirza,48d8a211476b31d823d8ee005b3e1f6bef17a1b4,False
+1556001,Mirza Adityaswara,kelembagaan,13264441,13264407,2017-10-24 06:36:47+00:00,4752,True,←Suntingan [[Special:Contributions/Muhammad Hasyim|Muhammad Hasyim]] ([[User talk:Muhammad Hasyim|bicara]]) dibatalkan ke versi terakhir oleh [[User:AABot|AABot]],9d76380a746de4b2a91a9e09df30174e89f3bc1d,False
+1556001,Mirza Adityaswara,kelembagaan,13268392,13264441,2017-10-26 07:06:45+00:00,5908,False,Pengkinian profil Mirza Adityaswara,c2394cd75ef1e8ace9ada72e4be667b8889349c6,False
+1556001,Mirza Adityaswara,kelembagaan,13303534,13268392,2017-11-11 23:24:07+00:00,5909,True,"Bot: penggantian teks otomatis (-karir, +karier)",477f473c4d1fd45d32a64556e10196aaf4a318b8,False
+1556001,Mirza Adityaswara,kelembagaan,13335538,13303534,2017-11-23 00:12:18+00:00,5904,True,Bot: Perubahan kosmetika,4af7f4717b87d0e0c7b77b2e1168e3dcdf58736c,False
+1556001,Mirza Adityaswara,kelembagaan,13354574,13335538,2017-11-25 22:11:28+00:00,5876,False,Berkas DGS_BI_MirzaAdityaswara.jpg dibuang karena dihapus dari Commons oleh Didym,596d51a63721be68df57ed5ff1dfd8f557497e8b,False
+1556001,Mirza Adityaswara,kelembagaan,14425390,13354574,2018-11-12 13:45:41+00:00,5880,True,Bot: Penggantian teks otomatis  (- di tahun + pada tahun),f415fa0507909cefeed44fc46bf280b404022e52,False
+1556001,Mirza Adityaswara,kelembagaan,21236850,14425390,2022-06-14 11:26:18+00:00,5838,False,Hapus icon bendera di kotak info per [[MOS:BENDERAINFOBOX|BENDERAINFOBOX]],cb7017688f775b1ec59bdb60d74382c5784d26f6,False
+1556001,Mirza Adityaswara,kelembagaan,22191651,21236850,2022-12-02 06:06:19+00:00,5808,True,"/* Referensi */clean up, removed stub tag",49523a243c8ef8aaa2f583a6d177516ee0caf13e,False
+1556001,Mirza Adityaswara,kelembagaan,23834565,22191651,2023-07-11 07:25:10+00:00,5820,False,/* Referensi */Bagian dari pemeliharaan [[Kategori:Tokoh Minangkabau]],19f6c8c7f8cee7aa99e185d75f2fee05c1d37891,False
+1556001,Mirza Adityaswara,kelembagaan,24035377,23834565,2023-08-19 01:55:19+00:00,5832,False,,3203788cfd7ec1618079bd94ccfb549f84e292bf,False
+1556001,Mirza Adityaswara,kelembagaan,24035379,24035377,2023-08-19 01:56:15+00:00,5836,False,,30c65390768d5915ee281f514e3dbba86ccd058f,False
+1556001,Mirza Adityaswara,kelembagaan,24662661,24035379,2023-10-26 16:11:18+00:00,5880,False,Added {{[[Template:More citations needed|More citations needed]]}} tag([[WP:TW|Tw]]),b395ee782c930fb3486c4049cf61213cf6e3606c,False
+1556001,Mirza Adityaswara,kelembagaan,25305103,24662661,2024-02-13 13:49:26+00:00,6102,False,,7f81a928e9b060cc0a9e3192bc53dafebd322d36,False
+1556001,Mirza Adityaswara,kelembagaan,25371199,25305103,2024-02-26 23:30:46+00:00,6122,True,Wikifisasi,8a5d4078b1ce3531943dd645a4ba425a435279f0,False
+1556001,Mirza Adityaswara,kelembagaan,27797099,25371199,2025-09-09 04:06:18+00:00,6208,False,/* Referensi */ https://www.ojk.go.id/id/tentang-ojk/Pages/dewan-komisioner.aspx,266f93bede49b68fc277c1e7e0b410a54176e10f,False
+1556001,Mirza Adityaswara,kelembagaan,28046421,27797099,2025-10-17 03:01:44+00:00,6225,False,[[Wikipedia:bot|Bot]]: menambah [[Bantuan:Pengawasan otoritas|pengawasan otoritas]] berdasarkan item Wikidata [[d:Q17410732|Q17410732]] (penanda: [[d:Property:P13591|P13591]]),87562e004704da81bb0e374878a9a77e27fef361,False
+1556001,Mirza Adityaswara,kelembagaan,28123520,28046421,2025-10-21 06:42:48+00:00,6356,False,Karir,66e7550c8a33d6be4ae283f7167055d613616f80,False
+1556001,Mirza Adityaswara,kelembagaan,28123561,28123520,2025-10-21 06:49:27+00:00,6225,True,"[[Wikipedia:Pengembali revisi|Membatalkan]] suntingan oleh [[Istimewa:Kontribusi pengguna/~2025-29510-59|~2025-29510-59]] ([[Pembicaraan pengguna:~2025-29510-59|bicara]]) ke revisi terakhir oleh HsfBot: konten tanpa referensi, silakan cantumkan [[Wikipedia:Sumber tepercaya|sumber terpercaya]]",87562e004704da81bb0e374878a9a77e27fef361,False
+1556001,Mirza Adityaswara,kelembagaan,29999995,28123561,2026-09-29 00:18:49+00:00,6276,False,,b0a586ba7930b2cb707915a0ba2b801cf083f078,False
+2482063,Perry Warjiyo,kelembagaan,13300232,0,2017-11-10 10:42:46+00:00,4449,False,Perubahan didasarkan kutipan,6cfee469cc8e409e2340431688fe13cdd0a42b35,False
+2482063,Perry Warjiyo,kelembagaan,13300266,13300232,2017-11-10 10:57:39+00:00,4475,True,paragraf berpoin,21f2207352d9040acdc0208cbc34007c5fd2bae1,False
+2482063,Perry Warjiyo,kelembagaan,13300323,13300266,2017-11-10 11:44:23+00:00,4478,False,Referensi,1c93fa1526c26c299d1f47fdfde06af6ba0a45da,False
+2482063,Perry Warjiyo,kelembagaan,13300609,13300323,2017-11-10 15:11:30+00:00,4478,True,Mimihitam memindahkan halaman [[Perry warjiyo]] ke [[Perry Warjiyo]],1c93fa1526c26c299d1f47fdfde06af6ba0a45da,False
+2482063,Perry Warjiyo,kelembagaan,13300618,13300609,2017-11-10 15:13:16+00:00,4509,True,Menambah [[Kategori:Ekonom Indonesia]] menggunakan [[WP:HC|HotCat]],acee6869ec40d82faf402dee25a2ec6341826801,False
+2482063,Perry Warjiyo,kelembagaan,13303555,13300618,2017-11-11 23:25:34+00:00,4510,True,"Bot: penggantian teks otomatis (-karir, +karier)",5d2645069615485e1d056a8af528738c7b99a588,False
+2482063,Perry Warjiyo,kelembagaan,13335769,13303555,2017-11-23 02:11:51+00:00,4508,True,Bot: Perubahan kosmetika,06566cbc85b848877e7292009f2c72f1bf91d762,False
+2482063,Perry Warjiyo,kelembagaan,13354573,13335769,2017-11-25 22:11:21+00:00,4486,False,Berkas DG_BI_PerryWarjiyo.jpg dibuang karena dihapus dari Commons oleh Didym,29c3954b851ba67d05a37f3c4873a75dd75ff7a9,False
+2482063,Perry Warjiyo,kelembagaan,13434783,13354573,2017-12-11 15:59:41+00:00,4499,True,Bot: Menambahkan tag <references /> yang hilang,ce029d4dd6163eedf6509a68b677eb9a6cd4af8f,False
+2482063,Perry Warjiyo,kelembagaan,13725487,13434783,2018-02-25 01:26:07+00:00,4573,False,"+Almamater, Koreksi Lowa State University seharusnya Iowa State University",88a1acb6ffcbd9fc6658f712f748c4e9a90212ba,False
+2482063,Perry Warjiyo,kelembagaan,13794465,13725487,2018-03-28 05:24:40+00:00,4608,False,,995be835748540c856e9ed1c716e0d5ebddadb18,False
+2482063,Perry Warjiyo,kelembagaan,13797418,13794465,2018-03-29 06:35:18+00:00,4641,False,/* Pengalaman Kerja */,6750700a19dcf6fdb0e60cdf8e00ec5ba4411d0b,False
+2482063,Perry Warjiyo,kelembagaan,13797421,13797418,2018-03-29 06:35:59+00:00,4641,False,/* Pengalaman Kerja */,78653514680db1bdb005c5d84730b3b91a782089,False
+2482063,Perry Warjiyo,kelembagaan,13841723,13797421,2018-04-18 03:06:26+00:00,5403,False,,a0817e349f0954015f79f8f7acc2e3c8e7fad2f3,False
+2482063,Perry Warjiyo,kelembagaan,13841725,13841723,2018-04-18 03:10:06+00:00,5582,False,,ea9ed5028903e34206eac3ac49eefee3894e0779,False
+2482063,Perry Warjiyo,kelembagaan,13894639,13841725,2018-05-10 11:54:54+00:00,5621,False,,6757daebfd5028c0c6d1a984cfb4ee63e711bfb9,False
+2482063,Perry Warjiyo,kelembagaan,13894649,13894639,2018-05-10 11:57:52+00:00,5620,False,,572766711ffeeef683391b4fe6399d345aeba924,False
+2482063,Perry Warjiyo,kelembagaan,13907033,13894649,2018-05-16 01:50:48+00:00,5677,False,,a03ef256b595ebe80760b748d802f72d4c7b08f2,False
+2482063,Perry Warjiyo,kelembagaan,13907036,13907033,2018-05-16 01:51:10+00:00,5711,True,Menambah [[Kategori:Tokoh dari Sukoharjo]] menggunakan [[WP:HC|HotCat]],7b0b1e464197a3264da676a345587f784d4e97b3,False
+2482063,Perry Warjiyo,kelembagaan,14020766,13907036,2018-07-07 08:01:40+00:00,5721,False,,210fcb1b1eded6082ae551365266f4618d346c34,False
+2482063,Perry Warjiyo,kelembagaan,14020767,14020766,2018-07-07 08:02:21+00:00,5766,False,,49b70bd3288eb7e206c3135a4989fa2236bc28d6,False
+2482063,Perry Warjiyo,kelembagaan,14133282,14020767,2018-08-23 23:51:54+00:00,5793,False,,20d5a5b4e0d4e7a8c1fcae39cb705b9f12de6a66,False
+2482063,Perry Warjiyo,kelembagaan,14137386,14133282,2018-08-26 00:02:01+00:00,5766,False,Menolak perubahan teks terakhir (oleh [[Istimewa:Kontribusi pengguna/180.252.185.111|180.252.185.111]]) dan mengembalikan revisi 14020767 oleh Achmadmaulanaibr,49b70bd3288eb7e206c3135a4989fa2236bc28d6,False
+2482063,Perry Warjiyo,kelembagaan,14472892,14137386,2018-11-23 16:08:38+00:00,5767,True,Bot: Penggantian teks otomatis  (-Karir +Karier),e6ce03ddbb4352ef7c27a7555aaf02d6e54e7e31,False
+2482063,Perry Warjiyo,kelembagaan,14490793,14472892,2018-11-25 01:51:40+00:00,5759,True,Bot: Penggantian teks otomatis  (-  + ),8800a30af72c25bc1de1b8f6cb93363786b393c4,False
+2482063,Perry Warjiyo,kelembagaan,14505633,14490793,2018-11-28 03:25:30+00:00,5756,True,Bot: Perubahan kosmetika,512d8e5463472117d138510a25ae31785b8d3b3d,False
+2482063,Perry Warjiyo,kelembagaan,14984740,14505633,2019-04-10 10:47:59+00:00,5826,False,,fffbeee4840996e2fbd2596c735098a19f87515b,False
+2482063,Perry Warjiyo,kelembagaan,14984743,14984740,2019-04-10 10:48:24+00:00,5756,False,,512d8e5463472117d138510a25ae31785b8d3b3d,False
+2482063,Perry Warjiyo,kelembagaan,15222592,14984743,2019-06-14 20:10:01+00:00,5755,True,Perubahan kosmetik tanda baca,22907004e3eeb4449815978fb58c31f97aa3b24c,False
+2482063,Perry Warjiyo,kelembagaan,15411683,15222592,2019-08-02 06:40:41+00:00,5817,False,,e2880b01db7646aea54c3ad0a530d687d3d1a408,False
+2482063,Perry Warjiyo,kelembagaan,15411685,15411683,2019-08-02 06:41:12+00:00,5755,False,,22907004e3eeb4449815978fb58c31f97aa3b24c,False
+2482063,Perry Warjiyo,kelembagaan,16282360,15411685,2019-12-09 11:06:45+00:00,5793,False,Perbaikan kesalahan ketik,245d35f50453a0f4439cebb3e28b3447c6be8786,False
+2482063,Perry Warjiyo,kelembagaan,16282493,16282360,2019-12-09 11:44:10+00:00,5755,True,←Suntingan [[Special:Contributions/Botswanesia28|Botswanesia28]] ([[User talk:Botswanesia28|bicara]]) dibatalkan ke versi terakhir oleh [[User:111.95.38.51|111.95.38.51]],22907004e3eeb4449815978fb58c31f97aa3b24c,False
+2482063,Perry Warjiyo,kelembagaan,16645923,16282493,2020-03-09 14:33:58+00:00,5756,True,Gabungin paragraf,00d249e84b842874d4fab17a9bb869dbee87b55e,False
+2482063,Perry Warjiyo,kelembagaan,17422922,16645923,2020-09-20 11:57:26+00:00,5760,False,,929a8a39d991b6c2d6a24e3e1fb903a9bb560ce4,False
+2482063,Perry Warjiyo,kelembagaan,18288215,17422922,2021-04-23 21:31:11+00:00,5861,False,,86c84849ed38fbdf83880359365bc63cec05e62c,False
+2482063,Perry Warjiyo,kelembagaan,18288217,18288215,2021-04-23 21:31:56+00:00,5760,True,Suntingan [[Special:Contributions/182.0.200.198|182.0.200.198]] ([[User talk:182.0.200.198|bicara]]) dibatalkan ke versi terakhir oleh [[User:Afria Nuswantara|Afria Nuswantara]],929a8a39d991b6c2d6a24e3e1fb903a9bb560ce4,False
+2482063,Perry Warjiyo,kelembagaan,18288613,18288217,2021-04-24 00:33:11+00:00,5943,False,Rezeky,4b5184e26cb4752e8f8909d74ec5fd2a0d359366,False
+2482063,Perry Warjiyo,kelembagaan,18289776,18288613,2021-04-24 08:08:35+00:00,5760,True,Suntingan [[Special:Contributions/182.0.203.194|182.0.203.194]] ([[User talk:182.0.203.194|bicara]]) dibatalkan ke versi terakhir oleh [[User:David Wadie Fisher-Freberg|David Wadie Fisher-Freberg]],929a8a39d991b6c2d6a24e3e1fb903a9bb560ce4,False
+2482063,Perry Warjiyo,kelembagaan,18926731,18289776,2021-08-06 06:28:20+00:00,5760,True,"v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Tanda baca setelah kode ""<nowiki></ref></nowiki>"")",94591120d4315c9dc717bd1892bf0b7e40bc3f3d,False
+2482063,Perry Warjiyo,kelembagaan,19261562,18926731,2021-10-14 18:44:12+00:00,6092,False,,809dce33ef2b545fdd11be02390d026d48f6ce5a,False
+2482063,Perry Warjiyo,kelembagaan,19261563,19261562,2021-10-14 18:45:27+00:00,6179,False,,9f0141b9ed5d406a1c1b2c06d6bc431e41838065,False
+2482063,Perry Warjiyo,kelembagaan,19501985,19261563,2021-12-03 10:27:34+00:00,6176,True,/* Riwayat Hidup */,417aff146c889b3876ea611438c5bcbda07c484d,False
+2482063,Perry Warjiyo,kelembagaan,20769902,19501985,2022-03-01 11:54:18+00:00,6181,False,"Perbaikan kesalahan ketik, Perbaikan tata bahasa",21f0a1028bfda3964b36189492772e654640fda7,False
+2482063,Perry Warjiyo,kelembagaan,20769909,20769902,2022-03-01 11:54:41+00:00,6168,False,"Perbaikan kesalahan ketik, Perbaikan tata bahasa",4f35495bd65930a8ca2f173938abde0483ad36b3,False
+2482063,Perry Warjiyo,kelembagaan,21289738,20769909,2022-06-25 16:15:52+00:00,6147,True,"/* top */hapus templat bendera per [[MOS:IKON]], removed: {{negara|Indonesia}}",15e1c6ffe0b2188ef8ca2becb9b940937a649353,False
+2482063,Perry Warjiyo,kelembagaan,21559414,21289738,2022-08-22 12:34:34+00:00,6213,True,Gelar Pendidikan Perry Warjiyo,b09797214c5b60a230274d8faa74b18ba8392b64,False
+2482063,Perry Warjiyo,kelembagaan,21610245,21559414,2022-09-03 01:31:44+00:00,6235,False,,57dce529f261ed2e13f25f2c3ab507383584d160,False
+2482063,Perry Warjiyo,kelembagaan,22081362,21610245,2022-11-23 13:15:03+00:00,6237,True,/* Pendidikan */ Perbaikan Gelar,00b31bc1aefedf671224b54975c53a19739bbef4,False
+2482063,Perry Warjiyo,kelembagaan,22494755,22081362,2022-12-27 15:22:00+00:00,6548,False,Rescuing 2 sources and tagging 0 as dead.) #IABot (v2.0.9.2,080bacb9630bffff7fcaeb22a0128eaffb3411e7,False
+2482063,Perry Warjiyo,kelembagaan,23361987,22494755,2023-05-02 07:21:34+00:00,6853,False,Pembaruan,aca7e9b7d1a0754bcf5624f78d5fbb11674f7546,False
+2482063,Perry Warjiyo,kelembagaan,23415047,23361987,2023-05-07 10:16:05+00:00,7006,False,Rescuing 1 sources and tagging 0 as dead.) #IABot (v2.0.9.3,4a37328d1e82e7cd9068cdf78159331bb4f3bcd0,False
+2482063,Perry Warjiyo,kelembagaan,25254318,23415047,2024-02-02 01:25:36+00:00,7034,False,,70346f9f84ebcb44cf8f7b47f504ce84a6bfcb77,False
+2482063,Perry Warjiyo,kelembagaan,26446811,25254318,2024-10-22 12:12:48+00:00,7058,False,,4225a5b95fd07806c0b5bd92d3cdf06bc79d5b6d,False
+2482063,Perry Warjiyo,kelembagaan,26610857,26446811,2024-12-06 16:27:57+00:00,7041,True,,73bc76bbf4ae79174f7a5717fb0721d04291fddf,False
+2482063,Perry Warjiyo,kelembagaan,26971029,26610857,2025-02-26 15:44:17+00:00,7102,False,,e3c48ac1f51e5eac8afff9d5fc6a44427b146938,False
+2482063,Perry Warjiyo,kelembagaan,26971030,26971029,2025-02-26 15:44:37+00:00,7102,False,,a852c14fe5e6412244b7a7ebe939da6e103b31bb,False
+2482063,Perry Warjiyo,kelembagaan,26971033,26971030,2025-02-26 15:45:03+00:00,7104,False,,4afbc12a4f02698c7e8b29b313914f4b2eb3f9b5,False
+2482063,Perry Warjiyo,kelembagaan,26971038,26971033,2025-02-26 15:45:48+00:00,7121,False,,bbf88e6385d243dda09e12ab3d32b32543cebd59,False
+2482063,Perry Warjiyo,kelembagaan,27741666,26971038,2025-08-26 09:35:31+00:00,7123,False,,b3daa053b7fe93f1f6a98e6db91f6fadeb06aeef,False
+2482063,Perry Warjiyo,kelembagaan,27754831,27741666,2025-08-29 04:05:03+00:00,7898,False,,df281bce5cad3a8376beaef21fa5612c51e170f3,False
+2482063,Perry Warjiyo,kelembagaan,28061737,27754831,2025-10-17 10:05:15+00:00,7909,False,"[[Wikipedia:bot|Bot]]: menambah [[Bantuan:Pengawasan otoritas|pengawasan otoritas]] berdasarkan item Wikidata [[d:Q51417348|Q51417348]] (penanda: [[d:Property:P213|P213]], [[d:Property:P214|P214]], [[d:Property:P691|P691]], [[d:Property:P8189|P8189]], [[d:Property:P13591|P13591]])",f2dc97e020c9020da509b697c3b478a9d35fdf30,False
+2482063,Perry Warjiyo,kelembagaan,28471701,28061737,2025-11-14 02:53:53+00:00,7909,True,[clean up] - [[Wikipedia:ProyekWiki Biografi|ProyekWiki Biografi]],f50daaba81d900b85057520826de2cd07cde7c61,False
+2482063,Perry Warjiyo,kelembagaan,28894841,28471701,2026-01-26 12:00:36+00:00,7843,False,,e834a100925763b52c9e76bb5bd3d8bb3f247ef9,False
+2482063,Perry Warjiyo,kelembagaan,28956776,28894841,2026-02-13 11:11:31+00:00,7651,False,,127ad639b119cfc60ac63d6d9f5c119b6cd30760,False
+2482063,Perry Warjiyo,kelembagaan,29242966,28956776,2026-05-18 04:54:56+00:00,7733,False,/* */,de3fd78fca3e4a41f2fc9b014991a4417aa6504e,False
+2482063,Perry Warjiyo,kelembagaan,29242967,29242966,2026-05-18 04:54:58+00:00,7651,True,Mengembalikan 1 suntingan oleh [[Special:Contributions/~2026-29770-26|~2026-29770-26]] ([[User talk:~2026-29770-26|bicara]]) ke revisi terakhir oleh [[User:Jupiter97|Jupiter97]],127ad639b119cfc60ac63d6d9f5c119b6cd30760,False
+2482063,Perry Warjiyo,kelembagaan,29246224,29242967,2026-05-19 00:47:17+00:00,6891,False,/* Riwayat Hidup */,44f5d4eaac7773bd29d446426ea11c7eb2231974,False
+2482063,Perry Warjiyo,kelembagaan,29253868,29246224,2026-05-21 02:15:02+00:00,6918,False,/* */,91e65589148e4e461e7d658a5636c3492241f93b,False
+2482063,Perry Warjiyo,kelembagaan,29253876,29253868,2026-05-21 02:17:38+00:00,6891,True,Mengembalikan suntingan oleh [[Istimewa:Kontribusi/~2026-30391-67|~2026-30391-67]] ([[User talk:~2026-30391-67|bicara]]) ke revisi terakhir oleh [[Istimewa:Kontribusi/Rahmatdenas|Rahmatdenas]]: Yang anda berikan itu adalah opini ([[WP:FT|🦊 FoxTools]]),44f5d4eaac7773bd29d446426ea11c7eb2231974,False
+2482063,Perry Warjiyo,kelembagaan,29330692,29253876,2026-06-09 10:16:13+00:00,6834,False,/* */,b9167248bc74df4664b4600bbd34467f552f5323,False
+2482063,Perry Warjiyo,kelembagaan,29330749,29330692,2026-06-09 11:04:22+00:00,6891,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-33999-81|~2026-33999-81]] secara massal: -> rv; LTA Politikus ([[WP:MassRollback|MassRollback]]),44f5d4eaac7773bd29d446426ea11c7eb2231974,False
+2482063,Perry Warjiyo,kelembagaan,29344706,29330749,2026-06-14 06:21:55+00:00,6834,False,/* */,a9d85ab738bcca8f36268b5df7b9a2d08877254b,False
+2482063,Perry Warjiyo,kelembagaan,29344707,29344706,2026-06-14 06:22:21+00:00,6806,False,/* */,4395715e7f7ffc516cd041b4bc72182bbee247da,False
+2482063,Perry Warjiyo,kelembagaan,29344988,29344707,2026-06-14 08:13:15+00:00,6891,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-34835-98|~2026-34835-98]] ([[User talk:~2026-34835-98|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],44f5d4eaac7773bd29d446426ea11c7eb2231974,False
+2482063,Perry Warjiyo,kelembagaan,29362176,29344988,2026-06-18 23:58:32+00:00,6834,False,/* */,b9167248bc74df4664b4600bbd34467f552f5323,False
+2482063,Perry Warjiyo,kelembagaan,29362178,29362176,2026-06-18 23:59:08+00:00,6801,False,/* */,372ebfa59f221472aae3ed9bee166285d15b0f21,False
+2482063,Perry Warjiyo,kelembagaan,29362553,29362178,2026-06-19 02:13:13+00:00,6891,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-35543-88|~2026-35543-88]] ([[User talk:~2026-35543-88|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],44f5d4eaac7773bd29d446426ea11c7eb2231974,False
+2482063,Perry Warjiyo,kelembagaan,29435451,29362553,2026-07-09 07:39:42+00:00,6892,False,,db46c611272f5c7bc8ca1285cc78b995d044fbf3,False
+2482063,Perry Warjiyo,kelembagaan,29468211,29435451,2026-07-17 06:10:47+00:00,6801,False,/* */,4a2734ec83bff2130c59f45f725eef9d3c5ff6a8,False
+2482063,Perry Warjiyo,kelembagaan,29468251,29468211,2026-07-17 06:28:25+00:00,6892,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-40083-47|~2026-40083-47]] ([[User talk:~2026-40083-47|bicara]]) ke revisi terakhir oleh [[User:~2026-39052-72|~2026-39052-72]],db46c611272f5c7bc8ca1285cc78b995d044fbf3,False
+2482063,Perry Warjiyo,kelembagaan,29496824,29468251,2026-07-27 01:43:45+00:00,6975,False,Resmi Perry Warjiyo Mengundurkan diri dari jabatan Gubernur BI,175c16b7e5906927f304f87de771981cb725c8a4,False
+2482063,Perry Warjiyo,kelembagaan,29496869,29496824,2026-07-27 02:29:45+00:00,6986,False,Perbaikan kesalahan ketik,176a09c553e782eb916c957fd494734b9a2b8bbf,False
+2482063,Perry Warjiyo,kelembagaan,29497004,29496869,2026-07-27 03:24:28+00:00,7013,True,,8e8e317353c69402f54f1e3207722bcac0622fd3,False
+2482063,Perry Warjiyo,kelembagaan,29497320,29497004,2026-07-27 05:34:21+00:00,7012,False,adaalah menjadi adalah,329aa576c9475c8099618e7f8c508dc83c1053f1,False
+2482063,Perry Warjiyo,kelembagaan,29498172,29497320,2026-07-27 11:31:22+00:00,7012,True,,4c6b4a2360bf8160db0e034bd201ec86a45931dd,False
+2482063,Perry Warjiyo,kelembagaan,29532639,29498172,2026-08-06 10:35:37+00:00,6955,False,/* */,0f9896d4b24bc85acb3ce87324a13988ee495436,False
+2482063,Perry Warjiyo,kelembagaan,29532642,29532639,2026-08-06 10:37:14+00:00,6923,False,/* */,1a651ab6119d0eef2ef07c2c1878176d34f94317,False
+2482063,Perry Warjiyo,kelembagaan,29532650,29532642,2026-08-06 10:46:15+00:00,7012,True,Membatalkan 2 suntingan oleh [[Istimewa:Kontribusi/~2026-43359-49|~2026-43359-49]] ([[Pembicaraan pengguna:~2026-43359-49|bicara]]) ke revisi terakhir oleh Rizki Hargianto Putra,4c6b4a2360bf8160db0e034bd201ec86a45931dd,False
+2482063,Perry Warjiyo,kelembagaan,29534888,29532650,2026-08-06 23:29:15+00:00,6923,False,/* */,9a712f654e5263fc5f2ecd0464497fe743967e3c,False
+2482063,Perry Warjiyo,kelembagaan,29534950,29534888,2026-08-06 23:46:47+00:00,7012,True,Membalikkan [[Special:Diff/29532650/29534888|suntingan]] oleh ~2026-43313-63 ke revisi sebelumnya oleh BONE2024 · [[w:id:Pengguna:Rachmat04/Tengu.js|⛩️]],4c6b4a2360bf8160db0e034bd201ec86a45931dd,False
+2482063,Perry Warjiyo,kelembagaan,29539168,29534950,2026-08-08 07:04:32+00:00,6921,False,/* */,1794d49ba92c2422d7fa6151a26e3dda6f6e88bc,False
+2482063,Perry Warjiyo,kelembagaan,29539269,29539168,2026-08-08 07:30:14+00:00,7012,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-43735-53|~2026-43735-53]] ([[Pembicaraan pengguna:~2026-43735-53|bicara]]) ke revisi terakhir oleh Rachmat04,4c6b4a2360bf8160db0e034bd201ec86a45931dd,False
+2482063,Perry Warjiyo,kelembagaan,29597001,29539269,2026-08-19 00:05:28+00:00,6923,False,/* */,1a651ab6119d0eef2ef07c2c1878176d34f94317,False
+2482063,Perry Warjiyo,kelembagaan,29597810,29597001,2026-08-19 03:59:05+00:00,7012,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-45284-83|~2026-45284-83]] ([[User talk:~2026-45284-83|bicara]]) ke revisi terakhir oleh [[User:BONE2024|BONE2024]],4c6b4a2360bf8160db0e034bd201ec86a45931dd,False
+2482063,Perry Warjiyo,kelembagaan,29688107,29597810,2026-09-02 08:34:51+00:00,7005,False,Perbaikan,afd7cc6befb909dd8ec3b79aaaefd3d656f56d82,False
+2482063,Perry Warjiyo,kelembagaan,29688112,29688107,2026-09-02 08:35:25+00:00,7009,False,Perbaikan,8a491d7381dd1611ca100d0e91735c14a910765d,False
+2482063,Perry Warjiyo,kelembagaan,29867067,29688112,2026-09-18 02:01:00+00:00,7014,True,Bot: perbarui parameter CS1: konversi dead-url→url-status,ae085bd8725ffeddbffa5c57fcc2c1c1f432a8cb,False
+2482063,Perry Warjiyo,kelembagaan,29913368,29867067,2026-09-19 06:48:06+00:00,6923,False,/* */,dca9208d2009c41cadff6d3bca044121acf1c10c,False
+2482063,Perry Warjiyo,kelembagaan,29913455,29913368,2026-09-19 07:13:07+00:00,7014,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-50578-02|~2026-50578-02]] ([[User talk:~2026-50578-02|bicara]]) ke revisi terakhir oleh [[User:HsfBot|HsfBot]],ae085bd8725ffeddbffa5c57fcc2c1c1f432a8cb,False
+2482063,Perry Warjiyo,kelembagaan,29916866,29913455,2026-09-19 23:46:43+00:00,6902,False,/* */,44d7a084b61779e95fb0081ed847f5942a0858f9,False
+2482063,Perry Warjiyo,kelembagaan,29916983,29916866,2026-09-20 00:28:54+00:00,7014,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-50673-58|~2026-50673-58]] ([[Pembicaraan pengguna:~2026-50673-58|bicara]]) ke revisi terakhir oleh Henri Aja,ae085bd8725ffeddbffa5c57fcc2c1c1f432a8cb,False
+2482063,Perry Warjiyo,kelembagaan,29917025,29916983,2026-09-20 00:39:36+00:00,7846,False,/* Riwayat Hidup */,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,29923971,29917025,2026-09-21 00:13:03+00:00,7730,False,/* */,b950457f6462445fb52f472d55d94b5a204a78b5,False
+2482063,Perry Warjiyo,kelembagaan,29926591,29923971,2026-09-21 06:09:41+00:00,7846,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-50887-69|~2026-50887-69]] ([[User talk:~2026-50887-69|bicara]]) ke revisi terakhir oleh [[User:MesinKetik|MesinKetik]],8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,29939055,29926591,2026-09-22 06:42:31+00:00,7724,False,/* */,128a54c8c60cc4b117259a1abe21b9e3c3138f9c,False
+2482063,Perry Warjiyo,kelembagaan,29939314,29939055,2026-09-22 07:44:35+00:00,7846,True,-> rv; LTA Politikus,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30006125,29939314,2026-09-30 07:15:03+00:00,7681,False,/* */,3d17fccf0d0c00c383d3d04cbb3893d1bcc7763e,False
+2482063,Perry Warjiyo,kelembagaan,30006130,30006125,2026-09-30 07:15:54+00:00,7680,False,/* */,f74649b4bee52c68d473990ffb3b9b0511bc8007,False
+2482063,Perry Warjiyo,kelembagaan,30007052,30006130,2026-09-30 11:07:42+00:00,7846,True,-> rv suntingan oleh [[Istimewa:Kontribusi_pengguna/~2026-52551-86|~2026-52551-86]]; LTA Politikus,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30014676,30007052,2026-10-01 23:56:18+00:00,7674,False,/* */,a00b8ea324df530189ccc3a12599a6f394205ded,False
+2482063,Perry Warjiyo,kelembagaan,30014677,30014676,2026-10-01 23:56:45+00:00,7680,False,/* */,5dd71bfce3d8a468d904b959adfc291d42cbbdb0,False
+2482063,Perry Warjiyo,kelembagaan,30014678,30014677,2026-10-01 23:57:02+00:00,7690,False,/* */,1a07cb6a5259dd7c8ce552e325ff6f7910fb1668,False
+2482063,Perry Warjiyo,kelembagaan,30014699,30014678,2026-10-02 00:13:48+00:00,7846,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-52725-00|~2026-52725-00]] ([[User talk:~2026-52725-00|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30051074,30014699,2026-10-10 11:07:50+00:00,7822,False,/* */,9f04248afc28ca6d13ce37f35187686da557f00c,False
+2482063,Perry Warjiyo,kelembagaan,30051076,30051074,2026-10-10 11:08:18+00:00,7787,False,/* */,fbf90368c9fe4b4579927725fe0f21f6567cfb2c,False
+2482063,Perry Warjiyo,kelembagaan,30051096,30051076,2026-10-10 11:13:55+00:00,7846,True,Membatalkan 2 suntingan oleh [[Istimewa:Kontribusi/~2026-54763-72|~2026-54763-72]] ([[Pembicaraan pengguna:~2026-54763-72|bicara]]) ke revisi terakhir oleh Henri Aja,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30064049,30051096,2026-10-12 11:13:58+00:00,7758,False,/* */,8ec3d5c54aab5efdaaa9143168bf408158bf4e4a,False
+2482063,Perry Warjiyo,kelembagaan,30064051,30064049,2026-10-12 11:14:23+00:00,7725,False,/* */,9ed08c35c3813353d4e8e507c05a0ff79839908a,False
+2482063,Perry Warjiyo,kelembagaan,30064055,30064051,2026-10-12 11:14:55+00:00,7846,True,Membatalkan 2 suntingan oleh [[Istimewa:Kontribusi/~2026-54977-67|~2026-54977-67]] ([[Pembicaraan pengguna:~2026-54977-67|bicara]]) ke revisi terakhir oleh BONE2024,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30064123,30064055,2026-10-12 11:30:59+00:00,7821,False,/* */,6ca1a8a200c06256f1895f65028cc24fbd1654c9,False
+2482063,Perry Warjiyo,kelembagaan,30064759,30064123,2026-10-12 12:23:19+00:00,7846,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-54977-67|~2026-54977-67]] ([[Pembicaraan pengguna:~2026-54977-67|bicara]]) ke revisi terakhir oleh BONE2024,8f590895a88072930d68ff064d03976690b0e254,False
+2482063,Perry Warjiyo,kelembagaan,30064897,30064759,2026-10-12 13:23:42+00:00,7796,False,/* cleanup */ -> fixed infobox; rm unused parameters,36c07c7dc56de94a6649798c1300cefbf4cd620f,False
+2482098,Erwin Rijanto,kelembagaan,13300318,0,2017-11-10 11:40:26+00:00,4854,False,berupahan kutipan,fb5b809232e0d5e2cff1eeeb3ccc3dd73d6ee820,False
+2482098,Erwin Rijanto,kelembagaan,13300322,13300318,2017-11-10 11:43:52+00:00,4871,False,Referensi,500958198f896d1373207b9ad5dd31dcd2ee4272,False
+2482098,Erwin Rijanto,kelembagaan,13300633,13300322,2017-11-10 15:20:24+00:00,4871,True,Mimihitam memindahkan halaman [[Erwin rijanto]] ke [[Erwin Rijanto]],500958198f896d1373207b9ad5dd31dcd2ee4272,False
+2482098,Erwin Rijanto,kelembagaan,13300635,13300633,2017-11-10 15:20:38+00:00,4902,True,Menambah [[Kategori:Ekonom Indonesia]] menggunakan [[WP:HC|HotCat]],d2bf1596544226a854f71f36f47cbec835916978,False
+2482098,Erwin Rijanto,kelembagaan,13303459,13300635,2017-11-11 23:18:12+00:00,4904,True,"Bot: penggantian teks otomatis (-karir, +karier)",248776bed49a985bf83dfeec50ecbc9a2add5a1a,False
+2482098,Erwin Rijanto,kelembagaan,13354578,13303459,2017-11-25 22:11:42+00:00,4884,False,Berkas DG_Erwin_Rijanto.jpg dibuang karena dihapus dari Commons oleh Didym,0571b7ec0968e5e3860ae33b254654b7d0e2b528,False
+2482098,Erwin Rijanto,kelembagaan,13432756,13354578,2017-12-11 11:12:31+00:00,4897,True,Bot: Menambahkan tag <references /> yang hilang,9997927258301fce997432bf5770104802a47632,False
+2482098,Erwin Rijanto,kelembagaan,13770782,13432756,2018-03-17 01:50:21+00:00,4898,True,Bot: Penggantian teks otomatis (-karir; +karier),6bd28b7c870e361241f2458553237e5de288033d,False
+2482098,Erwin Rijanto,kelembagaan,14423027,13770782,2018-11-12 08:30:56+00:00,4900,True,Bot: Penggantian teks otomatis  (- di tahun + pada tahun),ef3652dd48a6fb8c051dd74f3a0eac62d1085322,False
+2482098,Erwin Rijanto,kelembagaan,14479562,14423027,2018-11-24 07:13:21+00:00,4897,True,Bot: Penggantian teks otomatis  (-  + ),25224781877d07214fd593ca8cd69226eeffc8cf,False
+2482098,Erwin Rijanto,kelembagaan,14515084,14479562,2018-11-29 06:59:31+00:00,4894,True,Bot: Perubahan kosmetika,beabb1252c4445172cd60e4e79558b0be53523d4,False
+2482098,Erwin Rijanto,kelembagaan,15665524,14515084,2019-09-28 04:44:34+00:00,4938,False,/* Pengalaman Kerja{{Cite news|url=http://finansial.bisnis.com/read/20150417/90/424227/ini-profil-calon-deputi-gubernur-bi-erwin-rijanto|title=Ini Profil Calon Deputi Gubernur BI Erwin Rijanto {{!}} Finansial - Bisnis.com|newspaper=Bisnis.com|access-date=2017-11-10}} */,d11c012e982e20970334809151f2804bb0a5f9ac,False
+2482098,Erwin Rijanto,kelembagaan,18560406,15665524,2021-06-24 04:18:24+00:00,4938,True,"v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Tanda baca setelah kode ""<nowiki></ref></nowiki>"")",2a4fdc7ba7a874e7b1768ad4efda29ebbd1e31ac,False
+2482098,Erwin Rijanto,kelembagaan,21289708,18560406,2022-06-25 16:13:26+00:00,4918,True,"/* top */hapus templat bendera per [[MOS:IKON]], removed: {{negara|Indonesia}}",d1125f10380e74bf8f7edf7e846f70057dec28fd,False
+2482098,Erwin Rijanto,kelembagaan,22681474,21289708,2023-01-20 02:18:50+00:00,5495,False,Rescuing 4 sources and tagging 0 as dead.) #IABot (v2.0.9.3,cd912c9847dc7b97d3038329da9caa6203a5060c,False
+2482098,Erwin Rijanto,kelembagaan,23496428,22681474,2023-05-17 04:40:22+00:00,5489,False,/* Pengalaman Kerja[1] */,bf127c4101a23e523201ecca41ad35ed65e1ed85,False
+2482098,Erwin Rijanto,kelembagaan,23496432,23496428,2023-05-17 04:40:55+00:00,5484,False,/* Pengalaman Kerja[1] */,1af5839e82cdf7db323426be50e26795e8ff4b85,False
+2482098,Erwin Rijanto,kelembagaan,23496499,23496432,2023-05-17 04:54:17+00:00,5535,False,/* Pengalaman Kerja[1] */,471ab91080ca82f484bec3afe1ceaf8c7bb88e3c,False
+2482098,Erwin Rijanto,kelembagaan,26291094,23496499,2024-09-14 05:42:34+00:00,5593,False,penambahan gelar sesuai Pendidikan yang pernah Beliau tempuh,010738902cc9588116adb7340d46a9a1127c1d29,False
+2482098,Erwin Rijanto,kelembagaan,26311030,26291094,2024-09-17 14:56:12+00:00,5853,False,,85e0c56aef0ff92b2872fdfe954ad30f35566337,False
+2482098,Erwin Rijanto,kelembagaan,26311034,26311030,2024-09-17 14:57:21+00:00,5836,False,,0b12b07586269034967946713b290ae9c892ab7c,False
+2482098,Erwin Rijanto,kelembagaan,27544366,26311034,2025-07-14 07:55:01+00:00,5832,True,v2.05b - Perbaikan untuk [[PW:CW]] (Nilai templat diakhiri break),2ebbc2bba419376e5af31c53cb3e738e7efd58b9,False
+2482098,Erwin Rijanto,kelembagaan,28935431,27544366,2026-02-06 02:15:29+00:00,5909,False,,48a364344cca3479dbebcd25e819d1d36ed31f14,False
+2482098,Erwin Rijanto,kelembagaan,29626126,28935431,2026-08-24 01:55:52+00:00,5969,True,[[Wikipedia:Bot|Bot]]: penggantian parameter templat: alma_mater → education,544da6a4a455c8059ae7b08f428da1efa606dff0,False
+2482098,Erwin Rijanto,kelembagaan,29653053,29626126,2026-08-28 02:17:05+00:00,5960,True,[[Wikipedia:Bot|Bot]]: perubahan kosmetika parameter templat: [[Templat:Infobox officeholder|Infobox officeholder]],61f8a389d2722259b401fffedb4333a99d5f477d,False
+2482098,Erwin Rijanto,kelembagaan,29815225,29653053,2026-09-17 12:56:35+00:00,5963,True,Bot: perbarui parameter CS1: konversi dead-url→url-status,ab4f891736ea1d0ad493d7112d40d12ed046e971,False
+2547546,Juda Agung,kelembagaan,13716687,0,2018-02-20 14:27:32+00:00,3757,False,←Membuat halaman berisi '{{Infobox Officeholder |honorific-prefix    = |name                = {{PAGENAME}} |honorific-suffix    = |image               =  |imagesize           =  |caption...',31a667a7b2747ac7a6d7589a145a78a3d92278bd,False
+2547546,Juda Agung,kelembagaan,13716701,13716687,2018-02-20 14:35:14+00:00,4407,False,,52c02910db2b5b058354a4c3270d282d74a6b958,False
+2547546,Juda Agung,kelembagaan,13716706,13716701,2018-02-20 14:43:03+00:00,4451,False,,00b041085824d99f6664357ec2ccf9cfe0421a62,False
+2547546,Juda Agung,kelembagaan,13716707,13716706,2018-02-20 14:43:22+00:00,4475,False,,987aa8006af5932e4cad95c7f731cfefb3111e70,False
+2547546,Juda Agung,kelembagaan,13716716,13716707,2018-02-20 14:46:51+00:00,4428,False,,3853dcdcb3358cf89a820b4fa956f63f7fa3ac46,False
+2547546,Juda Agung,kelembagaan,13716746,13716716,2018-02-20 15:05:15+00:00,4436,True,Bot: Perubahan kosmetika,4c4a8174bdd806ad49f519a3ef6ded503ee85506,False
+2547546,Juda Agung,kelembagaan,13719430,13716746,2018-02-22 01:46:07+00:00,4437,True,Bot: Penggantian teks otomatis (-karir; +karier),84a71d4402ab281aa676cf9352d5fa7f60aeba66,False
+2547546,Juda Agung,kelembagaan,13729110,13719430,2018-02-26 13:58:10+00:00,4618,True,,0cf0a1f84514971c44309a0fa6f046c3edb83a60,False
+2547546,Juda Agung,kelembagaan,13729114,13729110,2018-02-26 13:59:08+00:00,4437,False,,84a71d4402ab281aa676cf9352d5fa7f60aeba66,False
+2547546,Juda Agung,kelembagaan,13756476,13729114,2018-03-09 21:26:49+00:00,7681,False,/* Pendidikan */,45a97dce838a082c344b7f97df37da49cca83bab,False
+2547546,Juda Agung,kelembagaan,13756501,13756476,2018-03-09 22:54:09+00:00,7683,False,/* Riwayat Karier */,e5a4dccefcc2546b6d3f9268563c445fe09fcd41,False
+2547546,Juda Agung,kelembagaan,13779934,13756501,2018-03-21 20:52:59+00:00,7666,True,Bot: Memformat ISBN,968cde45bb150254c16e4a2de20b5a31c7e94126,False
+2547546,Juda Agung,kelembagaan,13780989,13779934,2018-03-22 08:12:24+00:00,7659,True,Bot: Perubahan kosmetika,409ebe73e70d5cb1b9f5e23142c4cbfd24151001,False
+2547546,Juda Agung,kelembagaan,14423952,13780989,2018-11-12 10:25:31+00:00,7661,True,Bot: Penggantian teks otomatis  (- di tahun + pada tahun),a35667515707ffb0ce65c51f296326054bbb196d,False
+2547546,Juda Agung,kelembagaan,14445715,14423952,2018-11-19 08:29:10+00:00,7661,True,Bot: Penggantian teks otomatis  (-Pranala Luar +Pranala luar),46eaf8b21d87b824a05cd371a8652db1d980aa2a,False
+2547546,Juda Agung,kelembagaan,14469907,14445715,2018-11-23 09:37:01+00:00,7662,True,Bot: Penggantian teks otomatis  (-karir +karier),a4fe2e88a009211e596ad7162c5baffc72680ea2,False
+2547546,Juda Agung,kelembagaan,14486728,14469907,2018-11-24 15:40:07+00:00,7656,True,Bot: Penggantian teks otomatis  (-  + ),66f9c16e1fc748ad44208e45920ef1b4db205d5c,False
+2547546,Juda Agung,kelembagaan,14498849,14486728,2018-11-26 10:47:06+00:00,7650,True,Bot: Perubahan kosmetika,a29db480b061e5cdefb30531b6f8461d3327da35,False
+2547546,Juda Agung,kelembagaan,16519572,14498849,2020-02-04 04:50:12+00:00,8025,True,/* Riwayat Karier */,9b27252bba246b2da087a035246713b7655d77f0,False
+2547546,Juda Agung,kelembagaan,16538630,16519572,2020-02-08 08:34:59+00:00,8021,True,Bot: Perubahan kosmetika,a537d0db11c1379ced3268eaf9594bfa916f12a5,False
+2547546,Juda Agung,kelembagaan,18338433,16538630,2021-05-07 02:31:15+00:00,8205,False,Rescuing 1 sources and tagging 0 as dead.) #IABot (v2.0.8,0f4a3f7e8c4fb11ba527c430ac24e03ae3934763,False
+2547546,Juda Agung,kelembagaan,18569579,18338433,2021-06-25 05:00:02+00:00,8205,True,"v2.04b - Fixed using [[Wikipedia:ProyekWiki Cek Wikipedia]] (Tanda baca setelah kode ""<nowiki></ref></nowiki>"")",608f1255faddddd8ccffe870ca2630b3afeeb9c2,False
+2547546,Juda Agung,kelembagaan,19490038,18569579,2021-11-30 22:55:34+00:00,8208,False,,326142c202e27e3d1c987bae86cd1af866823e00,False
+2547546,Juda Agung,kelembagaan,19490042,19490038,2021-11-30 22:57:53+00:00,8198,False,,1931b26fc54680f0f8418cb76e1be0000912e3a0,False
+2547546,Juda Agung,kelembagaan,19689963,19490042,2022-01-08 12:28:46+00:00,8148,False,Jabatan Baru,a1ceb1caee38b601f4aafd9a27035e762b9fdcb4,False
+2547546,Juda Agung,kelembagaan,19690077,19689963,2022-01-08 13:00:53+00:00,8146,False,,989bbbb0bb75936137ff554a6c35ef8fc408c4d4,False
+2547546,Juda Agung,kelembagaan,23018109,19690077,2023-02-25 09:14:09+00:00,8181,True,"pembersihan kosmetika dasar, added [[CAT:UNCAT|uncategorised]] tag",50d249d7f2b52100187f1ece1b53e73a4aa12b14,False
+2547546,Juda Agung,kelembagaan,25111904,23018109,2024-01-02 05:10:17+00:00,8208,False,/* Riwayat Karier */,379e0f278127bcbe6780d6ea4f91145b35b03e0e,False
+2547546,Juda Agung,kelembagaan,25111910,25111904,2024-01-02 05:11:09+00:00,8208,False,,029b75b46e11b4b699864509a5cf94f8f0c9c4e8,False
+2547546,Juda Agung,kelembagaan,27183920,25111910,2025-04-24 01:35:41+00:00,8238,False,/* growthexperiments-addlink-summary-summary:3|0|0 */,0f7388c57e86e345cddd4351536b99cd93de38da,False
+2547546,Juda Agung,kelembagaan,27312098,27183920,2025-05-23 13:48:14+00:00,8242,False,,9b18b76ca45fd669be87dcaa443e54651e8066b3,False
+2547546,Juda Agung,kelembagaan,27312099,27312098,2025-05-23 13:49:11+00:00,8238,False,Membatalkan 1 suntingan by [[Special:Contributions/180.243.19.72|180.243.19.72]] ([[User talk:180.243.19.72|bicara]]) ([[Wikipedia:Twinkle|🚔]]),0f7388c57e86e345cddd4351536b99cd93de38da,False
+2547546,Juda Agung,kelembagaan,27312107,27312099,2025-05-23 13:50:50+00:00,8248,False,,42508e418b25fa9587e5d37e74ad4d0383b08334,False
+2547546,Juda Agung,kelembagaan,27544950,27312107,2025-07-14 08:11:08+00:00,8244,True,v2.05b - Perbaikan untuk [[PW:CW]] (Nilai templat diakhiri break),7d12b9b0d56f873fdf533e119a468dbcf80366b5,False
+2547546,Juda Agung,kelembagaan,28738049,27544950,2025-12-25 13:29:35+00:00,8245,True,dihadapan > di hadapan,03b57e2db75a4f54a81a6ab3186beb5a5146cb07,False
+2547546,Juda Agung,kelembagaan,28837042,28738049,2026-01-15 14:18:55+00:00,8118,False,Juda Agung baru saja diangkat menjadi anggota Dewan Komisioner OJK sejak September 2025,5b6b8702a668d8fbeedcefa68670c23dff6029ce,False
+2547546,Juda Agung,kelembagaan,28864856,28837042,2026-01-17 21:36:26+00:00,7686,False,ada beberapa update terkait jabatannya,cb0165b3b2699d15e51912f58b5601d7d749edd5,False
+2547546,Juda Agung,kelembagaan,28864859,28864856,2026-01-17 21:38:31+00:00,7333,False,update jabatan,7b22e1fca4a0b265b1a1475692b3e8c4dcf6eb7d,False
+2547546,Juda Agung,kelembagaan,28895487,28864859,2026-01-26 16:40:40+00:00,7369,False,,65f0038e97fc6a515f7808dc5b0504cac3529768,False
+2547546,Juda Agung,kelembagaan,28931677,28895487,2026-02-05 09:43:38+00:00,7770,False,,309cc6babe6bcfc7bd911f1a24292a34ca6234f4,False
+2547546,Juda Agung,kelembagaan,28932315,28931677,2026-02-05 11:08:32+00:00,8146,False,,f5257621491417b3673f2786fb02be727db1bf03,False
+2547546,Juda Agung,kelembagaan,28932536,28932315,2026-02-05 11:20:56+00:00,8183,False,,35b223c64ba9b3c22040b4f07ae626741f3980fd,False
+2547546,Juda Agung,kelembagaan,28935425,28932536,2026-02-06 02:11:31+00:00,8187,False,,f79af35700630396c8d211243f65fb025f3b2446,False
+2547546,Juda Agung,kelembagaan,28935538,28935425,2026-02-06 03:01:00+00:00,8231,False,,4307cd045b2decdf6505da36c8c6ff3c78932b7a,False
+2547546,Juda Agung,kelembagaan,28938713,28935538,2026-02-07 07:30:30+00:00,8226,False,,58be695a9cc986d02f9f7327c2452bb5f3a3c603,False
+2547546,Juda Agung,kelembagaan,28941243,28938713,2026-02-08 04:35:23+00:00,8273,False,/* Pranala luar */,149a309b6cf272ae841fdfd7e0727ecfa33d7632,False
+2547546,Juda Agung,kelembagaan,28945593,28941243,2026-02-09 10:28:39+00:00,8109,False,Penambahan dan perbaikan,31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29011583,28945593,2026-03-05 11:56:31+00:00,8115,False,,4af4518bb9d02489c81bae33b57341fcac802080,False
+2547546,Juda Agung,kelembagaan,29011611,29011583,2026-03-05 12:08:33+00:00,8109,False,Reverted all edits by [[Special:Contributions/~2026-14153-77|~2026-14153-77]]: LTA Politikus  (via [[m:User:Rubah Hitam Vukova/MassRollbackGlobal|MassRollbackGlobal.js]]),31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29012240,29011611,2026-03-05 20:20:08+00:00,8116,False,,34f1ad1d44092800b0f5b9e351b18b4b278d2e63,False
+2547546,Juda Agung,kelembagaan,29012294,29012240,2026-03-05 20:43:31+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-14254-74|~2026-14254-74]] ([[User talk:~2026-14254-74|bicara]]) ke revisi terakhir oleh [[User:Badak Jawa|Badak Jawa]],31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29012586,29012294,2026-03-06 00:45:19+00:00,8116,False,,34f1ad1d44092800b0f5b9e351b18b4b278d2e63,False
+2547546,Juda Agung,kelembagaan,29012660,29012586,2026-03-06 01:31:13+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-14370-14|~2026-14370-14]] ([[User talk:~2026-14370-14|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29014850,29012660,2026-03-06 23:14:53+00:00,8115,False,,a390aeb694cf41788e581f1396323997b55e7539,False
+2547546,Juda Agung,kelembagaan,29015428,29014850,2026-03-07 02:04:12+00:00,8109,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-14607-65|~2026-14607-65]] secara massal: polanya sesuai dengan [[Wikipedia:Penyalahgunaan jangka panjang/Politikus|LTA Politikus]] ([[WP:MassRollback|MassRollback]]),31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29017714,29015428,2026-03-08 00:50:37+00:00,8114,False,,53898b362a9924ab0cb1fa37b8871a76106d57fb,False
+2547546,Juda Agung,kelembagaan,29017898,29017714,2026-03-08 02:58:46+00:00,8109,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-14773-94|~2026-14773-94]] secara massal: polanya sesuai dengan [[Wikipedia:Penyalahgunaan jangka panjang/Politikus|LTA Politikus]] ([[WP:MassRollback|MassRollback]]),31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29019919,29017898,2026-03-08 21:24:45+00:00,8115,False,,a390aeb694cf41788e581f1396323997b55e7539,False
+2547546,Juda Agung,kelembagaan,29019921,29019919,2026-03-08 21:24:58+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-15008-99|~2026-15008-99]] ([[User talk:~2026-15008-99|bicara]]) ke revisi terakhir oleh [[User:Nohirara|Nohirara]],31166ef3ec6ed5f8d1743550a988f9643b8ac0a8,False
+2547546,Juda Agung,kelembagaan,29286056,29019921,2026-05-29 02:08:57+00:00,8109,True,,4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29321709,29286056,2026-06-06 12:49:37+00:00,8118,False,/* */,b293a75b6a5f7e515f3375514540e1f969748c13,False
+2547546,Juda Agung,kelembagaan,29321861,29321709,2026-06-06 13:29:11+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-33576-69|~2026-33576-69]] ([[User talk:~2026-33576-69|bicara]]) ke revisi terakhir oleh [[User:Achmadmaulanaibr|Achmadmaulanaibr]],4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29323075,29321861,2026-06-06 23:07:58+00:00,8118,False,/* */,b293a75b6a5f7e515f3375514540e1f969748c13,False
+2547546,Juda Agung,kelembagaan,29323165,29323075,2026-06-06 23:49:37+00:00,8109,False,Reverted all edits by [[Special:Contributions/~2026-33718-58|~2026-33718-58]]: Vandalisme yang dilakukan oleh LTA POLITIKUS  (via [[m:User:Rubah Hitam Vukova/MassRollbackGlobal|MassRollbackGlobal.js]]),4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29327285,29323165,2026-06-08 11:09:29+00:00,8115,False,/* */,a3a5fef19a6074d46b757f2e0549f249d8ae8e1f,False
+2547546,Juda Agung,kelembagaan,29327364,29327285,2026-06-08 11:14:23+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-33806-42|~2026-33806-42]] ([[User talk:~2026-33806-42|bicara]]) ke revisi terakhir oleh [[User:Badak Jawa|Badak Jawa]],4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29328431,29327364,2026-06-08 23:58:50+00:00,8115,False,/* */,8e64334c93ada39aef7c1de4d4818b056332923a,False
+2547546,Juda Agung,kelembagaan,29330413,29328431,2026-06-09 08:43:59+00:00,8109,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-33929-14|~2026-33929-14]] secara massal: LTA POLITIKUS ([[WP:MassRollback|MassRollback]]),4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29330688,29330413,2026-06-09 10:15:38+00:00,8114,False,/* */,1c69506f439ef1311a54dd3719f9d6de196c25d3,False
+2547546,Juda Agung,kelembagaan,29330748,29330688,2026-06-09 11:04:22+00:00,8109,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-33999-81|~2026-33999-81]] secara massal: -> rv; LTA Politikus ([[WP:MassRollback|MassRollback]]),4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29344703,29330748,2026-06-14 06:21:03+00:00,8115,False,/* */,8e64334c93ada39aef7c1de4d4818b056332923a,False
+2547546,Juda Agung,kelembagaan,29344986,29344703,2026-06-14 08:13:13+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-34835-98|~2026-34835-98]] ([[User talk:~2026-34835-98|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29421181,29344986,2026-07-05 06:49:02+00:00,8117,False,/* */,a906fd00c8f690f97ba76836e04a1ba44aaa8ce9,False
+2547546,Juda Agung,kelembagaan,29421609,29421181,2026-07-05 09:18:05+00:00,8109,True,Mengembalikan suntingan [[Istimewa:Kontribusi/~2026-38407-72|~2026-38407-72]] secara massal: -> rv; LTA Politikus ([[WP:MassRollback|MassRollback]]),4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29439550,29421609,2026-07-10 10:50:54+00:00,8117,False,/* */,37d505dd1b0de6aa749b320c2e21a273c7cbed44,False
+2547546,Juda Agung,kelembagaan,29439552,29439550,2026-07-10 10:51:30+00:00,8117,False,/* */,a906fd00c8f690f97ba76836e04a1ba44aaa8ce9,False
+2547546,Juda Agung,kelembagaan,29439690,29439552,2026-07-10 11:52:53+00:00,8109,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-39167-39|~2026-39167-39]] ([[User talk:~2026-39167-39|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],4c7a8391596b3b4a6fc091bb6c4eb0838c6db6d5,False
+2547546,Juda Agung,kelembagaan,29460334,29439690,2026-07-15 04:39:34+00:00,8365,False,,5b36db97027808a154f06e559769334b8fe449d8,False
+2547546,Juda Agung,kelembagaan,29461388,29460334,2026-07-15 10:04:03+00:00,8582,False,/* cleanup */ -> fixed infobox; section,8daf709d836d1691b45bed7169c1144ca987ba8d,False
+2547546,Juda Agung,kelembagaan,29461390,29461388,2026-07-15 10:04:29+00:00,8614,False,Ditambahkan tag {{[[Templat:No footnotes|No footnotes]]}},790008e86b12019b2073ae36534587e1548cab78,False
+2547546,Juda Agung,kelembagaan,29467023,29461390,2026-07-16 23:51:32+00:00,8621,False,/* */,c0d23e267f9ed588335c0c903e30eca456c63319,False
+2547546,Juda Agung,kelembagaan,29467025,29467023,2026-07-16 23:52:23+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29467484,29467025,2026-07-17 01:36:24+00:00,8614,True,-> rv; LTA Politikus,790008e86b12019b2073ae36534587e1548cab78,False
+2547546,Juda Agung,kelembagaan,29468207,29467484,2026-07-17 06:09:25+00:00,8621,False,/* */,f6b1388fee3e7f7c801d306e21482f097c43afca,False
+2547546,Juda Agung,kelembagaan,29468249,29468207,2026-07-17 06:28:21+00:00,8614,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-40083-47|~2026-40083-47]] ([[User talk:~2026-40083-47|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],790008e86b12019b2073ae36534587e1548cab78,False
+2547546,Juda Agung,kelembagaan,29468266,29468249,2026-07-17 06:33:22+00:00,8614,False,/* */,d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29532637,29468266,2026-08-06 10:35:03+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29532652,29532637,2026-08-06 10:46:33+00:00,8614,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-43359-49|~2026-43359-49]] ([[Pembicaraan pengguna:~2026-43359-49|bicara]]) ke revisi terakhir oleh Henri Aja,d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29534884,29532652,2026-08-06 23:28:31+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29534951,29534884,2026-08-06 23:46:48+00:00,8614,True,Membalikkan [[Special:Diff/29532652/29534884|suntingan]] oleh ~2026-43313-63 ke revisi sebelumnya oleh BONE2024 · [[w:id:Pengguna:Rachmat04/Tengu.js|⛩️]],d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29539149,29534951,2026-08-08 06:59:43+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29539256,29539149,2026-08-08 07:27:42+00:00,8614,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-43735-53|~2026-43735-53]] ([[Pembicaraan pengguna:~2026-43735-53|bicara]]) ke revisi terakhir oleh Rachmat04,d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29586901,29539256,2026-08-16 06:07:49+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29587409,29586901,2026-08-16 08:40:18+00:00,8614,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-44848-78|~2026-44848-78]] ([[User talk:~2026-44848-78|bicara]]) ke revisi terakhir oleh [[User:BONE2024|BONE2024]],d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29596999,29587409,2026-08-19 00:04:48+00:00,8622,False,/* */,a356d4bb7f7f8354ece1471ecf6a3d1668d018b3,False
+2547546,Juda Agung,kelembagaan,29597809,29596999,2026-08-19 03:59:00+00:00,8614,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-45284-83|~2026-45284-83]] ([[User talk:~2026-45284-83|bicara]]) ke revisi terakhir oleh [[User:Henri Aja|Henri Aja]],d8b9591291cd9e85df390a971502b221438e872f,False
+2547546,Juda Agung,kelembagaan,29758168,29597809,2026-09-14 16:33:52+00:00,8599,False,/* Kehidupan */,023dac1f56ae5e62bfd5354228018436e3c42fbf,False
+2547546,Juda Agung,kelembagaan,29759828,29758168,2026-09-14 21:32:18+00:00,8689,False,/* */,63192c52f4af69bea0bf57986764e398c5a83977,False
+2547546,Juda Agung,kelembagaan,29761696,29759828,2026-09-15 10:14:14+00:00,8657,False,/* */,10a10e3dddf2433ac373516b6f1892e637c3f1ef,False
+2547546,Juda Agung,kelembagaan,29761703,29761696,2026-09-15 10:16:26+00:00,8756,False,Ditambahkan tag {{[[Templat:BLP no footnotes|BLP no footnotes]]}} dan {{[[Templat:BLP sources|BLP sources]]}},f7980f9c01f56d4f6e0ee6c94c292c7793556543,False
+2547546,Juda Agung,kelembagaan,29913363,29761703,2026-09-19 06:46:47+00:00,8764,False,/* */,f47deeb15735e2f85b3435246665c60da81fcc12,False
+2547546,Juda Agung,kelembagaan,29913376,29913363,2026-09-19 06:52:04+00:00,8712,False,/* cleanup */ -> fixed infobox;,61433cfac8c13965b859a53158213b6d06b1cc07,False
+2547546,Juda Agung,kelembagaan,30015465,29913376,2026-10-02 04:35:30+00:00,8855,True,/* */,6710c34232e0ca169bbbf013f74e11e3ba874bfa,False
+2784178,Thomas Djiwandono,kelembagaan,15008377,0,2019-04-19 23:11:55+00:00,1456,False,"←Membuat halaman berisi ''''Thomas Aquinas Muliatna Djiwandono''' ({{lahirmati|[[Jakarta]], [[Indonesia]]|7|5|1972}}), atau biasa dipanggil '''Tommy'', adalah seorang politikus asal Indonesi...'",49c2a8831d2a03381b2e26b2ccc06f2a44d17ece,False
+2784178,Thomas Djiwandono,kelembagaan,15008378,15008377,2019-04-19 23:12:09+00:00,1457,False,,c41658effe36c94e6cfaadd4e8c2fdf85bf2bd69,False
+2784178,Thomas Djiwandono,kelembagaan,15008379,15008378,2019-04-19 23:12:32+00:00,1463,False,/* Referensi */,68a9896745b4d490e4329cf2fbe7984b983a0662,False
+2784178,Thomas Djiwandono,kelembagaan,15034444,15008379,2019-04-29 10:08:46+00:00,1465,True,Bot: Perubahan kosmetika,f60a0612d62bf6ec75542ed8e091187576ffc136,False
+2784178,Thomas Djiwandono,kelembagaan,15243103,15034444,2019-06-20 16:58:26+00:00,1466,True,karir → karier,3eb98b516d1613dd30f0f538806e238a4fd13b45,False
+2784178,Thomas Djiwandono,kelembagaan,15381376,15243103,2019-07-22 12:43:29+00:00,1466,False,,62b3b2646689454c089ea343be9a3c5238cc3484,False
+2784178,Thomas Djiwandono,kelembagaan,15532504,15381376,2019-09-05 08:39:36+00:00,1488,False,,b0a7ee0a729046be279f0e6802a0d4bcdcd55533,False
+2784178,Thomas Djiwandono,kelembagaan,20856712,15532504,2022-03-17 23:34:26+00:00,1504,False,,371ab9ee3e915032eec832e5e7f116488aaf7370,False
+2784178,Thomas Djiwandono,kelembagaan,20856713,20856712,2022-03-17 23:34:41+00:00,1506,False,,e8e7609e81e9fa6233102cf7f130e90e9cce954e,False
+2784178,Thomas Djiwandono,kelembagaan,24728637,20856713,2023-11-02 04:49:03+00:00,3661,False,,a6078b4228cf84ff850c65ef7e75cfaa4794f637,False
+2784178,Thomas Djiwandono,kelembagaan,24739468,24728637,2023-11-04 16:46:37+00:00,3677,False,,8bcbf47c5c4be191bf0711fd4f3695b5a74b5d15,False
+2784178,Thomas Djiwandono,kelembagaan,24776777,24739468,2023-11-14 07:34:13+00:00,3693,False,/* Kehidupan pribadi */,41d8914c91177437fcc3a3e5d0331b5f250baf4f,False
+2784178,Thomas Djiwandono,kelembagaan,24776778,24776777,2023-11-14 07:34:38+00:00,3701,False,/* Kehidupan pribadi */,b1f89de9b2eb450675fa8856b90ac2314b8cd409,False
+2784178,Thomas Djiwandono,kelembagaan,25039283,24776778,2023-12-20 16:07:01+00:00,3733,False,/* Referensi */,944007657dba1f1aa8e9999d6394c43fc7c9a11c,False
+2784178,Thomas Djiwandono,kelembagaan,25050929,25039283,2023-12-23 00:57:26+00:00,3732,True,/* Kehidupan pribadi */[[Wikipedia:Bot|Bot]]: [[Wikipedia:ProyekWiki Biografi|ProyekWiki Biografi]],640d6fe58e69a7729904ef1f8476fcec803d8c79,False
+2784178,Thomas Djiwandono,kelembagaan,25266874,25050929,2024-02-04 15:05:20+00:00,3817,False,/* Referensi */ kategorisasi,2e07197ba487237ea113442b29afb5963231b848,False
+2784178,Thomas Djiwandono,kelembagaan,25322780,25266874,2024-02-18 00:33:57+00:00,3875,False,,a1f07691af1b667c275720574c06e9561182710a,False
+2784178,Thomas Djiwandono,kelembagaan,25322787,25322780,2024-02-18 00:34:54+00:00,3897,False,,a780c285b54ef041d3341007d8386095a9f4301a,False
+2784178,Thomas Djiwandono,kelembagaan,25422765,25322787,2024-03-12 02:20:49+00:00,3933,True,Merapikan,6ead71b30281ede1ae139cfe3bc6daeb9d6e8bc4,False
+2784178,Thomas Djiwandono,kelembagaan,26048446,25422765,2024-07-18 09:13:23+00:00,4734,False,Update jadi Wamenkeu,e563ad2adb827543df9b3b5772f52785a6721f07,False
+2784178,Thomas Djiwandono,kelembagaan,26048449,26048446,2024-07-18 09:14:24+00:00,4771,True,Menambah [[:Kategori:Wakil menteri Indonesia|Kategori:Wakil menteri Indonesia]] menggunakan [[WP:HC|HotCat]],f654e47ea7ee091fe7eb32ff06a0c1e5229b370e,False
+2784178,Thomas Djiwandono,kelembagaan,26048453,26048449,2024-07-18 09:14:52+00:00,4807,False,,473aa68a14c205cb1f07e17f85cb0bb71b56a643,False
+2784178,Thomas Djiwandono,kelembagaan,26048457,26048453,2024-07-18 09:15:32+00:00,4853,True,Menambah [[:Kategori:Alumni Universitas Johns Hopkins|Kategori:Alumni Universitas Johns Hopkins]] menggunakan [[WP:HC|HotCat]],57dcd7e2da205b397d7148b3beebe82cdb240c80,False
+2784178,Thomas Djiwandono,kelembagaan,26048999,26048457,2024-07-18 12:02:55+00:00,4844,False,~Fix,be88645b7c090b388276bf3fa32f564a6866a491,False
+2784178,Thomas Djiwandono,kelembagaan,26049069,26048999,2024-07-18 12:23:30+00:00,4847,False,,29d77b3bdfccc7aabb52082a1a3cf1f55e1465b5,False
+2784178,Thomas Djiwandono,kelembagaan,26049371,26049069,2024-07-18 14:22:39+00:00,5006,False,,5a46ab087d96d35a5acb81f23fd53265bec5222a,False
+2784178,Thomas Djiwandono,kelembagaan,26049379,26049371,2024-07-18 14:28:24+00:00,4927,False,Potong foto,3190b1a54b71768e40edd09d40e79bbc29bf4afd,False
+2784178,Thomas Djiwandono,kelembagaan,26050996,26049379,2024-07-19 03:59:23+00:00,5008,False,,276b27f3a07340f1f13299f688b5270eac106826,False
+2784178,Thomas Djiwandono,kelembagaan,26050999,26050996,2024-07-19 04:00:09+00:00,5042,False,,0c74c73134b38ad070550a20ffb6dd892729f5ae,False
+2784178,Thomas Djiwandono,kelembagaan,26051079,26050999,2024-07-19 04:20:25+00:00,5005,True,Menghapus [[:Kategori:Wakil menteri Indonesia|Kategori:Wakil menteri Indonesia]] menggunakan [[WP:HC|HotCat]],a59f1380cd80874dc87ac07cc448317e803cbaa5,False
+2784178,Thomas Djiwandono,kelembagaan,26051080,26051079,2024-07-19 04:20:41+00:00,5042,True,Menambah [[:Kategori:Wakil menteri Indonesia|Kategori:Wakil menteri Indonesia]] menggunakan [[WP:HC|HotCat]],e2198af97540166cd89617f0661d93aff5544b09,False
+2784178,Thomas Djiwandono,kelembagaan,26051088,26051080,2024-07-19 04:24:18+00:00,5031,False,,bfd72a23ac6c7361a775e7901f72f5fec1dc841a,False
+2784178,Thomas Djiwandono,kelembagaan,26051094,26051088,2024-07-19 04:25:32+00:00,5259,False,,650b6ece068ce86b661904873db2ffd083ee6fb2,False
+2784178,Thomas Djiwandono,kelembagaan,26051103,26051094,2024-07-19 04:26:43+00:00,5282,False,,f531b096b9200154fee1c5875b669c404c00c119,False
+2784178,Thomas Djiwandono,kelembagaan,26057334,26051103,2024-07-20 07:32:56+00:00,5286,False,Ganti foto,2c208a2a0ec881fc9c55fa2d3a9ab16e8b96d6e7,False
+2784178,Thomas Djiwandono,kelembagaan,26091214,26057334,2024-07-27 12:18:36+00:00,5319,False,,1f7d8012c5c9c490b138060161c14ae140400eef,False
+2784178,Thomas Djiwandono,kelembagaan,26102270,26091214,2024-07-30 14:39:51+00:00,5293,False,,7e1ec39dd7c0ce359d815c0f9143abf93f3fdcbe,False
+2784178,Thomas Djiwandono,kelembagaan,26104171,26102270,2024-07-31 01:58:51+00:00,6537,False,/* Pendidikan */,ccc499fbb54434b71af9b562ea9c02ac8f5fb719,False
+2784178,Thomas Djiwandono,kelembagaan,26186207,26104171,2024-08-19 03:42:24+00:00,6535,False,fix,f2378c2e7d82234c6c35c29c4733ec760f8d5064,False
+2784178,Thomas Djiwandono,kelembagaan,26217856,26186207,2024-08-25 13:18:06+00:00,6227,False,"Menyunting halaman ""Thomas Djiwandono""",02e81814729a29fd85007f93c66cef0bde972889,False
+2784178,Thomas Djiwandono,kelembagaan,26444104,26217856,2024-10-21 23:31:04+00:00,6252,False,,64d9a29d756dd0cc81cb18b589d27ef1aaa9aa1d,False
+2784178,Thomas Djiwandono,kelembagaan,26445582,26444104,2024-10-22 07:10:23+00:00,6201,False,,f4f345e1cda27a63dcde921dd9b1c561e9539cff,False
+2784178,Thomas Djiwandono,kelembagaan,26445589,26445582,2024-10-22 07:12:02+00:00,6226,False,,f180db01cf32ce133ccf7e7f132876cd764c9b69,False
+2784178,Thomas Djiwandono,kelembagaan,26450568,26445589,2024-10-23 14:57:00+00:00,6199,False,gelar nya ga usah ditaruh dengan nama tokoh di artikel,14cc5e23f52fa442943332b233f264ea6bb165a6,False
+2784178,Thomas Djiwandono,kelembagaan,26451726,26450568,2024-10-24 01:47:56+00:00,6238,False,,68d0f0ba3fee8b9ff1c6a5a7c75acd94a7a1144f,False
+2784178,Thomas Djiwandono,kelembagaan,26453755,26451726,2024-10-24 14:45:20+00:00,6274,False,/* cleanup */ -> tidak menempatkan gelar akademik dalam kotak info,4d06d8761b93257b81938197b0e5b6721ec3a48e,False
+2784178,Thomas Djiwandono,kelembagaan,26680473,26453755,2024-12-23 10:07:45+00:00,6296,False,,ba339a8e2d16362442b558444a23d3bb12999c13,False
+2784178,Thomas Djiwandono,kelembagaan,26680476,26680473,2024-12-23 10:10:04+00:00,6296,False,,8fdefbab8e92c484f5b7b2c9d12f3f2646c06220,False
+2784178,Thomas Djiwandono,kelembagaan,26698825,26680476,2024-12-28 13:07:19+00:00,6325,False,,349d367fc08df7109e99e42d5a2b1a1e26463498,False
+2784178,Thomas Djiwandono,kelembagaan,26703843,26698825,2024-12-29 16:23:38+00:00,6368,False,,4d65f96712bcca1832196522fac17a7a03830c16,False
+2784178,Thomas Djiwandono,kelembagaan,26703879,26703843,2024-12-29 16:40:37+00:00,6600,False,/* cleanup */ -> non-notable subjects; fixed infobox,996eb51489d82a2516a1fc3332578e94d1843e30,False
+2784178,Thomas Djiwandono,kelembagaan,26703970,26703879,2024-12-29 17:16:10+00:00,6610,False,,f27854be27611b19bc781746e5fb7170b7f730df,False
+2784178,Thomas Djiwandono,kelembagaan,27066659,26703970,2025-03-23 22:49:26+00:00,6620,False,/* Referensi */,1fb6183ff561a4d7d32b1e895a8d54b565d918cb,False
+2784178,Thomas Djiwandono,kelembagaan,27095737,27066659,2025-03-31 10:47:15+00:00,6734,False,,f430f8d433b8b33c1acad2ecab9f8397ba413124,False
+2784178,Thomas Djiwandono,kelembagaan,27095874,27095737,2025-03-31 12:18:55+00:00,6620,False,Dikembalikan ke revisi 27066659 oleh [[Special:Contributions/Renaldo97|Renaldo97]] ([[User talk:Renaldo97|bicara]]): -> uraikan narasi dalam bentuk paragraf; cantumkan rujukan/referensi ([[WP:TW|🕵️‍♂️]]),1fb6183ff561a4d7d32b1e895a8d54b565d918cb,False
+2784178,Thomas Djiwandono,kelembagaan,27095875,27095874,2025-03-31 12:19:43+00:00,6621,False,/* Karier */-> subst. Karir -> Karier,2fbc8bd8c99ca798d101c1d845599fee9cefe6ee,False
+2784178,Thomas Djiwandono,kelembagaan,27275221,27095875,2025-05-15 07:19:39+00:00,6645,False,,7296672225be37d305a7adcf252f43b8cae63575,False
+2784178,Thomas Djiwandono,kelembagaan,27624378,27275221,2025-08-01 23:38:32+00:00,6680,False,,a0cd17a0d0dae8e34e2e69f0d8dd048a16cf2c92,False
+2784178,Thomas Djiwandono,kelembagaan,27762080,27624378,2025-08-31 10:23:02+00:00,6899,False,/* Pendidikan */Penambahan Pendidikan,dba6f6930ce5d63d324b23946b3aaeb8ec3afeea,False
+2784178,Thomas Djiwandono,kelembagaan,27762170,27762080,2025-08-31 10:41:38+00:00,7466,False,,fae495d8ee3876b23096aeda998453e4e5eeeecb,False
+2784178,Thomas Djiwandono,kelembagaan,27793076,27762170,2025-09-08 09:40:44+00:00,7522,False,,afbffebb7bee5dc8ec1cd1e267f8ec2abe08caf9,False
+2784178,Thomas Djiwandono,kelembagaan,27793082,27793076,2025-09-08 09:41:56+00:00,7522,False,,51a8526731b8c39ee1d8614959f022bfa7faf5b1,False
+2784178,Thomas Djiwandono,kelembagaan,27794224,27793082,2025-09-08 14:20:21+00:00,7526,False,,cfcec2e13715082fb97df55c02617d719634244b,False
+2784178,Thomas Djiwandono,kelembagaan,27834978,27794224,2025-09-17 13:11:33+00:00,7622,False,/* Referensi */,287cc5b1ba2487a446d5c398189a9729f48fa8c8,False
+2784178,Thomas Djiwandono,kelembagaan,28520296,27834978,2025-11-17 15:11:02+00:00,7623,False,spelling,04e4b34e6551e513be2a8aca00cc1eb8636ffe13,False
+2784178,Thomas Djiwandono,kelembagaan,28592961,28520296,2025-11-21 19:50:48+00:00,7624,False,sp,fcb17078f7803586df9f0c4790ee2bfd40cb6eef,False
+2784178,Thomas Djiwandono,kelembagaan,28800503,28592961,2026-01-11 05:08:53+00:00,7687,False,/* Kehidupan pribadi */,cfdd2960b5eca658ce48794bbfaf57c207122015,False
+2784178,Thomas Djiwandono,kelembagaan,28875781,28800503,2026-01-21 01:46:19+00:00,7930,False,"Pengakhiran keanggotaan Partai Gerindra, perbaikan referensi",325d4c686d213b3d03241e32c81e175de1a6c654,False
+2784178,Thomas Djiwandono,kelembagaan,28879583,28875781,2026-01-22 06:52:16+00:00,7912,False,,4c2663f7ab5a91f3d933e16540cc629b06c5f0d5,False
+2784178,Thomas Djiwandono,kelembagaan,28879813,28879583,2026-01-22 08:40:38+00:00,7907,False,,f07605512a20daf6f50580ed44021bb0e6a9ba7d,False
+2784178,Thomas Djiwandono,kelembagaan,28886868,28879813,2026-01-24 07:55:10+00:00,7919,False,,58aaea7715bded98da7be9303ab5aeb97f875936,False
+2784178,Thomas Djiwandono,kelembagaan,28894856,28886868,2026-01-26 12:03:57+00:00,7951,False,,66a037effa4e8c38b3ddfb224676a2fc2d5dfc06,False
+2784178,Thomas Djiwandono,kelembagaan,28894867,28894856,2026-01-26 12:10:34+00:00,6851,False,redundan,d066a33474debf6c8db68e1e204a5a99d1640665,False
+2784178,Thomas Djiwandono,kelembagaan,28894874,28894867,2026-01-26 12:17:01+00:00,6973,False,,724e552d0fd78019d4491df4430f8df5cae7d4b6,False
+2784178,Thomas Djiwandono,kelembagaan,28894890,28894874,2026-01-26 12:21:59+00:00,7028,False,,40ee19c8c2cbedfff602926cae67a15824606dd3,False
+2784178,Thomas Djiwandono,kelembagaan,28895499,28894890,2026-01-26 16:45:28+00:00,7139,False,,264910ebc8ba02a8cc9eaee6b15e514e219ab401,False
+2784178,Thomas Djiwandono,kelembagaan,28895696,28895499,2026-01-26 20:50:16+00:00,7314,False,,a772ec4e5be9c842fe8e217bd6d4e8d8e08ab13f,False
+2784178,Thomas Djiwandono,kelembagaan,28895851,28895696,2026-01-26 23:26:57+00:00,7322,False,,d813ea2fbbcda64d272117c03319178b8bee5604,False
+2784178,Thomas Djiwandono,kelembagaan,28896127,28895851,2026-01-27 01:09:34+00:00,7331,False,Menambahkan nama panggilan Presiden Joko Widodo,f8046d11b18310accde9f26250de91f9a9df0d3e,False
+2784178,Thomas Djiwandono,kelembagaan,28896173,28896127,2026-01-27 01:22:19+00:00,7338,False,/* Karier */,f2d00798aee76085ba2f2b80fa443af4bd46e22c,False
+2784178,Thomas Djiwandono,kelembagaan,28896216,28896173,2026-01-27 01:48:23+00:00,7163,False,Framing tidak berdasarkan fakta,ce818c4e788f056153d7afb6346109ddebdd90d2,False
+2784178,Thomas Djiwandono,kelembagaan,28896424,28896216,2026-01-27 04:15:22+00:00,12015,False,,e096a9f761df4349a363a0f4f7fd1b7044ccdf98,False
+2784178,Thomas Djiwandono,kelembagaan,28896426,28896424,2026-01-27 04:15:57+00:00,12027,False,,04d5f430d8da885da286ea6224ffb8705ce735f4,False
+2784178,Thomas Djiwandono,kelembagaan,28896486,28896426,2026-01-27 04:38:47+00:00,12425,False,,495e81de575526c31809892c30006df8b6e5819d,False
+2784178,Thomas Djiwandono,kelembagaan,28896504,28896486,2026-01-27 04:41:40+00:00,12497,False,,67b45303b12577467c1c7d71206eb39f8d4c690e,False
+2784178,Thomas Djiwandono,kelembagaan,28896571,28896504,2026-01-27 05:13:38+00:00,10672,False,/* Deputi Gubernur Bank Indonesia */ Mempersingkat penjelasan Thomas sebagai calon Deputi Gubernur Bank Indonesia,4e9c0ac73a5e30329b73065fed02b3db37a52a40,False
+2784178,Thomas Djiwandono,kelembagaan,28901037,28896571,2026-01-28 04:18:52+00:00,10679,False,,feab9477eea4d4dd2d3fb46e58fbdc3d57a6a4cd,False
+2784178,Thomas Djiwandono,kelembagaan,28901582,28901037,2026-01-28 07:31:50+00:00,10676,False,Perbaikan,51d1a6c8ad57adf13563d282abe7e1cc01ee6a1e,False
+2784178,Thomas Djiwandono,kelembagaan,28931665,28901582,2026-02-05 09:39:48+00:00,10708,False,,4aaf1c99260fb51279e77d5e4189d1eab58836c3,False
+2784178,Thomas Djiwandono,kelembagaan,28931867,28931665,2026-02-05 10:26:50+00:00,10709,False,,83d23fe57263bf7230c870d9ae3b4488bcddb075,False
+2784178,Thomas Djiwandono,kelembagaan,28932148,28931867,2026-02-05 10:58:12+00:00,10718,False,,da1ae18125637848934f9f7dea5900ab9aa3d708,False
+2784178,Thomas Djiwandono,kelembagaan,28937792,28932148,2026-02-07 00:37:31+00:00,10718,False,,57bd196f28c74b0024e05bbf6249e8c069376fa3,False
+2784178,Thomas Djiwandono,kelembagaan,28945413,28937792,2026-02-09 08:50:49+00:00,10720,False,,3595be0a639df1272fdb3a50b94f535dcdd3e8aa,False
+2784178,Thomas Djiwandono,kelembagaan,28945605,28945413,2026-02-09 10:35:06+00:00,10730,False,Perbaikan dan penambahan,ff3c5f6dabb9852656f9ad9219e1fe73cea60967,False
+2784178,Thomas Djiwandono,kelembagaan,28945621,28945605,2026-02-09 10:46:50+00:00,10785,False,Perbaikan dan penambahan,1f70bead56d2eafca23aae55a9b9ed741377657b,False
+2784178,Thomas Djiwandono,kelembagaan,28945653,28945621,2026-02-09 11:08:55+00:00,11124,False,,908f9765be3acfba06075e1fac5bba76dcbefd58,False
+2784178,Thomas Djiwandono,kelembagaan,28977290,28945653,2026-02-20 06:25:48+00:00,11429,True,menambahkan referensi,2f9328b44fd269663da95df7fa312809ef133a92,False
+2784178,Thomas Djiwandono,kelembagaan,29286053,28977290,2026-05-29 02:08:15+00:00,11429,True,,16c8d9dbcec1eedb7c3b86655144f0c1bca11514,False
+2784178,Thomas Djiwandono,kelembagaan,29286425,29286053,2026-05-29 03:29:41+00:00,11431,True,"Perbaikan ejaan: [[WP:BI#Preposisi ""di"" dan ""pada""|#Preposisi ""di"" dan ""pada""]]: di tahun→pada tahun (1)",1bf58b184971c5deaa53325fc71e0abc4c0dce5a,False
+2784178,Thomas Djiwandono,kelembagaan,29629913,29286425,2026-08-24 09:15:39+00:00,11323,True,[[Wikipedia:Bot|Bot]]: penggantian parameter templat: honorific-prefix → honorific_prefix; honorific-suffix → honorific_suffix; alma_mater → education,6b256f3b6fd434048f75106e75b34664c734eb01,False
+2784178,Thomas Djiwandono,kelembagaan,29691298,29629913,2026-09-03 01:48:35+00:00,11347,False,/* */,618a192fe63d53423d3bbc081890b63e23605318,False
+2897092,Destry Damayanti,kelembagaan,15574971,0,2019-09-13 08:27:08+00:00,4273,False,artikel baru,2379e76bc32f49f389d86d2c9d93ffe54205a92b,False
+2897092,Destry Damayanti,kelembagaan,15574979,15574971,2019-09-13 08:31:53+00:00,4419,False,nambahin pranala,cbe97febd8f9fcf05d9faaed8c654e8ccba0cacf,False
+2897092,Destry Damayanti,kelembagaan,15603753,15574979,2019-09-23 06:56:01+00:00,4420,False,/* Pendidikan */,e488894f168cda5667e182e2c2df93c05e1f79d9,False
+2897092,Destry Damayanti,kelembagaan,15603760,15603753,2019-09-23 06:58:13+00:00,4433,True,Merapikan,16fc5fdea3b5015ccbfd67241d9fcbf041ef73e1,False
+2897092,Destry Damayanti,kelembagaan,15603764,15603760,2019-09-23 07:00:15+00:00,4401,False,,9c45983aa6c0c37d7859f9cfffb98e1cc3e115ea,False
+2897092,Destry Damayanti,kelembagaan,15603766,15603764,2019-09-23 07:02:20+00:00,4401,True,Dzaky17 memindahkan halaman [[Destry damayanti]] ke [[Destry Damayanti]]: Kesalahan pada judul,9c45983aa6c0c37d7859f9cfffb98e1cc3e115ea,False
+2897092,Destry Damayanti,kelembagaan,16271263,15603766,2019-12-07 07:51:20+00:00,4404,True,Bot: Perubahan kosmetika,dea46de405985f0291208d704d82d0072f02009d,False
+2897092,Destry Damayanti,kelembagaan,16344325,16271263,2019-12-21 03:11:22+00:00,4564,True,,70d5ac9d2e4029131377a91155fba826cc1d4ccc,False
+2897092,Destry Damayanti,kelembagaan,16373373,16344325,2019-12-25 06:18:46+00:00,4565,True,Bot: Perubahan kosmetika,feb5d275e66a8b067ebbdf47467fb29cb56f3e15,False
+2897092,Destry Damayanti,kelembagaan,16811701,16373373,2020-04-09 15:47:00+00:00,4886,False,,c7d6d5dd64eb58707d87eb4e8084c6a7d3fb0016,False
+2897092,Destry Damayanti,kelembagaan,16869435,16811701,2020-04-26 06:56:26+00:00,4886,False,,ece24fcd77cdda9e488910a8f39ed710f877db40,False
+2897092,Destry Damayanti,kelembagaan,17125736,16869435,2020-06-30 05:32:17+00:00,4888,True,replaced: karirnya → kariernya,f22b8af59a605b8cecbc804d13ce011a4f3dccc5,False
+2897092,Destry Damayanti,kelembagaan,18597117,17125736,2021-07-01 07:35:44+00:00,4896,True,replaced: {{Normdaten}} → {{Authority control}},91586962b9b28a7c9732fa78477d24a4caeb14d5,False
+2897092,Destry Damayanti,kelembagaan,20574616,18597117,2022-02-12 11:38:11+00:00,4896,False,/* Pengalaman kerja */ Perbaikan kesalahan ketik,2410df347be37041a1b260520085222f3f4c4392,False
+2897092,Destry Damayanti,kelembagaan,21236640,20574616,2022-06-14 10:22:21+00:00,4876,False,Hapus icon bendera di kotak info per [[MOS:BENDERAINFOBOX|BENDERAINFOBOX]],95e5effe7103a16600f17b8ca37dccd59aa2abd3,False
+2897092,Destry Damayanti,kelembagaan,21915489,21236640,2022-10-31 16:50:37+00:00,4973,True,Perbarui referensi situs berita Indonesia,abee128fd83a6f318bd775f2fd3fefd2989f6823,False
+2897092,Destry Damayanti,kelembagaan,24662746,21915489,2023-10-26 16:22:12+00:00,5073,False,Added {{[[Template:Like resume|Like resume]]}} and {{[[Template:More citations needed|More citations needed]]}} tags([[WP:TW|Tw]]),74bfcc36c7a002d9f7931ea1f724923bcd85aa39,False
+2897092,Destry Damayanti,kelembagaan,29503062,24662746,2026-07-29 03:55:47+00:00,5075,False,,372d5528c4923278a7b67bf37300d9479fc88b25,False
+2897092,Destry Damayanti,kelembagaan,29504243,29503062,2026-07-29 09:57:20+00:00,5965,False,,a507c07024f69cd48d6cf49560e4faecb631418a,False
+2897092,Destry Damayanti,kelembagaan,29532641,29504243,2026-08-06 10:36:01+00:00,5971,False,/* */,a38b44e278ba0eaad2b36e747b371bfe6e948fad,False
+2897092,Destry Damayanti,kelembagaan,29532651,29532641,2026-08-06 10:46:22+00:00,5965,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-43359-49|~2026-43359-49]] ([[Pembicaraan pengguna:~2026-43359-49|bicara]]) ke revisi terakhir oleh Achmadmaulanaibr,a507c07024f69cd48d6cf49560e4faecb631418a,False
+2897092,Destry Damayanti,kelembagaan,29534892,29532651,2026-08-06 23:29:59+00:00,5938,False,/* */,78f7326fa45fd2286453d37e52686953a614aee3,False
+2897092,Destry Damayanti,kelembagaan,29534949,29534892,2026-08-06 23:46:45+00:00,5965,True,Membalikkan [[Special:Diff/29532651/29534892|suntingan]] oleh ~2026-43313-63 ke revisi sebelumnya oleh BONE2024 · [[w:id:Pengguna:Rachmat04/Tengu.js|⛩️]],a507c07024f69cd48d6cf49560e4faecb631418a,False
+2897092,Destry Damayanti,kelembagaan,29539161,29534949,2026-08-08 07:02:47+00:00,5975,False,/* */,f4151a423f80d495521cda89533382aa3fc9ee9a,False
+2897092,Destry Damayanti,kelembagaan,29539266,29539161,2026-08-08 07:29:51+00:00,5965,True,Membatalkan 1 suntingan oleh [[Istimewa:Kontribusi/~2026-43735-53|~2026-43735-53]] ([[Pembicaraan pengguna:~2026-43735-53|bicara]]) ke revisi terakhir oleh Rachmat04,a507c07024f69cd48d6cf49560e4faecb631418a,False
+2897092,Destry Damayanti,kelembagaan,29559913,29539266,2026-08-11 10:40:08+00:00,5968,False,,553c54820d17ee9e91b4168ef2edaa037212a596,False
+2897092,Destry Damayanti,kelembagaan,29559938,29559913,2026-08-11 10:42:30+00:00,5980,True,,506aae5aa0cd079856aa7dfc4470732137715c41,False
+2897092,Destry Damayanti,kelembagaan,29559961,29559938,2026-08-11 10:47:45+00:00,6065,True,,f493d3c36646139c50591c314225e7d2fe4493f6,False
+2897092,Destry Damayanti,kelembagaan,29597002,29559961,2026-08-19 00:06:05+00:00,6071,False,/* */,c478b0deb33ae66df5cc29aab4e659f39fc9f822,False
+2897092,Destry Damayanti,kelembagaan,29597003,29597002,2026-08-19 00:06:32+00:00,6035,False,/* */,ca573d68e38c37e819ebeac7dee17ae999b8afd2,False
+2897092,Destry Damayanti,kelembagaan,29597811,29597003,2026-08-19 03:59:18+00:00,6065,True,Mengembalikan suntingan oleh [[Special:Contributions/~2026-45284-83|~2026-45284-83]] ([[User talk:~2026-45284-83|bicara]]) ke revisi terakhir oleh [[User:Jupiter97|Jupiter97]],f493d3c36646139c50591c314225e7d2fe4493f6,False
+2897092,Destry Damayanti,kelembagaan,29657054,29597811,2026-08-28 10:49:17+00:00,6207,False,/* */ profil,1017feb71d9ae34196856b845350d56308450efe,False
+2897092,Destry Damayanti,kelembagaan,29657057,29657054,2026-08-28 10:49:57+00:00,6064,False,/* */ profil,657f5872478e73b76758c24b061e406017cee8e5,False
+2897092,Destry Damayanti,kelembagaan,29657065,29657057,2026-08-28 10:52:06+00:00,6251,False,/* */ profil,1729a8a254f774f0e37de4fe606b474cbebbef4b,False
+2897092,Destry Damayanti,kelembagaan,29657067,29657065,2026-08-28 10:52:37+00:00,6249,False,/* */ profil,15177849bc68f1fadbd2cd8f21e061da5f017a60,False
+2897092,Destry Damayanti,kelembagaan,29657076,29657067,2026-08-28 10:53:39+00:00,6264,False,/* */ profil,45322a93022224798da9ed85f0fe2dfbcc26f06a,False
+2897092,Destry Damayanti,kelembagaan,29657080,29657076,2026-08-28 10:54:33+00:00,6267,False,/* */ profil,86a54f09178bcdfb196a81cc732e837393b0ea73,False
+2897092,Destry Damayanti,kelembagaan,29661744,29657080,2026-08-29 03:40:37+00:00,6595,False,Penambahan periode jabatan gubernur BI,6b1a5880090b19577c6939d49ea40eca0e07d0f6,False
+2897092,Destry Damayanti,kelembagaan,29682864,29661744,2026-09-01 05:03:14+00:00,6594,False,menghapus spasi yang tidak perlu,725d24a7cd91ff95fb3b474effddb8ac2b9a291b,False
+2897092,Destry Damayanti,kelembagaan,29690646,29682864,2026-09-03 01:10:06+00:00,6659,False,/* */,fd6eafa191bc7d5af584d580458842aa0de1bafc,False
+2897092,Destry Damayanti,kelembagaan,29690656,29690646,2026-09-03 01:10:37+00:00,6679,False,/* */,bbdff0c20c2afdc9ffbde2f791c8e61d27d6a436,False
+2897092,Destry Damayanti,kelembagaan,29690662,29690656,2026-09-03 01:10:54+00:00,6679,False,/* */,866437d9ab42bffc01ac3d84440f9bdac37c8240,False
+2897092,Destry Damayanti,kelembagaan,29690672,29690662,2026-09-03 01:11:30+00:00,6694,False,/* */,aac84b4d6ab4dadaec3a136bbae0e00a86dc9912,False
+2897092,Destry Damayanti,kelembagaan,29690820,29690672,2026-09-03 01:21:07+00:00,6799,False,/* */,e7ca2e61cb5d2ec2feb2d5fb0f853dc3a3454c92,False
+2897092,Destry Damayanti,kelembagaan,29690902,29690820,2026-09-03 01:25:28+00:00,6797,False,/* */,10b74545b0d0ce256cb6fce325aae189090ceef8,False
+2897092,Destry Damayanti,kelembagaan,29691041,29690902,2026-09-03 01:34:30+00:00,6800,False,/* */,6210ff6635c3c141309158ecc6862f471e2f00ba,False
+2897092,Destry Damayanti,kelembagaan,29691084,29691041,2026-09-03 01:36:48+00:00,6770,False,/* */,2a4c25c19cd9669b0e9076690ad30e42ca59f576,False
+2897092,Destry Damayanti,kelembagaan,29698513,29691084,2026-09-04 00:01:59+00:00,7862,False,,54eba823aa849bf58745016b24df637a91e287db,False
+2897092,Destry Damayanti,kelembagaan,29698515,29698513,2026-09-04 00:02:22+00:00,7862,True,/* Bank Indonesia */,0dc98323c8c72d4aa7b80f72ea88de90434d9e15,False
+2897092,Destry Damayanti,kelembagaan,29698516,29698515,2026-09-04 00:02:43+00:00,7862,False,/* Referensi */,77edf542c0489b8bc59272bb7774abf60c07054a,False
+2897092,Destry Damayanti,kelembagaan,29698540,29698516,2026-09-04 00:09:27+00:00,7846,False,,ee2c2eda44cc7c213d40ee462669d3089c52c746,False
+2897092,Destry Damayanti,kelembagaan,29995963,29698540,2026-09-27 16:36:49+00:00,7876,True,/* */,e4d88db4b966f425fa64e01f110717d2b1780ca6,False
+2897092,Destry Damayanti,kelembagaan,29997696,29995963,2026-09-28 06:21:17+00:00,8249,False,,872b98cfe6ccc153a5e7affe69fd0be66d27461e,False
+2897092,Destry Damayanti,kelembagaan,29999476,29997696,2026-09-28 17:17:26+00:00,8257,True,,88c018e997c2cc31f68544d2a3fd9d16d9346bc7,False
+2897092,Destry Damayanti,kelembagaan,29999993,29999476,2026-09-29 00:18:38+00:00,8265,False,,a4ff0df91b81e1ba94451d1ab9a3ab36090abc4b,False
+2897092,Destry Damayanti,kelembagaan,30027265,29999993,2026-10-03 15:09:16+00:00,8253,True,Menghapus pranala ke halaman yang sudah dihapus: Aida S. Budiman · [[w:id:Pengguna:Rachmat04/Tengu.js|⛩️]],35e15693f52f90edbd51fa8381093b8f9fcffe6f,False
+2897092,Destry Damayanti,kelembagaan,30049411,30027265,2026-10-10 00:28:32+00:00,8303,True,,5e263859143b539d7755bac83716016cce70afc3,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28935316,0,2026-02-06 01:30:29+00:00,1825,False,←Membuat halaman berisi ''''Deputi Gubernur Bank Indonesia''' adalah seorang pejabat negara Republik Indonesia yang merupakan anggota Dewan Gubernur Bank Indonesia.<ref>{{cite web|url=https://peraturan.bpk.go.id/Details/45332/uu-no-23-tahun-1999|title=Undang-undang (UU) Nomor 23 Tahun 1999 tentang Bank Indonesia|date=17 Mei 1999|website=Badan Pembinaan dan Pengembangan Hukum Pemeriksaan Keuangan Negara Badan Pemeriksa Keuangan|access-date=6 Februari 2026}}</ref> Deputi Gubernur Bank Indo...',2bb8012aad846e47313ec8f4b8a77aa5cad1d542,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28935439,28935316,2026-02-06 02:23:53+00:00,1867,False,,a2a027a2b4d9428d4d9cc29bef5f2504d1e59159,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28935511,28935439,2026-02-06 02:52:53+00:00,2886,False,,dbc1635dc3fc2e93af8773d05e145e2ee0f9a3b1,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28935535,28935511,2026-02-06 03:00:12+00:00,3671,False,/* Daftar */,62717bb8f8ae1d4f6d24242cced3f915df9f6c54,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28935640,28935535,2026-02-06 03:47:00+00:00,3670,False,,c3e5fb991c987edab69c078b087b6ad894bb0dc4,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28936439,28935640,2026-02-06 09:15:35+00:00,3688,False,/* Referensi */,2aef93e8453575223c7f111bc11c20560aaed95e,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28936885,28936439,2026-02-06 12:51:26+00:00,5300,False,,ec8c54c96205a9cdeffe6fe8f75e04c7cb52a25f,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28937717,28936885,2026-02-06 23:04:51+00:00,5358,False,,ce6f12b830c99c89878023d68db48adf8333f4f0,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28945609,28937717,2026-02-09 10:36:22+00:00,5494,False,,d16680faa66da01c672caaa5c20b021cd03d7384,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28945615,28945609,2026-02-09 10:41:49+00:00,5126,False,/* Daftar */,45e010ab967b14962eb75210c0e7a61abc8b79e8,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28945617,28945615,2026-02-09 10:42:24+00:00,5126,False,/* Daftar */,a01690d1fc7d2ec1bfffe0fdfb306cc78a2a0da2,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,28954808,28945617,2026-02-13 01:19:31+00:00,5494,False,/* Daftar */,270420917e48c88ddc41c50d70374c60214dccfa,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29320360,28954808,2026-06-06 08:40:47+00:00,5473,True,v2.05b - Perbaikan untuk [[PW:CW]] (Karakter kontrol Unicode),5c1251889adc76fb6baaf2a1ee1e0155e23b9b41,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29691336,29320360,2026-09-03 01:50:33+00:00,5442,False,/* */,f94adf85d38b0d7cc59a147549703fa8da75b46e,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29698482,29691336,2026-09-03 23:46:10+00:00,5548,False,,6ed83218a91ac37644b4de0e14d4408ce60c884c,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29760532,29698482,2026-09-15 01:52:04+00:00,5462,False,/* Daftar */,f9d69d24a0a5dd328b149c336674ef0d5f066c49,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29916702,29760532,2026-09-19 22:26:28+00:00,5501,False,,f67d9d1ddb28c561a5bf5ad632a09202aa392ca7,False
+4685759,Deputi Gubernur Bank Indonesia,kelembagaan,29997827,29916702,2026-09-28 07:10:47+00:00,5525,False,/* Daftar */,2174d331bfce56c6632e53184c09b3e784d2935d,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28936778,0,2026-02-06 11:35:09+00:00,2512,False,←Membuat halaman berisi '{{Infobox Jabatan Politik |jabatan         	= Deputi Gubernur Senior |lembaga         	= Bank Indonesia |insignia           = Bankindonesialogo.svg |ukuraninsignia    	= 200px |keteranganinsignia	=  |departemen       	=  |namaasli	     	=  |image              = Destry Damayanti Foto.jpg |imagesize          =  |alt             	=  |incumbent      	= [[Destry Damayanti]] |incumbentsince     = 7 Agustus 2019 |gelar          	=  |kediaman       	=  |penunjuk...',a3196929b34c50fa461de0639566c240cdf7d624,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28936830,28936778,2026-02-06 12:27:35+00:00,5241,False,/* Daftar */,054b1af9eaf95e672646116462f4f1a51fb1d9dc,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28936858,28936830,2026-02-06 12:37:23+00:00,5558,False,/* Daftar */,e30a71e565fd3a203fbc1ce49c32657d1b54a234,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28936860,28936858,2026-02-06 12:39:12+00:00,5639,False,,65c12582a643c3e76dc1fbc1604179d6ca248e0c,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28937629,28936860,2026-02-06 19:55:19+00:00,5766,False,,41f311663e2846a73dc301d37ec3397cda710d77,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28937709,28937629,2026-02-06 23:00:26+00:00,6607,False,,1ee48cc4749ce7f139f790f1675e121249fa6fdb,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28954817,28937709,2026-02-13 01:29:21+00:00,6921,False,/* Daftar */,9a674d50b4e43ac0a2ebf4b7bba00b6413d5549a,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28954856,28954817,2026-02-13 01:44:32+00:00,7281,False,,403dc80d4854017911a9dec6cfe55621b32e05c3,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,28961037,28954856,2026-02-14 11:12:02+00:00,3473,False,/* Daftar */,5f2325b33159508562116489eb5826fde47a302c,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,29693841,28961037,2026-09-03 06:22:18+00:00,3463,False,/* */,1bd2e02b3304a28105d9271ffa5901dbc4a6724e,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,29997824,29693841,2026-09-28 07:10:21+00:00,3444,False,,fdc9735a8127b874f29dddc222f9548505f90a86,False
+4686019,Deputi Gubernur Senior Bank Indonesia,kelembagaan,29999467,29997824,2026-09-28 17:12:09+00:00,3469,True,/* */,7f0cbbfeeb58bd5222fdecd7f0b8786b6dbbfd84,False

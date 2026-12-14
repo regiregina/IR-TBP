@@ -1,0 +1,91 @@
+Sumber Data
+Departemen Komunikasi​
+6/13/2022 10:00 AM
+Bank Indonesia Buka Konsultasi Publik untuk Pengembangan Interface Pembayaran Terintegrasi (IPT)
+Siaran Pers
+Page Image
+Page Content
+No.24/150/DKom
+Bank Indonesia (BI) mengajak masyarakat berpartisipasi dalam mendukung digitalisasi sistem pembayaran nasional dengan memberikan masukan terhadap kajian (
+Consultative Paper
+) pengembangan Interface Pembayaran Terintegrasi (IPT). IPT adalah inovasi platform sistem pembayaran yang mengintegrasikan instrumen dan kanal pembayaran berbasis mobile/internet menggunakan teknologi
+Application Programming Interface
+(API) secara seketika 24/7. Informasi selengkapnya terkait Consultative Paper IPT dapat dilihat pada laman
+website BI.
+Masukan terhadap kajian dapat disampaikan selambat-lambatnya pada 15 Juli 2022 melalui email kepada Departemen Kebijakan Sistem Pembayaran (DKSP-GPRP-KPISP@bi.go.id) atau surat kepada Departemen Kebijakan Sistem Pembayaran - Bank Indonesia, Gedung D, Lantai 6, Jl. MH Thamrin No. 2 Jakarta 10350, dengan subyek: “Tanggapan Terhadap
+Consultative Paper
+Mengenai
+Interface
+Pembayaran Terintegrasi (IPT)”.
+Pengembangan IPT sejalan dengan visi sistem pembayaran Indonesia dalam Blueprint Sistem Pembayaran Indonesia (BSPI) 2025, khususnya sebagai bentuk dukungan integrasi Ekonomi Keuangan Digital (EKD) nasional. Kehadiran IPT akan mendukung interkoneksi antar pelaku Sistem Pembayaran (SP) dan memperluas akseptansi serta inklusifitas dalam ekosistem digital dengan prinsip sistem pembayaran yang cepat, murah, mudah, aman, dan andal (CEMUMUAH).
+IPT memiliki tiga fitur utama yang berfungsi dalam rangka proses inisiasi dan otentikasi transaksi pembayaran yang untuk selanjutnya akan diproses oleh infrastruktur SP ritel nasional untuk penyelesaian transaksi. Pertama adalah
+Single
+interface
+, yang memungkinkan interkoneksi dan interoperabilitas antar pelaku industri dengan memanfaatkan API yang terstandar. Fitur ini memungkinkan nasabah yang tidak memiliki layanan
+e-channel
+untuk dapat mengakses berbagai rekening serta layanan pembayaran pada satu aplikasi dan menikmati layanan transaksi berbasis
+mobile
+/internet. Fitur kedua adalah ID
+repository
+, yang merupakan sentral penyimpanan dan pengelolaan ID (IPT ID) nasabah yang terstandarisasi, serta memiliki fungsi generate IPT ID, menyimpan, dan mengelola IPT ID. Ketiga adalah
+Simple authentication
+, berupa fitur keamanan otentikasi yang andal dan mudah melalui fitur
+single login
+ID dan one
+click 2 factor authentication
+. Dengan demikian, nasabah cukup menggunakan satu ID pada berbagai aplikasi pembayaran dan mengakses rekeningnya.
+
+Kajian Consultative Paper mencakup informasi antara lain mengenai: (1) konteks kebijakan dan tujuan pengembangan IPT, (2) desain pengembangan IPT, diantaranya mengenai fitur, layanan, pihak yang terhubung, mekanisme transaksi, standar layanan yang digunakan dalam IPT, dan timeline pengembangan IPT, dan (3) ringkasan pertanyaan untuk konsultasi publik.
+Jakarta, 13 Juni 2022
+Kepala Departemen Komunikasi
+Erwin Haryono
+Direktur Eksekutif
+Informasi tentang Bank Indonesia
+Telp. 021-131, Email : bicara@bi.go.id
+Lampiran
+Attachments
+Lampiran 1
+​
+Consultative Paper IPT
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+​
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+6/13/2022 3:43 PM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

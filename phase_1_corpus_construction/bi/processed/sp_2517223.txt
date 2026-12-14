@@ -1,0 +1,105 @@
+Sumber Data
+​Departemen Komunikasi​
+6/27/2023 12:00 AM
+National Working Group on Benchmark Reform Merekomendasikan Langkah Antisipasi Penghentian Publikasi LIBOR
+Siaran Pers
+Page Image
+Page Content
+​
+SIARAN PERS BERSAMA
+SP-59​​/KLI/2023
+No. 25/172/DKom
+SP 70/GPKB/OJK/VI/2023
+No. IFEMC/02/02/2023
+Jakarta, 27 Juni 2023 – National Working Group on Benchmark Reform (NWGBR)[​1] menginformasikan kembali bahwa masa transisi
+London Interbank Offered Rate
+(LIBOR) akan berakhir dalam waktu dekat sebagai bagian dari agenda
+global benchmark reform
+. Hal ini sesuai dengan rencana Financial Conduct Authority (FCA) selaku otoritas LIBOR yang akan menghentikan seluruh publikasi USD LIBOR pada 30 Juni 2023.
+Untuk mengantisipasi berakhirnya LIBOR serta rekomendasi Financial Stability Board Official Sector Steering Group (FSB-OSSG), NWGBR merekomendasikan agar pelaku pasar tidak lagi menggunakan LIBOR. Pelaku pasar agar menggunakan
+Alternative Reference Rate
+(ARR) yang
+robust
+, berkelanjutan, dan kompatibel dengan pedoman dan peraturan yang relevan.
+Pelaku pasar yang memerlukan informasi lebih detail terkait rekomendasi dan antisipasi dampak transisi LIBOR dapat mengacu pada Panduan Transisi LIBOR yang dipublikasikan pada 24 Desember 2021 oleh NWGBR. Panduan tersebut disusun berdasarkan rekomendasi dan
+best practice
+yang menjadi referensi perbankan internasional, meliputi antara lain terkait strategi komunikasi, identifikasi dan validasi eksposur, persiapan operasional, teknologi dan pelaporan, serta manajemen risiko.
+Mengingat beberapa yurisdiksi belum dapat menyelesaikan transisi LIBOR secara penuh, FCA masih memberikan kesempatan publikasi USD LIBOR tenor 1 bulan, 3 bulan, dan 6 bulan dengan menggunakan metodologi 'sintetik' (
+S
+ynthetic
+USD LIBOR). Dalam penggunaan
+Synthetic
+USD LIBOR, pelaku pasar agar memperhatikan hal berikut:
+(1)
+Synthetic
+USD LIBOR tidak untuk digunakan pada kontrak keuangan baru dan hanya digunakan pada
+outstanding
+kontrak LIBOR yang sulit diubah (
+tough legacy contract
+) dan yang bukan merupakan
+cleared derivatives
+;
+(2)    Penggunaan
+Synthetic
+USD LIBOR merupakan kesepakatan dua belah pihak yang bertransaksi; dan
+(3)    Publikasi
+Synthetic
+USD LIBOR hanya bersifat sementara dan akan berakhir pada 30 September 2024.
+NWGBR mendukung proses kelancaran transisi LIBOR dan memberikan informasi bagi pelaku pasar mengenai agenda
+benchmark reform
+di pasar keuangan domestik.
+Panduan Transisi LIBOR selengkapnya dapat diunduh pada lampiran atau
+link​ berikut
+.
+***
+Narahubung Media:
+[1] NWGBR resmi dibentuk pada tanggal 23 November 2021 oleh Bank Indonesia, Otoritas Jasa Keuangan, Kementerian Keuangan, dan Indonesia Foreign Exchange Market Committee (IFEMC). NWGBR memiliki tiga fungsi utama, yaitu memberikan informasi dan edukasi kepada pelaku pasar dalam mendukung proses kelancaran transisi LIBOR, memberikan informasi bagi pelaku pasar mengenai agenda benchmark reform di pasar keuangan domestik, dan memberikan rekomendasi alternatif
+benchmark rate
+(
+Alternative Reference Rate
+/ARR) di pasar keuangan domestik.
+​
+Lampiran
+Attachments
+Lampiran 1
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+​​Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB​​​​​​​​​​​​​​
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+7/18/2023 3:22 PM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

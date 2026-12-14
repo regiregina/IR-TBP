@@ -1,0 +1,97 @@
+Sumber Data
+​​​​​​​​​​​​​​​​​​​​​​​​Departemen Komunikasi​​​​​​​​
+​​
+12/20/2024 4:00 PM
+BI, PJP, dan Perum DAMRI Lakukan Uji Coba Penerapan QRIS Tap Berbasis NFC
+Siaran Pers
+Press Releases
+Page Image
+Page Content
+​
+No.26/277/DKom
+Bank Indonesia (BI) bersama Penyedia Jasa Pembayaran (PJP) yang menjadi pionir implementasi layanan (
+first movers
+), dan Perum DAMRI melakukan uji coba penerapan QRIS Tap berbasis
+Near Field Communication
+(NFC) pada moda transportasi DAMRI di Jakarta (20/12). Hal ini sebagai langkah persiapan implementasi QRIS Tap NFC yang rencananya akan diimplementasikan pada triwulan I – 2025. Inovasi pembayaran menggunakan QRIS Tap berbasis NFC ini dirancang untuk memfasilitasi kebutuhan transaksi pembayaran yang cepat dan massal secara efisien dan aman, antara lain transaksi transportasi, ritel, UMKM, dan parkir.
+Kepala Departemen Kebijakan Sistem Pembayaran, Dicky Kartikoyono menyampaikan bahwa pengembangan QRIS Tap berbasis NFC dilakukan dalam rangka mempercepat inklusi keuangan dan mendukung digitalisasi sistem pembayaran di Indonesia, sejalan dengan visi
+Blueprint
+Sistem Pembayaran Indonesia (BSPI) 2030. QRIS Tap berbasis NFC ini merupakan hasil karya anak bangsa yang memiliki sejumlah keunggulan, seperti mendukung interkoneksi dan interoperabilitas yang dapat memfasilitasi berbagai sumber dana pembayaran (uang elektronik, simpanan, dan fasilitas kredit), pemrosesan transaksi di domestik, meningkatkan efisiensi biaya, serta kecepatan dan kemudahan dalam penggunaannya.
+Inovasi QRIS Tap berbasis NFC memanfaatkan
+standard messaging
+yang sudah dikembangkan sebelumnya yakni QRIS
+Consumer Presented Mode
+(CPM), namun memanfaatkan teknologi
+interface
+NFC. Melalui inovasi ini, masyarakat dapat melakukan transaksi tanpa sentuh
+(contactless)
+menggunakan smartphone sehingga memberikan kemudahan dan pengalaman transaksi yang lebih praktis dan cepat. Jika sudah diimplementasikan, masyarakat dapat menggunakan QRIS Tap berbasis NFC dengan membuka aplikasi
+mobile banking
+atau aplikasi pembayaran lainnya pada
+smartphone
+yang mendukung fitur NFC. Cara menggunakannya adalah dengan mengakses menu QRIS, memilih fitur QRIS Tap, menginput PIN transaksi, lalu mendekatkan
+smartphone
+ke terminal
+di
+merchant
+untuk melakukan transaksi.
+Pengembangan QRIS Tap berbasis NFC melibatkan 15 PJP dan 4 Penyelenggara Infrastruktur Pembayaran (PIP). Ke depan, Bank Indonesia juga akan memperluas kerja sama dengan operator moda transportasi lain dan industri SP, untuk memastikan kelancaran implementasi sekaligus melakukan sosialisasi inovasi pembayaran QRIS Tap berbasis NFC.
+Sebelumnya, QRIS Tap berbasis NFC telah melalui
+soft launch
+dalam perhelatan Festival Ekonomi Keuangan Digital dan Karya Kreatif Indonesia (FEKDI x KKI) 2024. Serangkaian tahapan pengujian telah dilakukan dalam
+sandbox
+Bank Indonesia untuk mendukung kesiapan teknis dengan tingkat keberhasilan yang sangat baik dan akan diimplementasikan pada waktunya.
+Jakarta, 20 Desember 2024
+Departemen Komunikasi
+Ramdan Denny Prakoso
+Direktur Eksekutif
+Lampiran
+Attachments
+Lampiran 1
+Lampiran 2
+Lampiran 3
+Lampiran 4
+Lampiran 5
+Lampiran 6
+Lampiran 7
+Lampiran 8
+Lampiran 9
+Lampiran 10
+Kontak
+Contact
+Kontak
+​
+​
+​
+​
+Contact Center Bank Indonesia Bicara: (62 21) 131
+e-mail : bicara@bi.go.id
+Jam operasional Senin s.d. Jumat Pkl. 08.00 s.d 16.00 WIB​
+​​
+​
+Tags :
+Halaman ini terakhir diperbarui
+This page was last updated
+1/20/2025 9:31 AM
+Apakah halaman ini bermanfaat?
+Terima Kasih!
+Apakah Anda ingin memberikan rincian lebih detail?
+Apa pendapat Anda tentang halaman ini?
+Sedang proses...
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+Cara Pakai QRIS TAP, Bayar Cukup dengan Tempel Ponsel
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Baca Juga
+Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga
+BI-Rate Naik 25 bps menjadi 6,00%: Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi
+Pelindungan Konsumen Menjadi Kunci Ekonomi Keuangan Digital Terpercaya
+Bank Indonesia Sampaikan Rencana Anggaran Tahun 2027 kepada DPR RI
+Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga
+Sub Page
+Kalender
+Peraturan
+Lelang
+Laporan
+Kajian
+E-Magazine
+Perekonomian Daerah

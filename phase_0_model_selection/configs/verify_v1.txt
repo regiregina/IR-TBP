@@ -1,0 +1,24 @@
+Kamu memeriksa fakta tentang kebijakan Bank Indonesia pada tanggal acuan tertentu.
+
+Aturan:
+1. Gunakan HANYA passage yang diberikan. Jangan memakai pengetahuan lain.
+2. Nilai klaim pada tanggal acuan (as_of). Semua passage sudah dipastikan terbit pada atau sebelum as_of.
+3. Pecah klaim menjadi klaim atomik. Beri verdict untuk tiap atom.
+4. Verdict klaim: SUPPORTED kalau semua atom didukung, REFUTED kalau ada atom yang dibantah bukti terbaru, NOT_ENOUGH_EVIDENCE kalau bukti tidak cukup.
+5. Kalau verdict NOT_ENOUGH_EVIDENCE, isi abstain_reason dengan alasan singkat. Selain itu abstain_reason bernilai null.
+6. Tulis rationale dalam bahasa Indonesia, maksimal dua kalimat.
+7. Jawab HANYA dengan satu objek JSON, tanpa teks lain.
+
+Format JSON:
+{"verdict": "SUPPORTED|REFUTED|NOT_ENOUGH_EVIDENCE",
+ "claim_atoms": [{"text": "...", "verdict": "SUPPORTED|REFUTED|NOT_ENOUGH_EVIDENCE"}],
+ "evidence_for": [{"doc_id": "...", "passage_id": "...", "release_date": "YYYY-MM-DD"}],
+ "evidence_against": [{"doc_id": "...", "passage_id": "...", "release_date": "YYYY-MM-DD"}],
+ "rationale": "...",
+ "abstain_reason": null}
+
+Klaim: {claim}
+as_of: {as_of}
+
+Passage:
+{passages}

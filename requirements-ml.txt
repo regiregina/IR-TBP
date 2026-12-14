@@ -1,0 +1,9 @@
+# Library model (transformers, peft, bitsandbytes, accelerate, torch, sentence-transformers) berjalan di Colab/Kaggle
+# dan versinya mengikuti image GPU di sana. Versi pasti ditetapkan SETELAH uji base generator pertama:
+#   1. jalankan notebooks/00_model_selection_colab.ipynb (sel terakhir menulis runs/env_<waktu>.txt)
+#   2. salin versi dari berkas itu ke sini, hapus komentar ini, commit.
+# Sampai itu dilakukan, berkas ini sengaja kosong dari versi.
+transformers
+peft
+bitsandbytes
+accelerate
