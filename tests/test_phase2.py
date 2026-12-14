@@ -163,3 +163,43 @@ def test_real_world_name_and_number_formats(tmp_path):
     assert [d["name"] for d in dec] == [mk.RR7] * 3
     assert [d["rate"] for d in dec] == [4.0, 3.75, 3.75]
     assert [d["action"] for d in dec] == [None, "turun", "tetap"]
+
+
+def test_fact_table_helpers():
+    from phase_2_benchmark_construction import make_fact_tables as ft
+    assert ft.period_of("Cadangan Devisa Akhir Maret 2024 Sebesar US$140,4 Miliar") == "2024-03"
+    assert ft.period_of("Cadangan Devisa Oktober 2026 Tetap Terjaga") == "2026-10"
+    assert ft.num("1.234,5") == 1234.5 and ft.num("115,7") == 115.7 and ft.num("129, 4") == 129.4
+    assert ft.values_in("tercatat USD129, 4 miliar, lebih tinggi dari USD128, 8 miliar.") == [129.4, 128.8]
+    assert ft.values_in("sebesar 138, 0 miliar dolar AS, meningkat dari 135, 9 miliar dolar AS; setara 10, 5 bulan impor") == [138.0, 135.9]
+    assert ft.values_in("Cadangan Devisa Akhir Maret 2024 Sebesar US$140,4 Miliar") == [140.4]
+    assert ft.values_in("pajak sebesar 3 miliar dolar AS") == []          # di luar rentang wajar
+    assert ft.prev_period("2024-01") == "2023-12" and ft.prev_period("2024-03") == "2024-02"
+    reg = pd.DataFrame([
+        dict(source="bi.go.id", title="Cadangan Devisa Akhir Maret 2024 Sebesar US$140,4 Miliar", release_date="2024-04-05", doc_id="a"),
+        dict(source="bi.go.id", title="Cadangan Devisa April 2024 Tetap Tinggi", release_date="2024-05-08", doc_id="b"),
+        dict(source="bi.go.id", title="Cadangan Devisa Mei 2024 Meningkat", release_date="2024-06-07", doc_id="c"),
+        dict(source="bi.go.id", title="Cadangan Devisa Meningkat", release_date="2017-10-06", doc_id="d"),
+        dict(source="bi.go.id", title="Cadangan Devisa Juni 2024 Turun", release_date="2024-07-05", doc_id="e")])
+    fp = {"b": "Posisi pada akhir April 2024 sebesar 136, 2 miliar dolar AS, menurun dari 140, 4 miliar dolar AS.",
+          "c": "Posisi pada akhir Mei 2024 sebesar 139, 0 miliar dolar AS, naik dari 130, 0 miliar dolar AS.",
+          "d": "Posisi cadangan devisa akhir September 2017 tercatat USD129, 4 miliar, lebih tinggi dari USD128, 8 miliar."}
+    t = ft.cadev_table(reg, fp).set_index("doc_id")
+    nz = lambda v: None if pd.isna(v) else v
+    assert (nz(t.loc["a", "value_busd"]), t.loc["a", "value_source"], t.loc["a", "period"]) == (140.4, "title", "2024-03")
+    assert (t.loc["b", "value_busd"], t.loc["b", "prev_value_busd"], t.loc["b", "period"]) == (136.2, 140.4, "2024-04")
+    assert t.loc["b", "chain_check"] == "ok"           # 140,4 (Mar) cocok dengan 'bulan sebelumnya' di rilis April
+    assert t.loc["c", "chain_check"] == "beda"         # 136,2 (Apr) != 130,0
+    assert t.loc["d", "period"] == "2017-09" and t.loc["d", "value_busd"] == 129.4 and t.loc["d", "period_check"] == "ok"
+    assert t.loc["e", "value_source"] == "missing"
+    assert ft.period_from_release("2017-09-08") == "2017-08" and ft.period_from_release("2024-01-05") == "2023-12"
+    reg2 = pd.DataFrame([
+        dict(source="bi.go.id", title="Bank Indonesia Raih Penghargaan sebagai Pengelola Cadangan Devisa Terbaik", release_date="2021-03-16", doc_id="x"),
+        dict(source="bi.go.id", title="Cadangan Devisa Terus Meningkat Menjadi US$128,8 Miliar", release_date="2017-09-08", doc_id="y"),
+        dict(source="bi.go.id", title="Cadangan Devisa Juli 2017 Sebesar US$127,8 Miliar", release_date="2017-08-08", doc_id="z")])
+    t2 = ft.cadev_table(reg2, {}).set_index("doc_id")
+    assert "x" not in t2.index                                  # berita penghargaan bukan rilis bulanan
+    assert t2.loc["y", "period"] == "2017-08" and t2.loc["z", "period"] == "2017-07"
+    assert (t2.period_check == "ok").all()
+    reg3 = pd.DataFrame([dict(source="bi.go.id", title="Cadangan Devisa Mei 2024 Naik", release_date="2024-08-01", doc_id="w")])
+    assert ft.cadev_table(reg3, {}).set_index("doc_id").loc["w", "period_check"] == "beda_rilis"

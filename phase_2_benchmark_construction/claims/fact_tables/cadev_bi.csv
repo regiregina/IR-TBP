@@ -1,0 +1,133 @@
+﻿period,period_check,release_date,value_busd,prev_value_busd,value_source,doc_id,title,chain_check
+2015-12,ok,2016-01-08,105.9,100.2,title,BI_5b5a077775ccf957,"Cadangan Devisa Akhir Desember 2015 Meningkat Menjadi US$105,9 Miliar",no_ref
+2016-01,ok,2016-02-05,102.1,105.9,title,BI_eca29d34a10435f6,"Cadangan Devisa Akhir Januari 2016 Sebesar US$102,1 Miliar",ok
+2016-02,ok,2016-03-07,104.5,102.1,title,BI_67b302f63b84013e,"Cadangan Devisa Akhir Februari 2016 Sebesar US$104,5 Miliar",ok
+2016-03,ok,2016-04-07,107.5,104.5,title,BI_b29e071f9add9f26,"Cadangan Devisa Akhir Maret 2016 Sebesar US$107,5 Miliar",ok
+2016-04,ok,2016-05-10,107.7,107.5,title,BI_62c1057a3bc3a9d2,"Cadangan Devisa Akhir April 2016 Sebesar US$107,7 Miliar",ok
+2016-05,ok,2016-06-07,103.6,107.7,title,BI_420adac9b31107f8,"Cadangan Devisa Akhir Mei 2016 Sebesar US$103,6 Miliar",ok
+2016-06,ok,2016-07-14,109.8,103.6,title,BI_73c36184381980d3,"Cadangan Devisa Akhir Juni 2016 Naik Menjadi US$109,8 Miliar",ok
+2016-07,ok,2016-08-05,111.4,109.8,title,BI_41447d404c7fcd79,"Cadangan Devisa Akhir Juli 2016 Sebesar US$111,4 Miliar",ok
+2016-08,ok,2016-09-07,113.5,111.4,title,BI_a043ad54a2206e66,"Cadangan Devisa Akhir Agustus 2016 Sebesar US$113,5 Miliar",ok
+2016-09,ok,2016-10-07,115.7,113.5,title,BI_2d1073669d7c26e0,"Cadangan Devisa Akhir September 2016 Sebesar US$115,7 Miliar",ok
+2016-10,ok,2016-11-07,115.0,115.7,title,BI_9aa1e0d4a8a58865,"Cadangan Devisa Akhir Oktober 2016 Sebesar US$115,0 Miliar",ok
+2016-11,ok,2016-12-07,111.5,115.0,title,BI_d7047afa8b90c2d9,"Cadangan Devisa Akhir November 2016 Sebesar US$111,5 Miliar",ok
+2016-12,ok,2017-01-09,116.4,111.5,title,BI_50c131c747f11b93,"Cadangan Devisa Akhir Desember Naik Menjadi US$116,4 Miliar",ok
+2017-01,ok,2017-02-07,116.9,116.4,title,BI_ecf6f9f0488faf7e,"Cadangan Devisa Akhir Januari 2017 Naik Menjadi US$116,9 Miliar",ok
+2017-02,ok,2017-03-07,119.9,116.9,title,BI_dd6bd6aa59ee9596,"Cadangan Devisa Akhir Februari 2017 Naik Menjadi US$119,9 Miliar",ok
+2017-03,ok,2017-04-07,121.8,119.9,title,BI_99f5a5f27802eed3,"Cadangan Devisa Akhir Maret 2017 Naik Menjadi US$121,8 Miliar",ok
+2017-04,ok,2017-05-08,123.2,121.8,title,BI_102c341f88ebbeac,"Cadangan Devisa Akhir April 2017 Naik Menjadi US$123,2 Miliar",ok
+2017-05,ok,2017-06-08,124.95,123.25,title,BI_ae82c370639c4b90,"Cadangan Devisa Akhir Mei 2017 Naik Menjadi US$124,95 Miliar",ok
+2017-06,ok,2017-07-07,123.09,124.95,title,BI_3ca2c8290c478e29,"Cadangan Devisa Akhir Juni 2017 Sebesar US$123,09 Miliar",ok
+2017-07,ok,2017-08-07,127.76,123.09,title,BI_41786c2b35fe8c29,"Cadangan Devisa Akhir Juli 2017 Naik Menjadi US$127,76 Miliar",ok
+2017-08,ok,2017-09-08,128.8,127.8,title,BI_892deb2f55299a58,"Cadangan Devisa Terus Meningkat Menjadi US$128,8 Miliar",ok
+2017-09,ok,2017-10-06,129.4,128.8,title,BI_374a1d235bbe57aa,"Cadangan Devisa Terus Meningkat Menjadi USD129,4 Miliar",ok
+2017-10,ok,2017-11-07,126.5,129.4,title,BI_81209aad4bdc9ef8,"Cadangan Devisa Akhir Oktober 2017 Sebesar USD126,5 Miliar",ok
+2017-11,ok,2017-12-08,125.97,126.55,title,BI_2af77ff0e22896bc,"Cadangan Devisa Akhir November 2017 Sebesar USD125,97 Miliar",ok
+2017-12,ok,2018-01-08,130.2,125.97,title,BI_5884e412b895535d,"Cadangan Devisa Akhir Desember 2017 Sebesar USD130,20 Miliar",ok
+2018-01,ok,2018-02-07,131.98,130.2,title,BI_dae870053ce912f4,"Cadangan Devisa Akhir Januari 2018 Naik Menjadi Sebesar USD131,98 Miliar",ok
+2018-02,ok,2018-03-07,128.06,131.98,title,BI_aea584e2352b10e2,"Cadangan Devisa Akhir Februari 2018 Sebesar USD128,06 Miliar",ok
+2018-03,ok,2018-04-06,126.0,128.06,title,BI_2378c364a3c3d996,"Cadangan Devisa Akhir Maret 2018 Sebesar USD126,00 Miliar",ok
+2018-04,ok,2018-05-08,124.9,126.0,title,BI_5202305e18535095,"Cadangan Devisa Akhir April 2018 Sebesar USD124,9 Miliar",ok
+2018-05,ok,2018-06-08,122.9,124.9,title,BI_6081a899226a8096,"Cadangan Devisa Akhir Mei 2018 Sebesar USD122,9 Miliar",ok
+2018-06,ok,2018-07-06,119.8,122.9,passage,BI_62e154dce8c92774,Cadangan Devisa Akhir Juni 2018 Cukup Tinggi,ok
+2018-07,ok,2018-08-07,118.3,119.8,passage,BI_43686658ee12992a,Cadangan Devisa Akhir Juli 2018 Cukup Tinggi,ok
+2018-08,ok,2018-09-07,117.9,118.3,passage,BI_8c6dc528f7f27e66,Cadangan Devisa Akhir Agustus 2018 Cukup Tinggi,ok
+2018-09,ok,2018-10-05,114.8,117.9,passage,BI_2a6aa0f37bc5d007,Cadangan Devisa Akhir September 2018 Cukup Tinggi,ok
+2018-10,ok,2018-11-07,115.2,114.8,passage,BI_c4dba3df464ddac4,Cadangan Devisa Meningkat,ok
+2018-11,ok,2018-12-07,117.2,115.2,passage,BI_b82294264882258e,Cadangan Devisa Meningkat,ok
+2018-12,ok,2019-01-07,120.7,117.2,passage,BI_d9a4f1cc98759f2f,Cadangan Devisa Terus Meningkat,ok
+2019-01,ok,2019-02-07,120.1,120.7,passage,BI_3ef9dac0f371c0fa,Cadangan Devisa Akhir Januari 2019 Cukup Tinggi,ok
+2019-02,ok,2019-03-08,123.3,120.1,passage,BI_b43a5d2d2b8af9f4,Cadangan Devisa Februari 2019 Meningkat,ok
+2019-03,ok,2019-04-08,124.5,123.3,passage,BI_68b7fefe9bedf2e5,Cadangan Devisa Meningkat,ok
+2019-04,ok,2019-05-08,124.3,124.5,passage,BI_4ee8bf018228e3ac,Cadangan Devisa Akhir April 2019 Relatif Stabil,ok
+2019-05,ok,2019-06-13,120.3,124.3,passage,BI_fb516fc38fcb67e2,Cadangan Devisa Akhir Mei 2019 Cukup Tinggi,ok
+2019-06,ok,2019-07-05,123.8,120.3,passage,BI_9d86738f042d0962,Cadangan Devisa Juni 2019 Meningkat,ok
+2019-07,ok,2019-08-07,125.9,123.8,passage,BI_114a899c7c7feef0,Cadangan Devisa Meningkat,ok
+2019-08,ok,2019-09-06,126.4,125.9,passage,BI_d17273a37efa2b9a,Cadangan Devisa Meningkat,ok
+2019-09,ok,2019-10-07,124.3,126.4,passage,BI_7c6d4dff8edb78b6,Cadangan Devisa Akhir September 2019 Cukup Tinggi,ok
+2019-10,ok,2019-11-07,126.7,124.3,passage,BI_d7a88b6aed6c2cc5,Cadangan Devisa Oktober 2019 Meningkat,ok
+2019-11,ok,2019-12-06,126.6,126.7,passage,BI_c0b8c0590c46f14e,Cadangan Devisa November 2019 Stabil,ok
+2019-12,ok,2020-01-08,129.2,126.6,passage,BI_7409d3a5bb9f898c,Cadangan Devisa Desember 2019 Meningkat,ok
+2020-01,ok,2020-02-07,131.7,129.2,passage,BI_48a6450fcc32eb90,Cadangan Devisa Januari 2020 Meningkat,ok
+2020-02,ok,2020-03-06,130.4,131.7,passage,BI_0e8893edb0c1b145,Cadangan Devisa Februari 2020 Tetap Tinggi,ok
+2020-03,ok,2020-04-07,121.0,130.4,passage,BI_df66c18fafc2fad5,Cadangan Devisa Maret 2020 Terjaga,ok
+2020-04,ok,2020-05-08,127.9,121.0,passage,BI_93dcb8dabf9909ee,Cadangan Devisa April 2020 Meningkat,ok
+2020-05,ok,2020-06-08,130.5,127.9,passage,BI_2dd9f5fe188943f9,Cadangan Devisa Mei 2020 Meningkat,ok
+2020-06,ok,2020-07-07,131.7,130.5,passage,BI_2a9d9d7d13506b40,Cadangan Devisa Juni 2020 Meningkat,ok
+2020-07,ok,2020-08-07,135.1,131.7,passage,BI_ea775bc47926120c,Cadangan Devisa Juli 2020 Meningkat,ok
+2020-08,ok,2020-09-07,137.0,135.1,passage,sp_226820,Cadangan Devisa Agustus 2020 Meningkat,ok
+2020-09,ok,2020-10-07,135.2,137.0,passage,sp_227420,Cadangan Devisa September 2020 Tetap Tinggi,ok
+2020-10,ok,2020-11-06,133.7,135.2,passage,sp_228420,Cadangan Devisa Oktober 2020 Tetap Tinggi,ok
+2020-11,ok,2020-12-07,133.6,133.7,passage,sp_229120,Cadangan Devisa November 2020 Tetap Tinggi,ok
+2020-12,ok,2021-01-08,135.9,133.6,passage,sp_230521,Cadangan Devisa Desember 2020 Meningkat,ok
+2021-01,ok,2021-02-05,138.0,135.9,passage,sp_233121,Cadangan Devisa Januari 2021 Meningkat,ok
+2021-02,ok,2021-03-05,138.8,138.0,passage,sp_235721,Cadangan Devisa Februari 2021 Meningkat,ok
+2021-03,ok,2021-04-07,137.1,138.8,passage,sp_238821,Cadangan Devisa Maret 2021 Tetap Tinggi,ok
+2021-04,ok,2021-05-07,138.8,137.1,passage,sp_2311921,Cadangan Devisa April 2021 Meningkat,ok
+2021-05,ok,2021-06-08,136.4,138.8,passage,sp_2313821,Cadangan Devisa Mei 2021 Tetap Tinggi,ok
+2021-06,ok,2021-07-07,137.1,136.4,passage,sp_2316121,Cadangan Devisa Juni 2021 Meningkat,ok
+2021-07,ok,2021-08-06,137.3,137.1,passage,sp_2319321,Cadangan Devisa Juli 2021 Meningkat,ok
+2021-08,ok,2021-09-07,144.8,137.3,passage,sp_2322921,Cadangan Devisa Agustus 2021 Meningkat,ok
+2021-09,ok,2021-10-07,146.9,144.8,passage,sp_2325521,Cadangan Devisa September 2021 Meningkat,ok
+2021-10,ok,2021-11-05,145.5,146.9,passage,sp_2328721,Cadangan Devisa Oktober 2021 Tetap Tinggi,ok
+2021-11,ok,2021-12-07,145.9,145.5,passage,sp_2331821,Cadangan Devisa November 2021 Meningkat,ok
+2021-12,ok,2022-01-07,144.9,145.9,passage,sp_240422,Cadangan Devisa Desember 2021 Tetap Tinggi,ok
+2022-01,ok,2022-02-08,141.3,144.9,passage,sp_244022,Cadangan Devisa Januari 2022 Tetap Tinggi,ok
+2022-02,ok,2022-03-08,141.4,141.3,passage,sp_247422,Cadangan Devisa Februari 2022 Meningkat,ok
+2022-03,ok,2022-04-07,139.1,141.4,passage,sp_249722,Cadangan Devisa Maret 2022 Tetap Tinggi,ok
+2022-04,ok,2022-05-13,135.7,139.1,passage,sp_2412522,Cadangan Devisa April 2022 Tetap Tinggi,ok
+2022-05,ok,2022-06-08,135.6,135.7,passage,sp_2414522,Cadangan Devisa Mei 2022 Tetap Tinggi,ok
+2022-06,ok,2022-07-07,136.4,135.6,passage,sp_2417022,Cadangan Devisa Juni 2022 Meningkat,ok
+2022-07,ok,2022-08-05,132.2,136.4,passage,sp_2420422,Cadangan Devisa Juli 2022 Tetap Tinggi,ok
+2022-08,ok,2022-09-07,132.2,132.2,passage,sp_2424022,Cadangan Devisa Agustus 2022 Tetap Tinggi,ok
+2022-09,ok,2022-10-07,130.8,132.2,passage,sp_2427022,Cadangan Devisa September 2022 Tetap Tinggi,ok
+2022-10,ok,2022-11-07,130.2,130.8,passage,sp_2430022,Cadangan Devisa Oktober 2022 Tetap Tinggi,ok
+2022-11,ok,2022-12-07,134.0,130.2,passage,sp_2433022,Cadangan Devisa November 2022 Meningkat,ok
+2022-12,ok,2023-01-06,137.2,134.0,passage,sp_250323,Cadangan Devisa Desember 2022 Meningkat,ok
+2023-01,ok,2023-02-07,139.4,137.2,passage,sp_252923,Cadangan Devisa Januari 2023 Kembali Meningkat,ok
+2023-02,ok,2023-03-07,140.3,139.4,passage,sp_255623,Cadangan Devisa Februari 2023 Meningkat,ok
+2023-03,ok,2023-04-10,145.2,140.3,passage,sp_259023,Cadangan Devisa Maret 2023 Meningkat,ok
+2023-04,ok,2023-05-08,144.2,145.2,passage,sp_2511523,Cadangan Devisa April 2023 Tetap Tinggi,ok
+2023-05,ok,2023-06-09,139.3,144.2,passage,sp_2515223,Cadangan Devisa Mei 2023 Tetap Tinggi,ok
+2023-06,ok,2023-07-07,137.5,139.3,passage,sp_2518023,Cadangan Devisa Juni 2023 Tetap Tinggi,ok
+2023-07,ok,2023-08-07,137.7,137.5,passage,sp_2521423,Cadangan Devisa Juli 2023 Meningkat,ok
+2023-08,ok,2023-09-07,137.1,137.7,passage,sp_2524623,Cadangan Devisa Agustus 2023 Tetap Tinggi,ok
+2023-09,ok,2023-10-06,134.9,137.1,passage,sp_2527123,Cadangan Devisa September 2023 Tetap Tinggi,ok
+2023-10,ok,2023-11-07,133.1,134.9,passage,sp_2530123,Cadangan Devisa Oktober 2023 Tetap Tinggi,ok
+2023-11,ok,2023-12-07,138.1,133.1,passage,sp_2532823,Cadangan Devisa November 2023 Meningkat,ok
+2023-12,ok,2024-01-08,146.4,138.1,passage,sp_260324,Cadangan Devisa Desember 2023 Meningkat,ok
+2024-01,ok,2024-02-07,145.1,146.4,passage,sp_262424,Cadangan Devisa Januari 2024 Tetap Tinggi,ok
+2024-02,ok,2024-03-07,144.0,145.1,passage,sp_264324,Cadangan Devisa Februari 2024 Tetap Tinggi,ok
+2024-03,ok,2024-04-05,140.4,144.0,passage,sp_266824,Cadangan Devisa Maret 2024 Tetap Tinggi,ok
+2024-04,ok,2024-05-08,136.2,140.4,passage,sp_269724,Cadangan Devisa April 2024 Tetap Tinggi,ok
+2024-05,ok,2024-06-07,139.0,136.2,passage,sp_2611624,Cadangan Devisa Mei 2024 Meningkat,ok
+2024-06,ok,2024-07-05,140.2,139.0,passage,sp_2613324,Cadangan Devisa Juni 2024 Meningkat,ok
+2024-07,ok,2024-08-07,145.4,140.2,passage,sp_2616524,Cadangan Devisa Juli 2024 Meningkat,ok
+2024-08,ok,2024-09-06,150.2,145.4,passage,sp_2619324,Cadangan Devisa Agustus 2024 Meningkat,ok
+2024-09,ok,2024-10-07,149.9,150.2,passage,sp_2621824,Cadangan Devisa September 2024 Tetap Tinggi,ok
+2024-10,ok,2024-11-07,151.2,149.9,passage,sp_2624624,Cadangan Devisa Oktober 2024 Meningkat,ok
+2024-11,ok,2024-12-06,150.2,151.2,passage,sp_2626424,Cadangan Devisa November 2024 Tetap Tinggi,ok
+2024-12,ok,2025-01-08,155.7,150.2,passage,sp_270325,Cadangan Devisa Desember 2024 Meningkat,ok
+2025-01,ok,2025-02-07,156.1,155.7,passage,sp_272625,Cadangan Devisa Januari 2025 Meningkat,ok
+2025-02,ok,2025-03-07,154.5,156.1,passage,sp_274925,Cadangan Devisa Februari 2025 Tetap Tinggi,ok
+2025-03,ok,2025-04-14,157.1,154.5,passage,sp_277625,Cadangan Devisa Maret 2025 Meningkat,ok
+2025-04,ok,2025-05-08,152.5,157.1,passage,sp_2710125,Cadangan Devisa April 2025 Tetap Tinggi,ok
+2025-05,ok,2025-06-10,152.5,,passage,sp_2712625,Cadangan Devisa Mei 2025 Tetap Tinggi,
+2025-06,ok,2025-07-07,152.6,152.5,passage,sp_2714425,​Cadangan Devisa Juni 2025 Meningkat,ok
+2025-07,ok,2025-08-07,152.0,152.6,passage,sp_2717625,Cadangan Devisa Juli 2025 Tetap Tinggi,ok
+2025-08,ok,2025-09-08,150.7,152.0,passage,sp_2721025,Cadangan Devisa Agustus 2025 Tetap Tinggi,ok
+2025-09,ok,2025-10-07,148.7,150.7,passage,sp_2723325,Cadangan Devisa September 2025 Tetap Kuat,ok
+2025-10,ok,2025-11-07,149.9,148.7,passage,sp_2726725,Cadangan Devisa Oktober 2025 Meningkat,ok
+2025-11,ok,2025-12-05,150.1,149.9,passage,sp_2729125,Cadangan Devisa November 2025 Meningkat,ok
+2025-12,ok,2026-01-08,156.5,150.1,passage,sp_280426,Cadangan Devisa Desember 2025 Meningkat,ok
+2026-01,ok,2026-02-06,154.6,156.5,passage,sp_283126,Cadangan Devisa Januari 2026 Tetap Tinggi,ok
+2026-02,ok,2026-03-06,151.9,154.6,passage,sp_285726,Cadangan Devisa Februari 2026 Tetap Tinggi,ok
+2026-03,ok,2026-04-08,148.2,151.9,passage,sp_287026,Cadangan Devisa Maret 2026 Tetap Tinggi,ok
+2026-04,ok,2026-05-08,146.2,148.2,passage,sp_289626,Cadangan Devisa April 2026 Tetap Tinggi,ok
+2026-05,ok,2026-06-08,144.9,146.2,passage,sp_2811626,Cadangan Devisa Mei 2026 Tetap Kuat,ok
+2026-06,ok,2026-07-07,145.6,144.9,passage,sp_2813126,Cadangan Devisa Juni 2026 Tetap Terjaga,ok
+2026-07,ok,2026-08-07,145.3,145.6,passage,sp_2815126,Cadangan Devisa Juli 2026 Tetap Terjaga,ok
+2026-08,ok,2026-09-07,146.5,145.3,passage,sp_2818126,Cadangan Devisa Agustus 2026 Tetap Terjaga,ok
+2026-09,ok,2026-10-07,146.3,146.5,passage,sp_2821426,Cadangan Devisa September 2026 Tetap Terjaga,ok
+2026-10,ok,2026-11-06,146.8,146.3,passage,sp_2824226,Cadangan Devisa Oktober 2026 Tetap Terjaga,ok
+2026-11,ok,2026-12-07,147.9,146.8,passage,sp_2826426,Cadangan Devisa November 2026 Meningkat,ok

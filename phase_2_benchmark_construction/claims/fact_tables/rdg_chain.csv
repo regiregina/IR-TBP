@@ -1,0 +1,134 @@
+﻿date,doc_id,instrument,level,prev_rate,action
+2016-01-14,BI_4f91b328317f70ec,BI Rate,7.25,,
+2016-02-18,BI_e3d23d3dbff363ec,BI Rate,7.0,7.25,turun
+2016-03-17,BI_e4ee7c2f0d4f4d00,BI Rate,6.75,7.0,turun
+2016-04-21,BI_3b091a9ddb689f09,BI Rate,6.75,6.75,tetap
+2016-05-19,BI_3cdd840df5cd2dd6,BI Rate,6.75,6.75,tetap
+2016-06-16,BI_3a7539c149d4b91d,BI Rate,6.5,6.75,turun
+2016-07-21,BI_e46a7297e1148077,BI Rate,6.5,6.5,tetap
+2016-08-19,BI_b1bee5f72f3fcd41,BI 7-Day Reverse Repo Rate,5.25,5.25,tetap
+2016-09-22,BI_ae86a8fbbf291117,BI 7-Day Reverse Repo Rate,5.0,5.25,turun
+2016-10-20,BI_349cb4a41bf116c1,BI 7-Day Reverse Repo Rate,4.75,5.0,turun
+2016-11-17,BI_b3674f07e47e671d,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2016-12-15,BI_5190b520a9e9a9f5,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-01-19,BI_df96decab8d2e48c,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-02-16,BI_9b225077a5d916de,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-03-16,BI_92be2618e90a98f5,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-04-20,BI_191dadebb011512e,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-05-18,BI_61e7309592496a19,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-06-15,BI_2360d7399212dcea,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-07-20,BI_d4696a7121c5603c,BI 7-Day Reverse Repo Rate,4.75,4.75,tetap
+2017-08-22,BI_7b65cdf6af6c6d1e,BI 7-Day Reverse Repo Rate,4.5,4.75,turun
+2017-09-22,BI_603cce425febcf78,BI 7-Day Reverse Repo Rate,4.25,4.5,turun
+2017-10-19,BI_3a99697847e4ee86,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2017-11-16,BI_41936b6af8d484d4,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2017-12-14,BI_fc8cc14ebfafc848,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2018-01-18,BI_0d471e3748b6ca8f,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2018-02-15,BI_21e931458e7de46f,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2018-03-22,BI_2f0b358111e01883,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2018-04-19,BI_381f3298110d1737,BI 7-Day Reverse Repo Rate,4.25,4.25,tetap
+2018-05-17,BI_e539d3d70419412e,BI 7-Day Reverse Repo Rate,4.5,4.25,naik
+2018-05-30,BI_bee25ed6c778bdd5,BI 7-Day Reverse Repo Rate,4.75,4.5,naik
+2018-06-29,BI_c0666d59ea117701,BI 7-Day Reverse Repo Rate,5.25,4.75,naik
+2018-07-19,BI_3baf11705062f258,BI 7-Day Reverse Repo Rate,5.25,5.25,tetap
+2018-08-15,BI_90f512cd0fc664aa,BI 7-Day Reverse Repo Rate,5.5,5.25,naik
+2018-09-27,BI_7e80c3ac1831ef47,BI 7-Day Reverse Repo Rate,5.75,5.5,naik
+2018-10-23,BI_1e1969d0af23ac71,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2018-11-15,BI_9322cd8ecc36aafa,BI 7-Day Reverse Repo Rate,6.0,5.75,naik
+2018-12-20,BI_cd0cfa6cb81e685b,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-01-17,BI_2e5c9b3134834813,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-02-21,BI_d8097ec38bb2a7ec,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-03-21,BI_5fbee6aa7acbdac3,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-04-25,BI_a48dadf89eaa27a3,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-05-16,BI_414c3532899fbbc8,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-06-20,BI_27c418b9fcf93dec,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2019-07-18,BI_098159bc5a4b1918,BI 7-Day Reverse Repo Rate,5.75,6.0,turun
+2019-08-22,BI_e1c1badce2f473af,BI 7-Day Reverse Repo Rate,5.5,5.75,turun
+2019-09-19,BI_e9aac81166dc27de,BI 7-Day Reverse Repo Rate,5.25,5.5,turun
+2019-10-24,BI_921f26bbfd8d0fb2,BI 7-Day Reverse Repo Rate,5.0,5.25,turun
+2019-11-21,BI_770b2e3b3b2dd6c1,BI 7-Day Reverse Repo Rate,5.0,5.0,tetap
+2019-12-19,BI_441db2ffc7dcea32,BI 7-Day Reverse Repo Rate,5.0,5.0,tetap
+2020-01-23,BI_cca5a713247287ef,BI 7-Day Reverse Repo Rate,5.0,5.0,tetap
+2020-02-20,BI_e6313d6b1480d2ac,BI 7-Day Reverse Repo Rate,4.75,5.0,turun
+2020-03-19,BI_e777ddbe9e1f8d9a,BI 7-Day Reverse Repo Rate,4.5,4.75,turun
+2020-04-14,BI_63d981e63064615e,BI 7-Day Reverse Repo Rate,4.5,4.5,tetap
+2020-05-19,BI_8801cb6ee56879b1,BI 7-Day Reverse Repo Rate,4.5,4.5,tetap
+2020-06-18,BI_cdaa229e22b770cf,BI 7-Day Reverse Repo Rate,4.25,4.5,turun
+2020-07-16,BI_9de39041303ea767,BI 7-Day Reverse Repo Rate,4.0,4.25,turun
+2020-08-19,sp_226420,BI 7-Day Reverse Repo Rate,4.0,4.0,tetap
+2020-09-17,sp_227120,BI 7-Day Reverse Repo Rate,4.0,4.0,tetap
+2020-10-13,sp_227520,BI 7-Day Reverse Repo Rate,4.0,4.0,tetap
+2020-11-19,sp_228720,BI 7-Day Reverse Repo Rate,3.75,4.0,turun
+2020-12-17,sp_229520,BI 7-Day Reverse Repo Rate,3.75,3.75,tetap
+2021-01-21,sp_232021,BI 7-Day Reverse Repo Rate,3.75,3.75,tetap
+2021-02-18,sp_234221,BI 7-Day Reverse Repo Rate,3.5,3.75,turun
+2021-03-18,sp_236821,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-04-20,sp_2310521,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-05-25,sp_2312921,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-06-17,sp_2314421,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-07-22,sp_2317721,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-08-19,sp_2321321,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-09-21,sp_2324121,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-10-19,sp_2326821,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-11-18,sp_2330421,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2021-12-16,sp_2333221,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-01-20,sp_241522,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-02-10,sp_244122,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-03-17,sp_248322,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-04-19,sp_2410822,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-05-24,sp_2413622,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-06-23,sp_2415922,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-07-21,sp_2419522,BI 7-Day Reverse Repo Rate,3.5,3.5,tetap
+2022-08-23,sp_2422622,BI 7-Day Reverse Repo Rate,3.75,3.5,naik
+2022-09-22,sp_2425322,BI 7-Day Reverse Repo Rate,4.25,3.75,naik
+2022-10-20,sp_2428522,BI 7-Day Reverse Repo Rate,4.75,4.25,naik
+2022-11-17,sp_2431322,BI 7-Day Reverse Repo Rate,5.25,4.75,naik
+2022-12-22,sp_2435022,BI 7-Day Reverse Repo Rate,5.5,5.25,naik
+2023-01-19,sp_251323,BI 7-Day Reverse Repo Rate,5.75,5.5,naik
+2023-02-16,sp_253823,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-03-16,sp_256523,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-04-18,sp_2510223,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-05-25,sp_2514023,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-06-22,sp_2516523,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-07-25,sp_2519723,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-08-24,sp_2523323,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-09-21,sp_2525923,BI 7-Day Reverse Repo Rate,5.75,5.75,tetap
+2023-10-19,sp_2528323,BI 7-Day Reverse Repo Rate,6.0,5.75,naik
+2023-11-23,sp_2531723,BI 7-Day Reverse Repo Rate,6.0,6.0,tetap
+2023-12-21,sp_2534223,BI-Rate,6.0,6.0,tetap
+2024-01-17,sp_260924,BI-Rate,6.0,6.0,tetap
+2024-02-21,sp_263324,BI-Rate,6.0,6.0,tetap
+2024-03-20,sp_265424,BI-Rate,6.0,6.0,tetap
+2024-04-24,sp_268024,BI-Rate,6.25,6.0,naik
+2024-05-22,sp_2610824,BI-Rate,6.25,6.25,tetap
+2024-06-20,sp_2612524,BI-Rate,6.25,6.25,tetap
+2024-07-17,sp_2614424,BI-Rate,6.25,6.25,tetap
+2024-08-21,sp_2617924,BI-Rate,6.25,6.25,tetap
+2024-09-18,sp_2620124,BI-Rate,6.0,6.25,turun
+2024-10-16,sp_2622524,BI-Rate,6.0,6.0,tetap
+2024-11-20,sp_2625424,BI-Rate,6.0,6.0,tetap
+2024-12-18,sp_2627524,BI-Rate,6.0,6.0,tetap
+2025-01-15,sp_270825,BI-Rate,5.75,6.0,turun
+2025-02-19,sp_273625,BI-Rate,5.75,5.75,tetap
+2025-03-19,sp_276325,BI-Rate,5.75,5.75,tetap
+2025-04-23,sp_278425,BI-Rate,5.75,5.75,tetap
+2025-05-21,sp_2711125,BI-Rate,5.5,5.75,turun
+2025-06-18,sp_2713325,BI-Rate,5.5,5.5,tetap
+2025-07-16,sp_2715325,BI-Rate,5.25,5.5,turun
+2025-08-20,sp_2719425,BI-Rate,5.0,5.25,turun
+2025-09-17,sp_2721925,BI-Rate,4.75,5.0,turun
+2025-10-22,sp_2725025,BI-Rate,4.75,4.75,tetap
+2025-11-19,sp_2727425,BI-Rate,4.75,4.75,tetap
+2025-12-17,sp_2730425,BI-Rate,4.75,4.75,tetap
+2026-01-21,sp_281326,BI-Rate,4.75,4.75,tetap
+2026-02-19,sp_284326,BI-Rate,4.75,4.75,tetap
+2026-03-17,sp_286526,BI-Rate,4.75,4.75,tetap
+2026-04-22,sp_288426,BI-Rate,4.75,4.75,tetap
+2026-05-20,sp_2810726,BI-Rate,5.25,4.75,naik
+2026-06-09,sp_2811926,BI-Rate,5.5,5.25,naik
+2026-06-18,sp_2812626,BI-Rate,5.75,5.5,naik
+2026-07-22,sp_2814226,BI-Rate,5.75,5.75,tetap
+2026-08-19,sp_2816226,BI-Rate,5.75,5.75,tetap
+2026-09-23,sp_2819326,BI-Rate,5.75,5.75,tetap
+2026-10-21,sp_2823326,BI-Rate,5.75,5.75,tetap
+2026-11-18,sp_2825426,BI-Rate,6.0,5.75,naik
