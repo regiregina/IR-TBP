@@ -28,6 +28,7 @@ class FewShotRAG(PromptSystem):
         assert all(ex["as_of"] <= "2021-12-31" for ex in self.fewshot)
         self.max_chars = cfg.get("context_max_chars", 900)          # konteks klaim yang dinilai
         self.fewshot_max_chars = cfg.get("fewshot_max_chars", 900)  # konteks contoh: tetap sama B1-B3
+        self.normalize = bool(cfg.get("normalize_numbers", False))  # '145, 4' -> '145,4' (v3+)
         system, user = self.template.split("### USER")
         self.schema_version = cfg.get("schema_hint", "v1")
         self.schema = SCHEMA_HINTS[self.schema_version]
@@ -39,10 +40,12 @@ class FewShotRAG(PromptSystem):
                 "fewshot_file": str(self.cfg["fewshot"]),
                 "fewshot_sha256": sha256_text(self.fewshot_raw),
                 "schema_hint": self.schema_version,
-                "prompt_bundle_sha256": sha256_text(self.template + self.fewshot_raw + self.schema),
+                "prompt_bundle_sha256": sha256_text(self.template + self.fewshot_raw + self.schema
+                                                     + ("|norm" if self.normalize else "")),
                 "fewshot_ids": [ex["claim_id"] for ex in self.fewshot],
                 "retrieval": self.cfg.get("retrieval", {"type": "none"}),
-                "context_max_chars": self.max_chars, "fewshot_max_chars": self.fewshot_max_chars}
+                "context_max_chars": self.max_chars, "fewshot_max_chars": self.fewshot_max_chars,
+                "normalize_numbers": self.normalize}
 
     # --- diganti oleh B2/B3 ---
     def retrieve(self, claim_id, claim_text, as_of):
@@ -50,7 +53,7 @@ class FewShotRAG(PromptSystem):
 
     def _user(self, claim_text, as_of, pids, max_chars=None):
         return self.user_tmpl.format(claim_text=claim_text, as_of=as_of,
-                                     context=format_context(pids, max_chars or self.max_chars))
+                                     context=format_context(pids, max_chars or self.max_chars, self.normalize))
 
     def messages(self, claim_text, as_of, pids):
         msgs = [{"role": "system", "content": self.system_msg}]

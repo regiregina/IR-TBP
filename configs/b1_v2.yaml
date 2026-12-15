@@ -1,0 +1,19 @@
+name: b1v2
+system: src.systems.b1:B1
+prompt: prompts/b1_v2.txt
+fewshot: prompts/fewshot_b1_v2.json     # 4 klaim train yang sama dengan v1; format abstain diubah
+schema_hint: v2
+context_max_chars: 900
+retrieval:
+  type: none
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null          # samakan dengan b0.yaml
+  dtype: float16
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false

@@ -131,3 +131,16 @@ SCHEMA_HINT_V2 = json.dumps({
     "rationale": "alasan singkat",
 }, ensure_ascii=False, indent=2)
 SCHEMA_HINTS = {"v1": SCHEMA_HINT, "v2": SCHEMA_HINT_V2}
+
+# v3 (prompt b1_v3+): bukti dulu, putusan belakangan. Urutan kolom memaksa model menyalin
+# kutipan dokumen sebelum memilih verdict. Validasi kontrak tetap sama.
+SCHEMA_HINT_V3 = json.dumps({
+    "as_of": "YYYY-MM-DD",
+    "claim_atoms": ["klaim atomik 1", "klaim atomik 2"],
+    "evidence_for": [{"doc_id": "...", "passage_id": "...", "release_date": "YYYY-MM-DD", "quote": "kalimat dari dokumen yang mendukung"}],
+    "evidence_against": [{"doc_id": "...", "passage_id": "...", "release_date": "YYYY-MM-DD", "quote": "kalimat dari dokumen yang membantah"}],
+    "rationale": "bandingkan angka/tanggal/nama di klaim dengan kutipan",
+    "verdict": "SUPPORTED | REFUTED | NOT_ENOUGH_EVIDENCE",
+    "abstain_reason": "HANYA bila NOT_ENOUGH_EVIDENCE: satu kalimat alasan",
+}, ensure_ascii=False, indent=2)
+SCHEMA_HINTS["v3"] = SCHEMA_HINT_V3

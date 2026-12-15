@@ -5,6 +5,7 @@ supaya model bisa mengutip persis dan menilai tanggal sendiri.
 """
 from __future__ import annotations
 
+import re
 from functools import lru_cache
 
 import pandas as pd
@@ -21,7 +22,15 @@ def passage_text() -> pd.Series:
     return p.set_index("passage_id")["text"]
 
 
-def format_context(passage_ids, max_chars: int = 900) -> str:
+_NUM = re.compile(r"(\d), (\d)")
+
+
+def normalize_numbers(text: str) -> str:
+    """Rapikan artefak ekstraksi HTML BI: '145, 4' -> '145,4', '6, 00%' -> '6,00%'."""
+    return _NUM.sub(r"\1,\2", text)
+
+
+def format_context(passage_ids, max_chars: int = 900, normalize: bool = False) -> str:
     if not passage_ids:
         return NO_CONTEXT
     pm, tx = passage_meta(), passage_text()
@@ -32,6 +41,8 @@ def format_context(passage_ids, max_chars: int = 900) -> str:
         m = pm.loc[pid]
         raw = item["text"] if isinstance(item, dict) else tx.loc[pid]
         text = " ".join(str(raw).split())
+        if normalize:
+            text = normalize_numbers(text)
         if len(text) > max_chars:
             text = text[:max_chars].rsplit(" ", 1)[0] + " ..."
         blocks.append(f"[D{i}] doc_id={m['doc_id']} | passage_id={pid} | "

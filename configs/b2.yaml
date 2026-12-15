@@ -1,8 +1,9 @@
-name: b2
+name: b2v3
 system: src.systems.b2:B2
-prompt: prompts/b1_v2.txt                 # SAMA dengan B1
-fewshot: prompts/fewshot_b1_v2.json
-schema_hint: v2
+prompt: prompts/b1_v3.txt                 # SAMA dengan B1 (v3)
+fewshot: prompts/fewshot_b1_v3.json
+schema_hint: v3
+normalize_numbers: true
 context_max_chars: 1400                   # cukup untuk satu chunk 256 token
 retrieval:
   type: dense

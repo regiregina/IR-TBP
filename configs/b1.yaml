@@ -1,8 +1,9 @@
-name: b1v2
+name: b1v3
 system: src.systems.b1:B1
-prompt: prompts/b1_v2.txt
-fewshot: prompts/fewshot_b1_v2.json     # 4 klaim train yang sama dengan v1; format abstain diubah
-schema_hint: v2
+prompt: prompts/b1_v3.txt
+fewshot: prompts/fewshot_b1_v3.json     # 4 klaim train yang sama; bukti dulu, verdict di akhir
+schema_hint: v3
+normalize_numbers: true
 context_max_chars: 900
 retrieval:
   type: none

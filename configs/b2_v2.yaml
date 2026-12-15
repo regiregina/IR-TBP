@@ -1,0 +1,27 @@
+name: b2
+system: src.systems.b2:B2
+prompt: prompts/b1_v2.txt                 # SAMA dengan B1
+fewshot: prompts/fewshot_b1_v2.json
+schema_hint: v2
+context_max_chars: 1400                   # cukup untuk satu chunk 256 token
+retrieval:
+  type: dense
+  index_name: fixed256_bge-m3             # folder di BI_INDEX_DIR (Drive)
+  model: BAAI/bge-m3
+  chunking: fixed
+  chunk_size: 256
+  overlap: 32
+  k_context: 5
+  k_eval: 10
+  date_filter: false                      # filter tanggal baru di B3
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null
+  dtype: float16
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false
