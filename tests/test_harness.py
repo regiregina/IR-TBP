@@ -93,3 +93,14 @@ def test_mcnemar():
     assert mcnemar([1, 1, 1, 1], [1, 1, 1, 1])[2] == 1.0
     b01, b10, p = mcnemar([1] * 10 + [0] * 10, [0] * 10 + [0] * 10)
     assert (b01, b10) == (10, 0) and p < 0.01
+
+
+def test_system_errors_are_retried_on_resume(tmp_path):
+    _, d = _run(tmp_path, "always_nei")
+    lines = (d / "outputs.jsonl").read_text().splitlines()
+    first = json.loads(lines[0])
+    first.update({"parsed": None, "error": "RuntimeError: boom"})
+    lines[0] = json.dumps(first)
+    (d / "outputs.jsonl").write_text("\n".join(lines) + "\n")
+    m, _ = _run(tmp_path, "always_nei")                    # item error dijalankan ulang
+    assert m["system_error_items"] == 0 and m["schema_failure_rate"] == 0.0

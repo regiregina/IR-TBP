@@ -53,6 +53,7 @@ def item_scores(outputs: pd.DataFrame, gold: pd.DataFrame, qrels: pd.DataFrame) 
         row = {
             "claim_id": cid, "gold": g["label"], "pred": pred if ok else "SCHEMA_FAILURE",
             "schema_ok": ok, "repaired": bool(o.get("repaired", False)),
+            "system_error": isinstance(o.get("error"), str) and bool(o.get("error")),
             "correct": ok and pred == g["label"],
             "answerable": g["label"] != NEI,
             "n_cited": len(cited),
@@ -124,6 +125,7 @@ def aggregate(s: pd.DataFrame) -> dict:
         **{f"f1_{k}": v for k, v in f1_per_class(gold, pred).items()},
         "schema_failure_rate": 1 - s["schema_ok"].mean(),
         "repaired_rate": s["repaired"].mean(),
+        "system_error_items": int(s["system_error"].sum()) if "system_error" in s else 0,
         "false_confident_rate": (confident & ~s["correct"]).mean(),
         "false_refusal_rate": ((s["pred"] == NEI) & s["answerable"]).sum() / max(s["answerable"].sum(), 1),
         "temporal_accuracy": s["temporal_ok"].mean(),

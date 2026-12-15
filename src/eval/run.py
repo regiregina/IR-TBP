@@ -36,9 +36,15 @@ def run_id_for(cfg, split, seed):
 
 
 def read_outputs(path: Path) -> pd.DataFrame:
+    """Baca outputs.jsonl; bila satu klaim tercatat lebih dari sekali, pakai baris terakhir."""
     if not path.exists():
         return pd.DataFrame(columns=["claim_id"])
-    return pd.read_json(path, lines=True, dtype={"claim_id": str})
+    df = pd.read_json(path, lines=True, dtype={"claim_id": str})
+    return df.drop_duplicates("claim_id", keep="last").reset_index(drop=True)
+
+
+def _is_oom(e: Exception) -> bool:
+    return "out of memory" in str(e).lower() or type(e).__name__ == "OutOfMemoryError"
 
 
 def generate(cfg, split, seed, out_dir: Path, limit=None):
@@ -48,7 +54,11 @@ def generate(cfg, split, seed, out_dir: Path, limit=None):
     if limit:
         visible = visible.head(limit)
     out_path = out_dir / "outputs.jsonl"
-    done = set(read_outputs(out_path)["claim_id"])
+    prev = read_outputs(out_path)
+    # item yang gagal karena error SISTEM (bukan output model) dijalankan ulang saat resume
+    if "error" in prev:
+        prev = prev[prev["error"].isna()]
+    done = set(prev["claim_id"])
     todo = visible[~visible.claim_id.isin(done)]
     print(f"[run] {len(done)} item sudah ada, {len(todo)} akan dijalankan")
     if todo.empty:
@@ -85,6 +95,9 @@ def generate(cfg, split, seed, out_dir: Path, limit=None):
                                 rec[k] += fix[k]
                 rec["parsed"] = parsed.model_dump() if parsed else None
             except Exception as e:                       # error sistem dicatat, tidak menghentikan run
+                if _is_oom(e):
+                    raise SystemExit("[run] GPU kehabisan memori (OOM). Restart session Colab lalu jalankan "
+                                     "ulang; item yang sudah selesai tidak diulang.") from e
                 rec.update({"raw": "", "parsed": None, "error": f"{type(e).__name__}: {e}",
                             "traceback": traceback.format_exc()[-2000:]})
             rec["latency_s"] = round(time.time() - t0, 3)
