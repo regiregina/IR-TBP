@@ -27,7 +27,7 @@ agentic:
   max_atoms: 3
   k_per_atom: 3                 # chunk teratas per atom yang masuk konteks
   k_context_max: 6              # batas total chunk di konteks generator
-  sufficiency_threshold: 0.2    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
+  sufficiency_threshold: 0.989    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
   max_retry: 2                  # ulang retrieval per atom bila skor < ambang
   verifier: true                # A3: set false untuk ablasi tanpa verifier
   require_evidence: true        # verdict SUPPORTED/REFUTED tanpa kutipan -> NEI
