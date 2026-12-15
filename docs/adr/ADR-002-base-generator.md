@@ -1,6 +1,6 @@
 # ADR-002: Model dasar generator
 
-- Status: **Diterima sementara** (menunggu uji ulang QLoRA 3B, lihat Tindak lanjut)
+- Status: **Diterima** (syarat QLoRA 3B terpenuhi, 2026-12-15)
 - Tanggal: 2026-12-15
 - Fase: 0
 
@@ -19,10 +19,11 @@ Generator dipakai untuk menulis verdict, atom klaim, dan rasional dalam format J
 | skor_bahasa rata-rata (0-2) | 0,50 (14× skor 0, 2× skor 1, 4× skor 2) | **1,70** (0× skor 0, 6× skor 1, 14× skor 2) |
 | latensi per klaim (detik) | 16,1 | 16,2 |
 | memori muat model (GB) | 1,15 | 2,77 |
-| QLoRA seq_len 1536 | muat, puncak 14,24 GB | **OOM** |
+| QLoRA seq_len 1536, tanpa gradient checkpointing | muat, puncak 14,24 GB | **OOM** |
+| QLoRA seq_len 1024, batch 1, gradient checkpointing, LoRA r=16 (uji ulang) | belum diuji | **muat, puncak 5,46 GB dari 14,56 GB, 4,1 detik per langkah** |
 
 ## Keputusan
-Pilih **Qwen2.5-3B-Instruct** sebagai generator dasar, dengan syarat QLoRA 3B terbukti muat pada seq_len ≤ 1024 (batch 1, gradient checkpointing). Kalau tidak muat, fallback ke 1.5B.
+Pilih **Qwen2.5-3B-Instruct** sebagai generator dasar. Syarat QLoRA terpenuhi: pada seq_len 1024, batch 1, dan gradient checkpointing, 3B muat dengan puncak 5,46 GB di T4. OOM pada uji pertama (seq_len 1536) kemungkinan besar karena konfigurasi uji awal tidak memakai gradient checkpointing (tidak diverifikasi). 1.5B tetap menjadi cadangan.
 
 ## Alasan
 1. schema_valid 3B dua kali lipat 1.5B (0,65 vs 0,30). Kepatuhan skema langsung mempengaruhi skor sistem.
@@ -37,6 +38,7 @@ Pilih **Qwen2.5-3B-Instruct** sebagai generator dasar, dengan syarat QLoRA 3B te
 - Uji model dan penilaian bahasa dilakukan pada 20 klaim fiktif; bukan benchmark.
 
 ## Tindak lanjut
-- [ ] Ulang uji QLoRA 3B: seq_len 1024, per_device_batch 1, gradient_checkpointing=True, 4-bit nf4. Catat puncak GB.
+- [x] Uji ulang QLoRA 3B: seq_len 1024, batch 1, gradient_checkpointing, 4-bit nf4: muat, puncak 5,46 GB.
+- [ ] (Opsional) uji seq_len 1536 dan 2048 dengan skrip yang sama bila prompt dengan top-k bukti melebihi 1024 token.
 - [x] `skor_bahasa` terisi (penilai tunggal; dua baris batas, 1.5B m01 dan m14, diberi 1).
 - [ ] Pin versi paket ke `requirements-ml.txt` (transformers, peft, bitsandbytes, trl, torch) dari `pip freeze` di Colab.

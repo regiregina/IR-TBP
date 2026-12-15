@@ -1,9 +1,17 @@
-# Library model (transformers, peft, bitsandbytes, accelerate, torch, sentence-transformers) berjalan di Colab/Kaggle
-# dan versinya mengikuti image GPU di sana. Versi pasti ditetapkan SETELAH uji base generator pertama:
-#   1. jalankan notebooks/00_model_selection_colab.ipynb (sel terakhir menulis runs/env_<waktu>.txt)
-#   2. salin versi dari berkas itu ke sini, hapus komentar ini, commit.
-# Sampai itu dilakukan, berkas ini sengaja kosong dari versi.
-transformers
-peft
-bitsandbytes
-accelerate
+# Lingkungan ML (Colab T4, diverifikasi 2026-12-15 lewat uji QLoRA Qwen2.5-3B)
+# Dipakai untuk fine-tuning QLoRA, evaluasi, dan embedding. Lingkungan lokal (Windows) memakai requirements.txt terpisah.
+accelerate==1.16.0
+bitsandbytes==0.51.0
+datasets==5.0.1
+numpy==2.4.6
+pandas==2.2.3
+peft==0.22.0
+scikit-learn==1.6.1
+sentence-transformers==5.7.0
+torch==2.14.1+cu130   # build CUDA 13.0 bawaan Colab; di mesin lain pasang torch sesuai CUDA setempat
+transformers==5.27.1
+
+# Belum dipin (tidak ada di hasil pip freeze; pin setelah dipakai):
+# trl            -> dipasang saat Fase 4-5 bila memakai SFTTrainer
+# rank-bm25      -> dipakai build_qrels.py dan retrieval BM25; pin dari `pip freeze` setelah dipasang
+# huggingface-hub -> terpasang 2.7.0 di sesi uji, memicu peringatan konflik dengan datasets 5.0.1 (tidak fatal)
