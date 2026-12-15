@@ -1,0 +1,37 @@
+{
+ "tag": "benchmark-v1",
+ "counts": {
+  "dev": 50,
+  "test": 110,
+  "qrels_rows": 5318,
+  "test_labels": {
+   "SUPPORTED": 50,
+   "REFUTED": 39,
+   "NOT_ENOUGH_EVIDENCE": 21
+  },
+  "dev_labels": {
+   "REFUTED": 22,
+   "SUPPORTED": 20,
+   "NOT_ENOUGH_EVIDENCE": 8
+  }
+ },
+ "outputs": {
+  "claims_dev_final.jsonl": "020dc0cf6a256029ead7971bb0013752f454c58866b922fb82e7b567c7c00c11",
+  "claims_dev_visible.csv": "b309b624dfa449a2f7e05320a997a2be115bb90a641723c75c2300320e36da95",
+  "claims_test_final.jsonl": "bcf83b80d8446a47b657e481d869a4f973286a10b2b4afaf62b06ad8728ac697",
+  "claims_test_visible.csv": "869f30f7d0c50366a0c3c72d197229cf3ac6ea7ea63b75eb815ecc31cb675cf7",
+  "qrels.csv": "627b5bcc81d8346fcdc20f5d0503d6354b973d1ba41867277d49d641fc649d0c"
+ },
+ "inputs": {
+  "claims_dev_gold.csv": "8173b1ed393d0276b76fa2fc690fad89c20a41e8ab673f9870f4625e077c4ab7",
+  "claims_test_gold.csv": "d9507cc224d4ffc9f22876a449c1499dda5086079f9371e111fd8fd9e4673745",
+  "adjudication_dev.csv": "46535f37b25adf30cd8cb28dad9fbe9cd05e1900e394d35f238b3bd1516ea6d8",
+  "adjudication_test.csv": "e571d595dcd32fc948ff5584a9f73c96b7262ada4cf99ef92fae96e2e9642bcd",
+  "source_register.csv": "4fd44e4ec5ec1eea37b85a38c362f56abede89687f4da19963d9aef0844f2ceb",
+  "train_auto.jsonl": "f29c7efe6781145c0d09f5163fa3dc454658353c69d6b174d5fe9c0cda88ba80"
+ },
+ "errors": 0,
+ "warnings": [
+  "test ts-0080: gold REFUTED -> final NOT_ENOUGH_EVIDENCE"
+ ]
+}

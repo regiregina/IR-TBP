@@ -1,0 +1,51 @@
+﻿claim_id,claim_text,as_of,label_A,evidence_doc_id_A,confidence_1_3_A,label_B,evidence_doc_id_B,confidence_1_3_B,final,adjudication_note,evidence_union
+dv-0002,Destry Damayanti kembali dilantik sebagai Deputi Gubernur Senior Bank Indonesia pada Agustus 2023.,2025-07-08,REFUTED,sp_2616624,3,REFUTED,sp_2616624,3,REFUTED,,sp_2616624
+dv-0047,BI-Rate setelah RDG November 2023 lebih tinggi 25 bps dibandingkan setelah RDG Januari 2023.,2023-11-24,SUPPORTED,sp_2531723,3,SUPPORTED,sp_2531723;sp_251323,3,SUPPORTED,,sp_251323;sp_2531723
+dv-0001,"Dibanding akhir April 2024, cadangan devisa Indonesia akhir Juni 2024 lebih rendah US$4,0 miliar.",2024-07-08,REFUTED,sp_2613324,3,REFUTED,sp_2613324;sp_269724,3,REFUTED,,sp_2613324;sp_269724
+dv-0049,"BI 7-Day Reverse Repo Rate sebesar 6,25%.",2024-10-01,REFUTED,sp_2620124,3,REFUTED,sp_2620124,2,REFUTED,,sp_2620124
+dv-0016,"Pada RDG Januari 2026, Bank Indonesia mempertahankan BI-Rate di level 4,75%.",2026-01-25,SUPPORTED,sp_281326,3,SUPPORTED,sp_281326,3,SUPPORTED,,sp_281326
+dv-0006,"Dalam RDG Desember 2025, BI menaikkan BI-Rate 25 bps menjadi 5,00%.",2025-12-27,REFUTED,sp_2730425,3,REFUTED,sp_2730425,3,REFUTED,,sp_2730425
+dv-0025,"Pada Februari 2026, Thomas Djiwandono dilantik sebagai Gubernur Bank Indonesia.",2026-03-11,REFUTED,sp_283626,3,REFUTED,wiki_4685759_28954808,3,REFUTED,,sp_283626;wiki_4685759_28954808
+dv-0028,"Ketika BI mengumumkan hasil RDG pada 25 Mei 2023 (BI-Rate tetap di level 5,75%), cadangan devisa terbaru yang telah dirilis BI sebesar US$147,0 miliar.",2023-05-25,REFUTED,sp_2511523,3,REFUTED,sp_2511523;sp_2514023,3,REFUTED,,sp_2511523;sp_2514023
+dv-0013,"Dalam RDG September 2026, BI menurunkan BI-Rate 25 bps menjadi 5,50%.",2026-09-29,REFUTED,sp_2819326,3,REFUTED,sp_2819326,3,REFUTED,,sp_2819326
+dv-0030,"BI-Rate saat ini 5,00%.",2025-09-01,SUPPORTED,sp_2719425,3,SUPPORTED,sp_2719425,3,SUPPORTED,,sp_2719425
+dv-0014,"Cadangan devisa Indonesia akhir Juni 2025 sebesar US$152,6 miliar.",2025-07-17,SUPPORTED,sp_2714425,3,SUPPORTED,sp_2714425,3,SUPPORTED,,sp_2714425
+dv-0018,"Cadangan devisa Indonesia akhir Februari 2025 lebih tinggi US$14,1 miliar dibandingkan akhir Maret 2024.",2025-03-20,SUPPORTED,sp_274925,3,SUPPORTED,sp_274925;sp_266824,3,SUPPORTED,,sp_266824;sp_274925
+dv-0032,Cadangan devisa Indonesia akan mencapai US$160 miliar pada 2025.,2024-12-31,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0005,"Per 8 Februari 2026, posisi cadangan devisa terkini Indonesia adalah US$150,2 miliar.",2026-02-08,REFUTED,sp_283126,3,REFUTED,sp_283126,3,REFUTED,,sp_283126
+dv-0046,"Cadangan devisa RI pada akhir April 2024 adalah US$136,2 miliar.",2024-05-07,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0003,"Cadangan devisa Indonesia akhir Juli 2024 sebesar US$145,4 miliar.",2024-08-23,SUPPORTED,sp_2616524,3,SUPPORTED,sp_2616524,3,SUPPORTED,,sp_2616524
+dv-0050,"Dalam RDG Desember 2024, BI mempertahankan BI-Rate di level 6,00%.",2024-12-24,SUPPORTED,sp_2627524,3,SUPPORTED,sp_2627524,3,SUPPORTED,,sp_2627524
+dv-0034,BI-Rate setelah RDG April 2025 lebih rendah 100 bps dibandingkan setelah RDG April 2024.,2025-04-25,REFUTED,sp_278425,3,REFUTED,sp_278425;sp_268024,3,REFUTED,,sp_268024;sp_278425
+dv-0044,BI akan menaikkan BI-Rate pada RDG Juli 2025.,2025-06-30,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0043,"Cadangan devisa Indonesia akhir Agustus 2024 sebesar US$150,2 miliar.",2025-10-02,SUPPORTED,sp_2619324,3,SUPPORTED,sp_2619324,3,SUPPORTED,,sp_2619324
+dv-0042,"Dalam RDG April 2024, BI menaikkan BI-Rate 50 bps menjadi 6,50%.",2024-05-06,REFUTED,sp_268024,3,REFUTED,sp_268024,3,REFUTED,,sp_268024
+dv-0023,"Cadangan devisa Indonesia akhir Juni 2026 lebih tinggi US$5,3 miliar dibandingkan akhir Februari 2023.",2026-07-16,SUPPORTED,sp_2813126,3,SUPPORTED,sp_2813126;sp_255623,3,SUPPORTED,,sp_255623;sp_2813126
+dv-0012,Gubernur Bank Indonesia saat ini adalah Perry Warjiyo.,2026-07-27,REFUTED,sp_2814626,2,REFUTED,sp_2814626,2,REFUTED,,sp_2814626
+dv-0007,"Cadangan devisa Indonesia akhir Januari 2024 lebih rendah US$7,4 miliar dibandingkan akhir Juli 2023.",2024-02-11,REFUTED,sp_262424,3,REFUTED,sp_262424;sp_2521423,3,REFUTED,,sp_2521423;sp_262424
+dv-0010,Juda Agung dan Aida S. Budiman dilantik sebagai Deputi Gubernur BI setelah Filianingsih Hendarta dilantik.,2023-04-20,REFUTED,sp_240322,3,REFUTED,sp_240322;sp_2510323,3,REFUTED,,sp_240322;sp_2510323
+dv-0017,Ricky Perdana Gozali dilantik sebagai Deputi Gubernur Bank Indonesia pada Agustus 2025.,2025-09-12,SUPPORTED,sp_2718525,3,SUPPORTED,sp_2718525,3,SUPPORTED,,sp_2718525
+dv-0038,BI menurunkan BI-Rate sebanyak 6 kali sepanjang 2025.,2025-12-31,REFUTED,sp_2721925,3,REFUTED,sp_270825;sp_2711125;sp_2715325;sp_2719425;sp_2721925,3,REFUTED,,sp_270825;sp_2711125;sp_2715325;sp_2719425;sp_2721925
+dv-0022,"Level BI-Rate saat ini adalah 5,25%.",2026-06-30,REFUTED,sp_2812626,3,REFUTED,sp_2812626,3,REFUTED,,sp_2812626
+dv-0039,"Laporan cadangan devisa Indonesia yang paling baru menyebut US$150,2 miliar.",2026-04-10,REFUTED,sp_287026,3,REFUTED,sp_287026,3,REFUTED,,sp_287026
+dv-0026,"Cadangan devisa Indonesia akhir Juli 2026 sebesar US$145,33 miliar.",2026-08-17,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,2,NOT_ENOUGH_EVIDENCE,,
+dv-0041,"Cadangan devisa Indonesia akhir April 2025 sebesar US$153,8 miliar.",2025-05-17,REFUTED,sp_2710125,3,REFUTED,sp_2710125,3,REFUTED,,sp_2710125
+dv-0009,BI-Rate setelah RDG Juni 2025 lebih tinggi 50 bps dibandingkan setelah RDG Desember 2023.,2025-06-24,REFUTED,sp_2713325,3,REFUTED,sp_2713325;sp_2534223,3,REFUTED,,sp_2534223;sp_2713325
+dv-0045,"Ketika BI mengumumkan hasil RDG pada 25 Juli 2023 (BI-Rate tetap di level 5,75%), cadangan devisa terbaru yang telah dirilis BI sebesar US$134,4 miliar.",2023-07-25,REFUTED,sp_2518023,3,REFUTED,sp_2518023;sp_2519723,3,REFUTED,,sp_2518023;sp_2519723
+dv-0019,Perry Warjiyo telah mengundurkan diri dari jabatan Gubernur Bank Indonesia.,2026-07-20,NOT_ENOUGH_EVIDENCE,,2,REFUTED,sp_2814026,2,NOT_ENOUGH_EVIDENCE,"Dokumen 2026-07-17 menunjukkan Perry masih menjabat, tetapi tidak membantah pengunduran diri antara 17 dan 20 Juli. Absennya bukti bukan bantahan -> NEI (belum_terbit). Aturan baru v1.1.",sp_2814026
+dv-0037,"Dalam RDG November 2023, BI menaikkan BI-Rate 25 bps menjadi 6,25%.",2023-12-04,REFUTED,sp_2531723,3,REFUTED,sp_2531723,3,REFUTED,,sp_2531723
+dv-0021,"Pada RDG Desember 2025, Bank Indonesia mempertahankan BI-Rate di level 4,75%.",2025-12-13,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0024,"Cadangan devisa RI pada akhir Maret 2025 adalah US$157,1 miliar.",2025-04-11,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0040,"Per 10 Juni 2025, posisi cadangan devisa terkini Indonesia adalah US$152,5 miliar.",2025-06-10,SUPPORTED,sp_2712625,3,SUPPORTED,sp_2712625,3,SUPPORTED,,sp_2712625
+dv-0020,"Per 4 September 2026, Aida S. Budiman menjabat sebagai Deputi Gubernur Senior Bank Indonesia.",2026-09-04,SUPPORTED,sp_2817826,3,SUPPORTED,sp_2817826,3,SUPPORTED,,sp_2817826
+dv-0015,"Level BI-Rate saat ini adalah 5,25%.",2026-05-25,SUPPORTED,sp_2810726,3,SUPPORTED,sp_2810726,3,SUPPORTED,,sp_2810726
+dv-0033,"BI 7-Day Reverse Repo Rate sebesar 6,25%.",2024-04-25,SUPPORTED,sp_268024,3,SUPPORTED,sp_268024,2,SUPPORTED,,sp_268024
+dv-0027,"Pada RDG Oktober 2023, Bank Indonesia menaikkan BI-Rate 25 bps menjadi 6,00%.",2023-10-26,SUPPORTED,sp_2528323,3,SUPPORTED,sp_2528323,3,SUPPORTED,,sp_2528323
+dv-0048,"Per 4 September 2026, Solikin M. Juhro menjabat sebagai Deputi Gubernur Bank Indonesia.",2026-09-04,SUPPORTED,sp_2817826,3,SUPPORTED,sp_2817826,3,SUPPORTED,,sp_2817826
+dv-0035,"Antara Januari dan Juni 2025, BI menurunkan BI-Rate sebanyak 2 kali.",2025-06-30,SUPPORTED,sp_2711125,3,SUPPORTED,sp_270825;sp_2711125,3,SUPPORTED,,sp_270825;sp_2711125
+dv-0011,"Hasil RDG Juli 2026: BI mempertahankan BI-Rate di level 5,75%.",2026-07-16,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,3,NOT_ENOUGH_EVIDENCE,,
+dv-0008,"BI-Rate saat ini 5,00%.",2025-10-05,REFUTED,sp_2721925,3,REFUTED,sp_2721925,3,REFUTED,,sp_2721925
+dv-0029,"Per akhir April 2026, cadangan devisa RI berada di US$145,3 miliar.",2026-05-10,REFUTED,sp_289626,3,REFUTED,sp_289626,3,REFUTED,,sp_289626
+dv-0036,"Ketika BI mengumumkan hasil RDG pada 19 Januari 2023 (BI-Rate naik menjadi 5,75%), cadangan devisa terbaru yang telah dirilis BI sebesar US$137,2 miliar.",2023-01-19,SUPPORTED,sp_250323,3,SUPPORTED,sp_250323;sp_251323,3,SUPPORTED,,sp_250323;sp_251323
+dv-0004,Thomas Djiwandono dilantik sebagai Deputi Gubernur BI setelah Destry Damayanti kembali dilantik sebagai Deputi Gubernur Senior.,2026-02-12,SUPPORTED,sp_283626,3,SUPPORTED,wiki_4685759_28945617;sp_2616624,2,SUPPORTED,,sp_2616624;sp_283626;wiki_4685759_28945617
+dv-0031,"Per 14 April 2025, posisi cadangan devisa terkini Indonesia adalah US$157,1 miliar.",2025-04-14,SUPPORTED,sp_277625,3,SUPPORTED,sp_277625,3,SUPPORTED,,sp_277625
