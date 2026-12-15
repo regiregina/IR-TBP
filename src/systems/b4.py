@@ -6,10 +6,14 @@ Alur per klaim (maksimal 4 panggilan LLM):
 3. Kecukupan      : skor = skor reranker tertinggi per atom. Bila < ambang, ulang (maks. 2x)
                     dengan kueri lain (teks atom, lalu teks klaim + atom). Ambang dikalibrasi di dev.
 4. Generator      : prompt yang SAMA dengan B1-B3 (v3), konteks gabungan semua atom.
-5. Verifier       : panggilan terpisah menilai tiap atom terhadap teks dokumen konteks.
-                    Verdict turunan verifier: ada 'dibantah' -> REFUTED; semua 'didukung' -> SUPPORTED;
-                    selain itu NEI. Bila berbeda dengan generator, generator diminta memperbaiki SEKALI
-                    dengan umpan balik verifier; bila masih berbeda, sistem abstain dengan alasan.
+5. Verifier (mode `hybrid`, default):
+   - verdict NEI dari generator diterima tanpa verifikasi;
+   - pemeriksa angka deterministik (numcheck) pada passage yang DIKUTIP: angka klaim lebih presisi
+     daripada dokumen -> NEI (aturan pedoman); SUPPORTED tetapi angka klaim tidak terlihat -> generator
+     diminta memperbaiki SEKALI; bila tetap SUPPORTED -> abstain;
+   - klaim tanpa angka -> verifier LLM pada passage yang dikutip; hanya bantahan berlawanan
+     (SUPPORTED vs 'dibantah', REFUTED vs semua 'didukung') yang memicu satu perbaikan; bila tetap -> abstain.
+   Mode `llm` (verifier LLM penuh, perilaku versi awal) dan `none` tersedia untuk ablasi A3.
 """
 from __future__ import annotations
 
@@ -23,6 +27,7 @@ from .b0 import ROOT
 from .b3 import B3
 from .context import format_context, normalize_numbers
 from .llm import item_seed
+from .numcheck import check as numcheck
 
 FEEDBACK = ("Verifier independen memeriksa setiap fakta atomik terhadap dokumen dan menemukan:\n{report}\n"
             "Periksa ulang jawabanmu terhadap dokumen. Tulis ulang SATU objek JSON lengkap sesuai skema.")
@@ -46,7 +51,8 @@ class B4(B3):
         self.k_context_max = a.get("k_context_max", 6)
         self.tau = float(a.get("sufficiency_threshold", 0.2))
         self.max_retry = int(a.get("max_retry", 2))
-        self.use_verifier = bool(a.get("verifier", True))
+        v = a.get("verifier", "hybrid")
+        self.verifier_mode = {True: "llm", False: "none"}.get(v, v)     # hybrid | llm | none
         self.require_evidence = bool(a.get("require_evidence", True))
         self.quote_chars = a.get("verifier_quote_chars", 700)
 
@@ -154,32 +160,77 @@ class B4(B3):
         trace["generator_verdict"] = out.verdict
         # 5) verifier
         final = out
-        if self.use_verifier:
-            vv, rows = self.verify_atoms(claim_id, claim_text, as_of, out.claim_atoms or [a["atom"] for a in atoms],
-                                         ctx, acc)
-            trace.update({"verifier_verdict": vv, "verifier": rows})
-            if vv is not None and vv != out.verdict:
-                report = "\n".join(f"- {r.get('atom', '')}: {r.get('status', '')} ({r.get('alasan', '')})" for r in rows)
-                msgs = self._last + [{"role": "assistant", "content": raw},
-                                     {"role": "user", "content": FEEDBACK.format(report=report)}]
-                raw2 = self._chat(msgs, claim_id, "revise", acc)
-                out2, _ = parse(raw2)
-                trace["revised"] = True
-                if out2 is not None and out2.verdict == vv:
-                    final, raw = out2, raw2
-                    trace["resolution"] = "direvisi_sesuai_verifier"
-                else:
-                    final = self._abstain(out, as_of, f"Verifier ({vv}) dan generator "
-                                                      f"({out2.verdict if out2 else out.verdict}) tidak sepakat.")
-                    trace["resolution"] = "abstain_tidak_sepakat"
-            else:
-                trace["resolution"] = "sepakat" if vv else "verifier_gagal_parse"
+        if self.verifier_mode == "llm":
+            final, raw = self._verify_llm_full(claim_id, claim_text, as_of, atoms, ctx, out, raw, acc, trace)
+        elif self.verifier_mode == "hybrid" and out.verdict != NEI:
+            final, raw = self._verify_hybrid(claim_id, claim_text, as_of, ctx, out, raw, acc, trace)
+        elif self.verifier_mode == "hybrid":
+            trace["resolution"] = "generator_nei"
         # penjaga: verdict yakin tanpa bukti tidak diterima (grounded)
         if self.require_evidence and final.verdict != NEI and not final.cited():
             final = self._abstain(final, as_of, "Tidak ada kutipan dokumen yang mendukung verdict.")
             trace["guard"] = "tanpa_bukti_jadi_nei"
         trace["final_verdict"] = final.verdict
         return self._result(json.dumps(final.model_dump(), ensure_ascii=False), acc, trace)
+
+    # ---------- verifier ----------
+    def _revise(self, claim_id, raw, report, acc, trace):
+        msgs = self._last + [{"role": "assistant", "content": raw},
+                             {"role": "user", "content": FEEDBACK.format(report=report)}]
+        raw2 = self._chat(msgs, claim_id, "revise", acc)
+        trace["revised"] = True
+        out2, _ = parse(raw2)
+        return out2, raw2
+
+    def _verify_hybrid(self, claim_id, claim_text, as_of, ctx, out, raw, acc, trace):
+        cited = {e.passage_id for e in out.cited()}
+        texts = [c["text"] for c in ctx if c["passage_id"] in cited]
+        status, detail = numcheck(claim_text, texts)
+        trace["numcheck"] = {"status": status, "detail": detail}
+        if status == "precision":
+            trace["resolution"] = "nei_presisi"
+            return self._abstain(out, as_of, "Klaim lebih presisi daripada dokumen yang berlaku."), raw
+        if status == "missing" and out.verdict == "SUPPORTED":
+            miss = ", ".join(str(d["angka"]) for d in detail if d["status"] == "tidak_terlihat")
+            out2, raw2 = self._revise(claim_id, raw, f"- angka di klaim ({miss}) tidak ditemukan di kutipan yang kamu pakai",
+                                      acc, trace)
+            if out2 is not None and out2.verdict != "SUPPORTED":
+                trace["resolution"] = "direvisi_angka"
+                return out2, raw2
+            trace["resolution"] = "abstain_angka_tidak_terlihat"
+            return self._abstain(out, as_of, f"Angka klaim ({miss}) tidak ditemukan di bukti."), raw
+        if status == "no_numbers":
+            ctx_cited = [c for c in ctx if c["passage_id"] in cited] or ctx
+            vv, rows = self.verify_atoms(claim_id, claim_text, as_of, out.claim_atoms or [claim_text], ctx_cited, acc)
+            trace.update({"verifier_verdict": vv, "verifier": rows})
+            opposite = (out.verdict == "SUPPORTED" and vv == "REFUTED") or (out.verdict == "REFUTED" and vv == "SUPPORTED")
+            if opposite:
+                report = "\n".join(f"- {r.get('atom', '')}: {r.get('status', '')} ({r.get('alasan', '')})" for r in rows)
+                out2, raw2 = self._revise(claim_id, raw, report, acc, trace)
+                if out2 is not None and out2.verdict == vv:
+                    trace["resolution"] = "direvisi_sesuai_verifier"
+                    return out2, raw2
+                trace["resolution"] = "abstain_tidak_sepakat"
+                return self._abstain(out, as_of, f"Verifier ({vv}) dan generator tidak sepakat."), raw
+            trace["resolution"] = "diterima_verifier_llm"
+            return out, raw
+        trace["resolution"] = "diterima_angka_cocok" if status == "ok" else "diterima_refuted"
+        return out, raw
+
+    def _verify_llm_full(self, claim_id, claim_text, as_of, atoms, ctx, out, raw, acc, trace):
+        """Perilaku versi awal (ablasi A3): verifier LLM penuh, verifier menang."""
+        vv, rows = self.verify_atoms(claim_id, claim_text, as_of, out.claim_atoms or [a["atom"] for a in atoms], ctx, acc)
+        trace.update({"verifier_verdict": vv, "verifier": rows})
+        if vv is None or vv == out.verdict:
+            trace["resolution"] = "sepakat" if vv else "verifier_gagal_parse"
+            return out, raw
+        report = "\n".join(f"- {r.get('atom', '')}: {r.get('status', '')} ({r.get('alasan', '')})" for r in rows)
+        out2, raw2 = self._revise(claim_id, raw, report, acc, trace)
+        if out2 is not None and out2.verdict == vv:
+            trace["resolution"] = "direvisi_sesuai_verifier"
+            return out2, raw2
+        trace["resolution"] = "abstain_tidak_sepakat"
+        return self._abstain(out, as_of, f"Verifier ({vv}) dan generator tidak sepakat."), raw
 
     def _abstain(self, out, as_of, reason):
         d = out.model_dump()

@@ -1,4 +1,4 @@
-name: b4v3
+name: b4v3h
 system: src.systems.b4:B4
 prompt: prompts/b1_v3.txt                 # SAMA dengan B1 (v3)
 fewshot: prompts/fewshot_b1_v3.json
@@ -27,9 +27,9 @@ agentic:
   max_atoms: 3
   k_per_atom: 3                 # chunk teratas per atom yang masuk konteks
   k_context_max: 6              # batas total chunk di konteks generator
-  sufficiency_threshold: 0.989    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
+  sufficiency_threshold: 0.2    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
   max_retry: 2                  # ulang retrieval per atom bila skor < ambang
-  verifier: true                # A3: set false untuk ablasi tanpa verifier
+  verifier: hybrid              # hybrid (angka deterministik + LLM utk klaim tanpa angka) | llm | none (A3)
   require_evidence: true        # verdict SUPPORTED/REFUTED tanpa kutipan -> NEI
   verifier_quote_chars: 700
 model:
