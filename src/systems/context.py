@@ -1,0 +1,36 @@
+"""Format konteks passage untuk prompt (dipakai B1 few-shot, B2-B6 retrieval).
+
+Setiap passage ditampilkan dengan doc_id, passage_id, release_date, dan sumber
+supaya model bisa mengutip persis dan menilai tanggal sendiri.
+"""
+from __future__ import annotations
+
+from functools import lru_cache
+
+import pandas as pd
+
+from src.eval.data import passage_meta
+from paths import PASSAGES
+
+NO_CONTEXT = "(Tidak ada dokumen yang diberikan.)"
+
+
+@lru_cache(maxsize=1)
+def passage_text() -> pd.Series:
+    p = pd.read_csv(PASSAGES, usecols=["passage_id", "text"], dtype=str, low_memory=False)
+    return p.set_index("passage_id")["text"]
+
+
+def format_context(passage_ids, max_chars: int = 900) -> str:
+    if not passage_ids:
+        return NO_CONTEXT
+    pm, tx = passage_meta(), passage_text()
+    blocks = []
+    for i, pid in enumerate(passage_ids, 1):
+        m = pm.loc[pid]
+        text = " ".join(str(tx.loc[pid]).split())
+        if len(text) > max_chars:
+            text = text[:max_chars].rsplit(" ", 1)[0] + " ..."
+        blocks.append(f"[D{i}] doc_id={m['doc_id']} | passage_id={pid} | "
+                      f"release_date={m['release_day']} | sumber={m['source']}\n{text}")
+    return "\n\n".join(blocks)

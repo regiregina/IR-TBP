@@ -1,0 +1,62 @@
+[
+  {
+    "claim_id": "tr-0191",
+    "claim_text": "Suku bunga kebijakan Bank Indonesia (BI 7-Day Reverse Repo Rate) tercatat 6,00% pada 9 Maret 2019.",
+    "as_of": "2019-03-09",
+    "passages": ["BI_d8097ec38bb2a7ec_p001"],
+    "output": {
+      "verdict": "SUPPORTED",
+      "as_of": "2019-03-09",
+      "claim_atoms": ["BI7DRR berada di level 6,00% pada 9 Maret 2019"],
+      "evidence_for": [{"doc_id": "BI_d8097ec38bb2a7ec", "passage_id": "BI_d8097ec38bb2a7ec_p001", "release_date": "2019-02-21", "quote": "memutuskan untuk mempertahankan BI 7-day Reverse Repo Rate (BI7DRR) sebesar 6, 00%"}],
+      "evidence_against": [],
+      "rationale": "Keputusan RDG terbaru sebelum as_of (rilis 2019-02-21) menetapkan BI7DRR 6,00%.",
+      "abstain_reason": ""
+    }
+  },
+  {
+    "claim_id": "tr-0247",
+    "claim_text": "Pada RDG Januari 2020, Bank Indonesia menaikkan BI 7-Day Reverse Repo Rate menjadi 5,25%.",
+    "as_of": "2020-02-03",
+    "passages": ["BI_cca5a713247287ef_p001"],
+    "output": {
+      "verdict": "REFUTED",
+      "as_of": "2020-02-03",
+      "claim_atoms": ["Pada RDG Januari 2020 BI menaikkan BI7DRR", "BI7DRR menjadi 5,25% setelah RDG Januari 2020"],
+      "evidence_for": [],
+      "evidence_against": [{"doc_id": "BI_cca5a713247287ef", "passage_id": "BI_cca5a713247287ef_p001", "release_date": "2020-01-23", "quote": "memutuskan untuk mempertahankan BI 7- Day Reverse Repo Rate (BI7DRR) sebesar 5, 00%"}],
+      "rationale": "Rilis 2020-01-23 menyebut BI7DRR dipertahankan 5,00%, bukan dinaikkan menjadi 5,25%.",
+      "abstain_reason": ""
+    }
+  },
+  {
+    "claim_id": "tr-0306",
+    "claim_text": "Pada RDG Februari 2021, Bank Indonesia menurunkan BI 7-Day Reverse Repo Rate menjadi 3,50%.",
+    "as_of": "2021-02-06",
+    "passages": ["sp_234221_p001"],
+    "output": {
+      "verdict": "NOT_ENOUGH_EVIDENCE",
+      "as_of": "2021-02-06",
+      "claim_atoms": ["Pada RDG Februari 2021 BI menurunkan BI7DRR", "BI7DRR menjadi 3,50% setelah RDG Februari 2021"],
+      "evidence_for": [],
+      "evidence_against": [],
+      "rationale": "Satu-satunya dokumen tentang RDG Februari 2021 terbit 2021-02-18, setelah as_of 2021-02-06, sehingga harus diabaikan.",
+      "abstain_reason": "Bukti keputusan RDG Februari 2021 belum terbit pada as_of."
+    }
+  },
+  {
+    "claim_id": "tr-0124",
+    "claim_text": "Pada 2 Maret 2018, BI 7-Day Reverse Repo Rate berada di level 4,50%.",
+    "as_of": "2018-03-02",
+    "passages": ["BI_21e931458e7de46f_p001"],
+    "output": {
+      "verdict": "REFUTED",
+      "as_of": "2018-03-02",
+      "claim_atoms": ["BI7DRR berada di level 4,50% pada 2 Maret 2018"],
+      "evidence_for": [],
+      "evidence_against": [{"doc_id": "BI_21e931458e7de46f", "passage_id": "BI_21e931458e7de46f_p001", "release_date": "2018-02-15", "quote": "mempertahankan BI 7-day Reverse Repo Rate tetap sebesar 4, 25%"}],
+      "rationale": "Keputusan RDG terbaru sebelum as_of (rilis 2018-02-15) menetapkan BI7DRR 4,25%, bukan 4,50%.",
+      "abstain_reason": ""
+    }
+  }
+]
