@@ -1,4 +1,4 @@
-name: b4v3_noverif
+name: b4v3_noverif2
 system: src.systems.b4:B4
 prompt: prompts/b1_v3.txt                 # SAMA dengan B1 (v3)
 fewshot: prompts/fewshot_b1_v3.json
@@ -26,7 +26,7 @@ agentic:
   verifier_prompt: prompts/b4_verifier_v1.txt
   max_atoms: 3
   k_per_atom: 3                 # chunk teratas per atom yang masuk konteks
-  k_context_max: 6              # batas total chunk di konteks generator
+  k_context_max: 8              # 5 chunk dasar (sama dengan B3) + maks. 3 tambahan dari atom
   sufficiency_threshold: 0.2    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
   max_retry: 2                  # ulang retrieval per atom bila skor < ambang
   verifier: none                # ablasi A3: tanpa verifier

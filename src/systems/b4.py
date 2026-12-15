@@ -2,7 +2,9 @@
 
 Alur per klaim (maksimal 4 panggilan LLM):
 1. Planner        : klaim -> 1-3 fakta atomik + kueri pencarian.
-2. Retrieval/atom : retriever B3 (BM25+dense+RRF+reranker+filter tanggal) per kueri.
+2. Retrieval      : konteks dasar = top-k_context retrieval B3 dengan kueri klaim utuh (sama persis
+                    dengan B3), DITAMBAH chunk dari retrieval per atom yang belum ada (maks. k_context_max).
+                    Planner dan retry hanya menambah bukti, tidak pernah membuang konteks B3.
 3. Kecukupan      : skor = skor reranker tertinggi per atom. Bila < ambang, ulang (maks. 2x)
                     dengan kueri lain (teks atom, lalu teks klaim + atom). Ambang dikalibrasi di dev.
 4. Generator      : prompt yang SAMA dengan B1-B3 (v3), konteks gabungan semua atom.
@@ -135,11 +137,15 @@ class B4(B3):
                                    "retries": len(tries) - 1, "tries": tries})
             pooled.append(res)
         import pandas as pd
-        allres = (pd.concat(pooled).sort_values("score", ascending=False)
-                  .drop_duplicates("chunk_id") if pooled else None)
-        per_atom = [r.head(self.k_per_atom) for r in pooled]
-        ctx_df = (pd.concat(per_atom).sort_values("score", ascending=False).drop_duplicates("chunk_id")
-                  .head(self.k_context_max)) if per_atom else allres
+        # konteks dasar = retrieval B3 dengan kueri klaim utuh; planner hanya MENAMBAH bukti
+        base = self.search(claim_text, as_of)
+        trace["base_context"] = self.k_context
+        base_top = base.head(self.k_context)
+        extra = (pd.concat([r.head(self.k_per_atom) for r in pooled]).sort_values("score", ascending=False)
+                 if pooled else base.iloc[[]])
+        extra = extra[~extra["chunk_id"].isin(base_top["chunk_id"])].drop_duplicates("chunk_id")
+        ctx_df = pd.concat([base_top, extra]).head(self.k_context_max)
+        allres = pd.concat([base] + pooled).sort_values("score", ascending=False).drop_duplicates("chunk_id")
         ctx = [{"passage_id": r.passage_id, "text": r.text, "chunk_id": r.chunk_id, "release_day": r.release_day}
                for r in ctx_df.itertuples(index=False)]
         self._ranked = unique_passages(allres)[: self.k_eval] if allres is not None else []
