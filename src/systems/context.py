@@ -26,9 +26,12 @@ def format_context(passage_ids, max_chars: int = 900) -> str:
         return NO_CONTEXT
     pm, tx = passage_meta(), passage_text()
     blocks = []
-    for i, pid in enumerate(passage_ids, 1):
+    for i, item in enumerate(passage_ids, 1):
+        # item: passage_id (str) atau dict {passage_id, text} untuk chunk hasil retrieval
+        pid = item["passage_id"] if isinstance(item, dict) else item
         m = pm.loc[pid]
-        text = " ".join(str(tx.loc[pid]).split())
+        raw = item["text"] if isinstance(item, dict) else tx.loc[pid]
+        text = " ".join(str(raw).split())
         if len(text) > max_chars:
             text = text[:max_chars].rsplit(" ", 1)[0] + " ..."
         blocks.append(f"[D{i}] doc_id={m['doc_id']} | passage_id={pid} | "

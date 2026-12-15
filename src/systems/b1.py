@@ -26,7 +26,8 @@ class FewShotRAG(PromptSystem):
         # few-shot wajib dari train (2016-2021); tidak dipilih ulang per item
         assert all(ex["claim_id"].startswith("tr-") for ex in self.fewshot), "few-shot harus dari train"
         assert all(ex["as_of"] <= "2021-12-31" for ex in self.fewshot)
-        self.max_chars = cfg.get("context_max_chars", 900)
+        self.max_chars = cfg.get("context_max_chars", 900)          # konteks klaim yang dinilai
+        self.fewshot_max_chars = cfg.get("fewshot_max_chars", 900)  # konteks contoh: tetap sama B1-B3
         system, user = self.template.split("### USER")
         self.schema_version = cfg.get("schema_hint", "v1")
         self.schema = SCHEMA_HINTS[self.schema_version]
@@ -41,20 +42,21 @@ class FewShotRAG(PromptSystem):
                 "prompt_bundle_sha256": sha256_text(self.template + self.fewshot_raw + self.schema),
                 "fewshot_ids": [ex["claim_id"] for ex in self.fewshot],
                 "retrieval": self.cfg.get("retrieval", {"type": "none"}),
-                "context_max_chars": self.max_chars}
+                "context_max_chars": self.max_chars, "fewshot_max_chars": self.fewshot_max_chars}
 
     # --- diganti oleh B2/B3 ---
     def retrieve(self, claim_id, claim_text, as_of):
         return []
 
-    def _user(self, claim_text, as_of, pids):
+    def _user(self, claim_text, as_of, pids, max_chars=None):
         return self.user_tmpl.format(claim_text=claim_text, as_of=as_of,
-                                     context=format_context(pids, self.max_chars))
+                                     context=format_context(pids, max_chars or self.max_chars))
 
     def messages(self, claim_text, as_of, pids):
         msgs = [{"role": "system", "content": self.system_msg}]
         for ex in self.fewshot:
-            msgs.append({"role": "user", "content": self._user(ex["claim_text"], ex["as_of"], ex["passages"])})
+            msgs.append({"role": "user", "content": self._user(ex["claim_text"], ex["as_of"], ex["passages"],
+                                                                self.fewshot_max_chars)})
             msgs.append({"role": "assistant", "content": json.dumps(ex["output"], ensure_ascii=False)})
         msgs.append({"role": "user", "content": self._user(claim_text, as_of, pids)})
         return msgs
