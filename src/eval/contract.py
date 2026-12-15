@@ -118,3 +118,16 @@ SCHEMA_HINT = json.dumps({
     "rationale": "alasan singkat",
     "abstain_reason": "wajib diisi bila NOT_ENOUGH_EVIDENCE, selain itu kosong",
 }, ensure_ascii=False, indent=2)
+
+# v2 (dipakai prompt b1_v2+): abstain_reason tepat setelah verdict dan hanya ditulis bila NEI.
+# Validasi kontrak TIDAK berubah; hanya contoh format di prompt.
+SCHEMA_HINT_V2 = json.dumps({
+    "verdict": "SUPPORTED | REFUTED | NOT_ENOUGH_EVIDENCE",
+    "abstain_reason": "HANYA bila verdict NOT_ENOUGH_EVIDENCE: satu kalimat alasan (belum terbit / tidak ada dokumen / kurang presisi)",
+    "as_of": "YYYY-MM-DD",
+    "claim_atoms": ["klaim atomik 1", "klaim atomik 2"],
+    "evidence_for": [{"doc_id": "...", "passage_id": "...", "release_date": "YYYY-MM-DD", "quote": "..."}],
+    "evidence_against": [],
+    "rationale": "alasan singkat",
+}, ensure_ascii=False, indent=2)
+SCHEMA_HINTS = {"v1": SCHEMA_HINT, "v2": SCHEMA_HINT_V2}

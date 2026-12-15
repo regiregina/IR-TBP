@@ -55,8 +55,15 @@ def generate(cfg, split, seed, out_dir: Path, limit=None):
         return
     system = load_system({**cfg, "split": split}, seed)
     man_path = out_dir / "manifest.json"
+    info = system.info()
     if not man_path.exists():
-        mf.write(man_path, mf.build(cfg, split, seed, out_dir.name, system.info()))
+        mf.write(man_path, mf.build(cfg, split, seed, out_dir.name, info))
+    else:                                                # resume: prompt/model harus identik
+        old = json.loads(man_path.read_text(encoding="utf-8"))
+        for k in ("prompt_sha256", "prompt_bundle_sha256", "model", "adapter", "dtype"):
+            if k in info and k in old and old[k] != info[k]:
+                raise SystemExit(f"[run] {k} berbeda dengan run yang sudah ada di {out_dir}. "
+                                 "Ganti 'name' di config atau hapus folder run lama.")
     with open(out_path, "a", encoding="utf-8") as f:
         for i, row in enumerate(todo.itertuples(index=False), 1):
             t0 = time.time()

@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 
-from src.eval.contract import SCHEMA_HINT
+from src.eval.contract import SCHEMA_HINTS
 from src.eval.manifest import sha256_text
 
 from .b0 import ROOT, PromptSystem
@@ -28,14 +28,17 @@ class FewShotRAG(PromptSystem):
         assert all(ex["as_of"] <= "2021-12-31" for ex in self.fewshot)
         self.max_chars = cfg.get("context_max_chars", 900)
         system, user = self.template.split("### USER")
-        self.system_msg = system.replace("### SYSTEM", "").strip().replace("{schema}", SCHEMA_HINT)
+        self.schema_version = cfg.get("schema_hint", "v1")
+        self.schema = SCHEMA_HINTS[self.schema_version]
+        self.system_msg = system.replace("### SYSTEM", "").strip().replace("{schema}", self.schema)
         self.user_tmpl = user.strip()
 
     def info(self):
         return {**super().info(),
                 "fewshot_file": str(self.cfg["fewshot"]),
                 "fewshot_sha256": sha256_text(self.fewshot_raw),
-                "prompt_bundle_sha256": sha256_text(self.template + self.fewshot_raw),
+                "schema_hint": self.schema_version,
+                "prompt_bundle_sha256": sha256_text(self.template + self.fewshot_raw + self.schema),
                 "fewshot_ids": [ex["claim_id"] for ex in self.fewshot],
                 "retrieval": self.cfg.get("retrieval", {"type": "none"}),
                 "context_max_chars": self.max_chars}

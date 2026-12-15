@@ -1,7 +1,8 @@
-name: b1
+name: b1v2
 system: src.systems.b1:B1
-prompt: prompts/b1_v1.txt
-fewshot: prompts/fewshot_b1_v1.json     # 4 klaim train, dibekukan
+prompt: prompts/b1_v2.txt
+fewshot: prompts/fewshot_b1_v2.json     # 4 klaim train yang sama dengan v1; format abstain diubah
+schema_hint: v2
 context_max_chars: 900
 retrieval:
   type: none
