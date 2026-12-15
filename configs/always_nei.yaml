@@ -1,0 +1,2 @@
+name: always_nei
+system: src.systems.dummy:AlwaysNEI

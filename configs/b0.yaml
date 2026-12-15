@@ -1,0 +1,14 @@
+name: b0
+system: src.systems.b0:B0
+prompt: prompts/b0_v1.txt
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null          # isi commit hash HF dari ADR-002 supaya reproducible
+  dtype: float16          # SAMA untuk B0-B6; jangan campur fp16 dan 4-bit
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false         # ubah ke true hanya untuk run akhir di test

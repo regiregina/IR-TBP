@@ -1,0 +1,4 @@
+# HANYA untuk menguji harness. Membaca gold. Jangan dilaporkan.
+name: oracle
+system: src.systems.dummy:Oracle
+test_only_reads_gold: true
