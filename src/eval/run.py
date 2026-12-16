@@ -141,11 +141,15 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=None, help="hanya N item pertama (uji cepat)")
     ap.add_argument("--score-only", action="store_true")
     ap.add_argument("--runs-dir", default=str(RUNS))
+    ap.add_argument("--allow-test", action="store_true",
+                    help="buka split test (HANYA untuk run akhir setelah sistem dibekukan)")
     a = ap.parse_args(argv)
 
     cfg = yaml.safe_load(Path(a.config).read_text(encoding="utf-8"))
-    if a.split == "test" and not cfg.get("allow_test", False):
-        raise SystemExit("Split test dikunci. Set allow_test: true di config HANYA untuk run akhir.")
+    if a.split == "test" and not (cfg.get("allow_test", False) or a.allow_test):
+        raise SystemExit("Split test dikunci. Pakai --allow-test HANYA untuk run akhir setelah sistem dibekukan.")
+    if a.split == "test":
+        cfg = {**cfg, "test_unlocked_by": "cli --allow-test" if a.allow_test else "config allow_test"}
     out_dir = Path(a.runs_dir) / (run_id_for(cfg, a.split, a.seed) + (f"_limit{a.limit}" if a.limit else ""))
     out_dir.mkdir(parents=True, exist_ok=True)
     if not a.score_only:
