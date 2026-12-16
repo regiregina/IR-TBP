@@ -1,0 +1,52 @@
+name: b6v3
+system: src.systems.b6:B6                 # parent identik: B4 (ADR-008)
+prompt: prompts/b1_v3.txt                 # SAMA dengan B1 (v3)
+fewshot: prompts/fewshot_b1_v3.json
+schema_hint: v3
+normalize_numbers: true
+context_max_chars: 1400                   # cukup untuk satu chunk 256 token
+retrieval:
+  type: hybrid
+  index_name: fixed256_bge-m3             # folder di BI_INDEX_DIR (Drive)
+  model: BAAI/bge-m3
+  chunking: fixed
+  chunk_size: 256
+  overlap: 32
+  k_context: 5
+  k_eval: 10
+  date_filter: true                       # release_date <= as_of
+  wiki_latest_only: true                  # revisi Wikipedia terbaru <= as_of per halaman
+  bm25: true
+  rrf_k: 60
+  n_first: 50                             # kandidat per retriever sebelum fusi
+  n_rerank: 30                            # kandidat yang di-rerank
+  reranker: BAAI/bge-reranker-v2-m3
+agentic:
+  planner_prompt: prompts/b4_planner_v1.txt
+  verifier_prompt: prompts/b4_verifier_v1.txt
+  max_atoms: 3
+  k_per_atom: 3                 # chunk teratas per atom yang masuk konteks
+  k_context_max: 8              # 5 chunk dasar (sama dengan B3) + maks. 3 tambahan dari atom
+  sufficiency_threshold: 0.2    # skor reranker; KALIBRASI di dev: python -m src.eval.calibrate_sufficiency
+  max_retry: 2                  # ulang retrieval per atom bila skor < ambang
+  verifier: hybrid              # hybrid (angka deterministik + LLM utk klaim tanpa angka) | llm | none (A3)
+  require_evidence: true        # verdict SUPPORTED/REFUTED tanpa kutipan -> NEI
+  verifier_quote_chars: 700
+agent:
+  prompt: prompts/b6_agent_v1.txt
+  max_steps: 6                  # giliran agent
+  max_tool_calls: 8             # panggilan tool
+  k_from_agent: 3               # chunk teratas per pencarian agent yang boleh masuk konteks
+  observation_chars: 1800
+  tools: [search_corpus, calculator, resolve_date, temporal_check]   # allowlist (ditegakkan di kode)
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null
+  dtype: float16
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false

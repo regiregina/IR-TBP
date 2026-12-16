@@ -123,19 +123,23 @@ class B4(B3):
             v = NEI
         return v, rows
 
-    # ---------- utama ----------
-    def verify(self, claim_id, claim_text, as_of):
-        acc = {"tokens_in": 0, "tokens_out": 0, "calls": 0}
-        trace = {}
-        # 1) planner
+    def gather(self, claim_id, claim_text, as_of, acc, trace):
+        """B4: planner -> retrieval per atom (+ kecukupan, retry). Kembalikan (atoms, pooled, notes)."""
         atoms = self.plan(claim_id, claim_text, as_of, acc)
-        # 2-3) retrieval per atom + kecukupan + retry
         pooled, trace["atoms"] = [], []
         for a in atoms:
             res, score, tries = self.retrieve_atom(a, claim_text, as_of)
             trace["atoms"].append({**a, "sufficiency": round(score, 4), "sufficient": score >= self.tau,
                                    "retries": len(tries) - 1, "tries": tries})
             pooled.append(res)
+        return atoms, pooled, ""
+
+    # ---------- utama ----------
+    def verify(self, claim_id, claim_text, as_of):
+        acc = {"tokens_in": 0, "tokens_out": 0, "calls": 0}
+        trace = {}
+        # 1-3) kumpulkan bukti tambahan (B4: planner + retrieval per atom; B6: loop agent dengan tool)
+        atoms, pooled, notes = self.gather(claim_id, claim_text, as_of, acc, trace)
         import pandas as pd
         # konteks dasar = retrieval B3 dengan kueri klaim utuh; planner hanya MENAMBAH bukti
         base = self.search(claim_text, as_of)
@@ -152,6 +156,8 @@ class B4(B3):
         trace["context_chunks"] = [c["chunk_id"] for c in ctx]
         # 4) generator (prompt B1-B3)
         self._last = self.messages(claim_text, as_of, [{"passage_id": c["passage_id"], "text": c["text"]} for c in ctx])
+        if notes:                                          # hasil tool (B6) sebagai catatan di akhir prompt
+            self._last[-1] = {**self._last[-1], "content": self._last[-1]["content"] + "\n\nCatatan alat:\n" + notes}
         raw = self._chat(self._last, claim_id, "gen", acc)
         out, err = parse(raw)
         if out is None:                                            # satu perbaikan format (di dalam B4)
