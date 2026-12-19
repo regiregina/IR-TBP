@@ -84,14 +84,16 @@ def resolve_date(text: str):
 class Toolbox:
     ALLOWED = ("search_corpus", "calculator", "resolve_date", "temporal_check")
 
-    def __init__(self, retriever, as_of: str, snippet_chars: int = 350):
+    def __init__(self, retriever, as_of: str, snippet_chars: int = 350, allowed=None):
         self.ret, self.as_of, self.snip = retriever, as_of, snippet_chars
+        # allowlist bisa dipersempit lewat config (ablasi A5), tidak pernah diperluas melebihi ALLOWED
+        self.allowed = tuple(t for t in (allowed or self.ALLOWED) if t in self.ALLOWED)
         self.found = []                                  # DataFrame hasil search (untuk konteks generator)
         self.notes = []                                  # hasil calculator untuk catatan generator
 
     def call(self, name: str, args: dict):
-        if name not in self.ALLOWED:
-            return {"error": f"tool '{name}' tidak diizinkan. Pilihan: {', '.join(self.ALLOWED)}"}, "tidak_diizinkan"
+        if name not in self.allowed:
+            return {"error": f"tool '{name}' tidak diizinkan. Pilihan: {', '.join(self.allowed)}"}, "tidak_diizinkan"
         try:
             if name == "search_corpus":
                 a = SearchArgs.model_validate(args)

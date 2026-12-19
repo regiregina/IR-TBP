@@ -1,0 +1,36 @@
+# A2: dense saja (+ filter tanggal), tanpa reranker. Hanya dev.
+name: a2_dense_dev
+system: src.systems.b3:B3
+prompt: prompts/b1_v3.txt                 # SAMA dengan B1 (v3)
+fewshot: prompts/fewshot_b1_v3.json
+schema_hint: v3
+normalize_numbers: true
+context_max_chars: 1400                   # cukup untuk satu chunk 256 token
+retrieval:
+  type: hybrid
+  index_name: fixed256_bge-m3             # folder di BI_INDEX_DIR (Drive)
+  model: BAAI/bge-m3
+  chunking: fixed
+  chunk_size: 256
+  overlap: 32
+  k_context: 5
+  k_eval: 10
+  date_filter: true                       # release_date <= as_of
+  wiki_latest_only: true                  # revisi Wikipedia terbaru <= as_of per halaman
+  bm25: true
+  rrf_k: 60
+  n_first: 50                             # kandidat per retriever sebelum fusi
+  n_rerank: 30                            # kandidat yang di-rerank
+  reranker: null
+  mode: dense
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null
+  dtype: float16
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false

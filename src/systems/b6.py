@@ -42,7 +42,7 @@ class B6(B4):
         sys_, usr = _split(self.agent_tmpl)
         msgs = [{"role": "system", "content": sys_},
                 {"role": "user", "content": usr.format(claim_text=claim_text, as_of=as_of)}]
-        tb = Toolbox(self.retriever, as_of)
+        tb = Toolbox(self.retriever, as_of, allowed=self.cfg["agent"].get("tools"))
         steps, calls, violations, overrun, stop = [], 0, 0, False, "budget"
         for step in range(self.max_steps):
             txt = self._chat(msgs, claim_id, f"agent{step}", acc)

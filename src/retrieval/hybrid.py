@@ -37,12 +37,15 @@ def rerank_scores(name: str, query: str, texts) -> np.ndarray:
 
 class HybridRetriever:
     def __init__(self, index_dir: str, reranker: str = "BAAI/bge-reranker-v2-m3",
-                 n_first: int = 50, n_rerank: int = 30, rrf_k: int = 60, wiki_latest_only: bool = True):
+                 n_first: int = 50, n_rerank: int = 30, rrf_k: int = 60, wiki_latest_only: bool = True,
+                 mode: str = "hybrid"):
         self.dense = DenseIndex(index_dir)
         self.chunks = self.dense.chunks
         self.bm25 = BM25(self.chunks["text"].tolist())
         self.reranker, self.n_first, self.n_rerank, self.rrf_k = reranker, n_first, n_rerank, rrf_k
         self.wiki_latest_only = wiki_latest_only
+        assert mode in ("hybrid", "dense", "bm25"), mode      # dense/bm25 hanya untuk ablasi A2
+        self.mode = mode
         reg = pd.read_csv(REGISTER, usecols=["doc_id", "source", "release_date", "wiki_title"],
                           dtype=str, low_memory=False)
         reg["ts"] = pd.to_datetime(reg["release_date"], utc=True, format="ISO8601")
@@ -56,7 +59,7 @@ class HybridRetriever:
         return {**self.dense.info(), "bm25": "k1=1.5,b=0.75,angka dinormalisasi,tanpa stopword",
                 "fusion": f"RRF k={self.rrf_k}", "n_first": self.n_first, "n_rerank": self.n_rerank,
                 "reranker": self.reranker, "date_filter": "release_date<=as_of",
-                "wiki_latest_only": self.wiki_latest_only}
+                "wiki_latest_only": self.wiki_latest_only, "mode": self.mode}
 
     def allowed_mask(self, as_of: str) -> np.ndarray:
         ok = self.release <= as_of
@@ -71,12 +74,15 @@ class HybridRetriever:
         if not ok.any():
             return self.chunks.iloc[[]].assign(score=[])
         # 1) dua retriever pertama, hanya pada chunk yang lolos filter
-        dense_s = np.where(ok, self.dense.emb @ encode(self.dense.model, [query])[0], -np.inf)
-        bm25_s = np.where(ok, self.bm25.scores(query), -np.inf)
-        d_rank = np.argsort(-dense_s)[: self.n_first]
-        b_rank = np.argsort(-bm25_s)[: self.n_first]
-        d_rank = d_rank[np.isfinite(dense_s[d_rank])]
-        b_rank = b_rank[np.isfinite(bm25_s[b_rank]) & (bm25_s[b_rank] > 0)]
+        d_rank = b_rank = np.array([], dtype=int)
+        if self.mode in ("hybrid", "dense"):
+            dense_s = np.where(ok, self.dense.emb @ encode(self.dense.model, [query])[0], -np.inf)
+            d_rank = np.argsort(-dense_s)[: self.n_first]
+            d_rank = d_rank[np.isfinite(dense_s[d_rank])]
+        if self.mode in ("hybrid", "bm25"):
+            bm25_s = np.where(ok, self.bm25.scores(query), -np.inf)
+            b_rank = np.argsort(-bm25_s)[: self.n_first]
+            b_rank = b_rank[np.isfinite(bm25_s[b_rank]) & (bm25_s[b_rank] > 0)]
         # 2) Reciprocal Rank Fusion
         fused = {}
         for ranks in (d_rank, b_rank):
