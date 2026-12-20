@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pemeriksa Fakta Temporal BI</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6878;--line:#dde2ea;--accent:#1f5fbf;
+--sup:#146c43;--supbg:#e3f4ea;--ref:#b42318;--refbg:#fdeceb;--nei:#8a5a00;--neibg:#fff3d6;--warn:#b54708}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--mute:#9aa6b6;--line:#2c3542;--accent:#6aa5ff;
+--sup:#5ed39a;--supbg:#12301f;--ref:#ff8d82;--refbg:#3a1a18;--nei:#f2c26b;--neibg:#33290f;--warn:#f0a35c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.35rem;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+label{display:block;font-size:.85rem;color:var(--mute);margin-bottom:4px}
+textarea,input[type=date]{width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+textarea{min-height:76px;resize:vertical}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-top:12px}
+.row>div{flex:1 1 170px}
+button{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:9px 16px;cursor:pointer}
+button.ghost{background:transparent;color:var(--accent)}
+button:disabled{opacity:.55;cursor:wait}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{font-size:.82rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer;text-align:left}
+.chip:hover{border-color:var(--accent)}
+.cols{display:grid;gap:16px;grid-template-columns:1fr}
+.cols.two{grid-template-columns:1fr 1fr}
+@media(max-width:760px){.cols.two{grid-template-columns:1fr}}
+.verdict{display:inline-block;font-weight:600;padding:3px 12px;border-radius:999px;font-size:.95rem}
+.v-SUPPORTED{background:var(--supbg);color:var(--sup)}
+.v-REFUTED{background:var(--refbg);color:var(--ref)}
+.v-NOT_ENOUGH_EVIDENCE{background:var(--neibg);color:var(--nei)}
+.meta{color:var(--mute);font-size:.82rem;margin-top:6px}
+h3{font-size:.95rem;margin:16px 0 6px}
+ul.atoms{margin:0;padding-left:20px}
+.ev{border:1px solid var(--line);border-left-width:4px;border-radius:8px;padding:9px 11px;margin-bottom:8px;font-size:.9rem}
+.ev.for{border-left-color:var(--sup)}.ev.against{border-left-color:var(--ref)}.ev.bad{border-left-color:var(--warn);background:var(--neibg)}
+.ev .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;color:var(--mute);word-break:break-all}
+.ev q{display:block;margin-top:4px}
+.ev .snip{color:var(--mute);margin-top:4px;font-size:.82rem}
+.warn{color:var(--warn);font-size:.85rem;margin-top:8px}
+.err{color:var(--ref)}
+.empty{color:var(--mute);font-size:.88rem}
+a{color:var(--accent)}
+details{margin-top:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>Pemeriksa Fakta Temporal: kebijakan moneter Bank Indonesia</h1>
+<p class="sub">Verifikasi klaim terhadap bukti yang sudah terbit pada tanggal acuan (<em>as_of</em>). Jawaban: didukung, dibantah, atau bukti tidak cukup.</p>
+
+<form class="card" id="f">
+  <label for="claim">Klaim</label>
+  <textarea id="claim" maxlength="600" required placeholder="Contoh: BI-Rate berada di level 5,75% per akhir Juli 2025."></textarea>
+  <div class="row">
+    <div><label for="asof">Tanggal acuan (as_of)</label><input type="date" id="asof" required></div>
+    <div id="asof2wrap" hidden><label for="asof2">Tanggal pembanding</label><input type="date" id="asof2"></div>
+    <div style="flex:0 0 auto;display:flex;gap:8px;align-items:center">
+      <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="cmp"> Bandingkan dua tanggal</label>
+    </div>
+    <div style="flex:0 0 auto"><button id="go" type="submit">Verifikasi</button></div>
+  </div>
+  <div class="chips" id="chips" aria-label="Contoh klaim"></div>
+  <div class="warn" id="formwarn" role="status"></div>
+</form>
+
+<div id="out" class="cols" aria-live="polite"></div>
+<p class="meta" id="foot"></p>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const EX=[
+ ["BI-Rate berada di level 5,75% per akhir Juli 2025.","2025-07-31"],
+ ["BI-Rate berada di level 5,75% per akhir Juli 2025.","2025-07-10"],
+ ["Dalam RDG Juli 2025, BI menurunkan BI-Rate 25 bps menjadi 5,25%.","2025-07-19"],
+ ["BI menaikkan BI-Rate pada tahun 2026.","2026-05-31"]
+];
+let cutoff=null;
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function lbl(v){return {SUPPORTED:"Didukung",REFUTED:"Dibantah",NOT_ENOUGH_EVIDENCE:"Bukti tidak cukup"}[v]||v}
+
+EX.forEach(([c,d])=>{const b=el("button","chip",c+"  ("+d+")");b.type="button";
+  b.onclick=()=>{$("claim").value=c;$("asof").value=d;};$("chips").appendChild(b)});
+
+$("cmp").onchange=()=>{$("asof2wrap").hidden=!$("cmp").checked;
+  if($("cmp").checked&&!$("asof2").value&&$("asof").value){$("asof2").value=$("asof").value}};
+
+fetch("/health").then(r=>r.json()).then(h=>{
+  cutoff=h.corpus_cutoff||null;
+  if(cutoff){$("asof").max=cutoff;$("asof2").max=cutoff;if(!$("asof").value)$("asof").value=cutoff;
+    $("foot").textContent="Korpus: dokumen BI dan revisi Wikipedia sampai "+cutoff+". Model dimuat saat permintaan pertama."}
+}).catch(()=>{$("asof").value=new Date().toISOString().slice(0,10)});
+
+function evCard(e,kind){
+  const d=el("div","ev "+kind+((e.known&&e.within_as_of)?"":" bad"));
+  d.appendChild(el("div","id",e.doc_id+" | "+e.passage_id+" | rilis "+(e.release_date||"?")));
+  if(e.quote)d.appendChild(el("q",null,e.quote));
+  if(e.snippet)d.appendChild(el("div","snip",e.snippet+(e.snippet.length>=280?" ...":"")));
+  if(e.note)d.appendChild(el("div","warn",e.note));
+  return d;
+}
+function render(r,asof){
+  const c=el("div","card");
+  c.appendChild(el("div","meta","as_of "+asof));
+  const v=el("span","verdict v-"+r.verdict,lbl(r.verdict));c.appendChild(v);
+  const m=[ "status: "+r.status, r.latency_s+" dtk" ];
+  if(r.tokens_in)m.push(r.tokens_in+" token masuk");
+  c.appendChild(el("div","meta",m.join(" | ")));
+  if(r.abstain_reason)c.appendChild(el("div","meta","Alasan abstain: "+r.abstain_reason));
+  if(r.warning_as_of)c.appendChild(el("div","warn",r.warning_as_of));
+  if(r.warning_evidence)c.appendChild(el("div","warn",r.warning_evidence));
+  if(r.error)c.appendChild(el("div","warn","Catatan sistem: "+r.error));
+  if(r.rationale){c.appendChild(el("h3",null,"Penjelasan"));c.appendChild(el("div",null,r.rationale))}
+  if(r.claim_atoms&&r.claim_atoms.length){c.appendChild(el("h3",null,"Klaim atomik"));
+    const u=el("ul","atoms");r.claim_atoms.forEach(a=>u.appendChild(el("li",null,a)));c.appendChild(u)}
+  c.appendChild(el("h3",null,"Bukti yang mendukung"));
+  if(r.evidence_for.length)r.evidence_for.forEach(e=>c.appendChild(evCard(e,"for")));else c.appendChild(el("div","empty","Tidak ada."));
+  c.appendChild(el("h3",null,"Bukti yang membantah"));
+  if(r.evidence_against.length)r.evidence_against.forEach(e=>c.appendChild(evCard(e,"against")));else c.appendChild(el("div","empty","Tidak ada."));
+  const dt=el("details");dt.appendChild(el("summary",null,"Jejak permintaan"));
+  const a=el("a",null,"/trace/"+r.id);a.href="/trace/"+r.id;a.target="_blank";a.rel="noopener";
+  const p=el("div","meta","id "+r.id+" | ");p.appendChild(a);dt.appendChild(p);c.appendChild(dt);
+  return c;
+}
+async function call(claim,asof){
+  const res=await fetch("/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({claim,as_of:asof})});
+  const j=await res.json();
+  if(!res.ok)throw new Error(typeof j.detail==="string"?j.detail:"Permintaan ditolak (periksa isian).");
+  return j;
+}
+$("f").onsubmit=async ev=>{
+  ev.preventDefault();$("formwarn").textContent="";
+  const claim=$("claim").value.trim(),d1=$("asof").value,cmp=$("cmp").checked,d2=$("asof2").value;
+  if(cmp&&!d2){$("formwarn").textContent="Isi tanggal pembanding.";return}
+  const out=$("out");out.replaceChildren();out.className="cols"+(cmp?" two":"");
+  const b=$("go");b.disabled=true;b.textContent="Memproses...";
+  try{
+    const dates=cmp?[d1,d2]:[d1];
+    const rs=await Promise.all(dates.map(d=>call(claim,d)));
+    rs.forEach((r,i)=>out.appendChild(render(r,dates[i])));
+  }catch(e){const c=el("div","card err",String(e.message||e));out.appendChild(c)}
+  finally{b.disabled=false;b.textContent="Verifikasi"}
+};
+</script>
+</body>
+</html>
