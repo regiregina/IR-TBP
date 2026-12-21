@@ -111,7 +111,7 @@ function render(r,asof){
   const m=[ "status: "+r.status, r.latency_s+" dtk" ];
   if(r.tokens_in)m.push(r.tokens_in+" token masuk");
   c.appendChild(el("div","meta",m.join(" | ")));
-  if(r.abstain_reason)c.appendChild(el("div","meta","Alasan abstain: "+r.abstain_reason));
+  if(r.abstain_reason&&r.verdict==="NOT_ENOUGH_EVIDENCE")c.appendChild(el("div","meta","Alasan abstain: "+r.abstain_reason));
   if(r.warning_as_of)c.appendChild(el("div","warn",r.warning_as_of));
   if(r.warning_evidence)c.appendChild(el("div","warn",r.warning_evidence));
   if(r.error)c.appendChild(el("div","warn","Catatan sistem: "+r.error));
@@ -128,8 +128,16 @@ function render(r,asof){
   return c;
 }
 async function call(claim,asof){
-  const res=await fetch("/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({claim,as_of:asof})});
-  const j=await res.json();
+  let res,txt;
+  try{
+    res=await fetch("/verify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({claim,as_of:asof})});
+    txt=await res.text();
+  }catch(e){throw new Error("Tidak bisa menghubungi server. Pastikan sel launch() di Colab masih berjalan.")}
+  let j=null;try{j=JSON.parse(txt)}catch(_){}
+  if(!j){
+    const hint=(res.status===502||res.status===504)?"Server tidak menjawab atau terputus (periksa sel launch() di Colab; coba lagi satu permintaan saja).":"Balasan server bukan JSON.";
+    throw new Error("HTTP "+res.status+". "+hint);
+  }
   if(!res.ok)throw new Error(typeof j.detail==="string"?j.detail:"Permintaan ditolak (periksa isian).");
   return j;
 }
@@ -141,8 +149,9 @@ $("f").onsubmit=async ev=>{
   const b=$("go");b.disabled=true;b.textContent="Memproses...";
   try{
     const dates=cmp?[d1,d2]:[d1];
-    const rs=await Promise.all(dates.map(d=>call(claim,d)));
-    rs.forEach((r,i)=>out.appendChild(render(r,dates[i])));
+    for(const d of dates){                                   // berurutan: satu permintaan model pada satu waktu
+      out.appendChild(render(await call(claim,d),d));
+    }
   }catch(e){const c=el("div","card err",String(e.message||e));out.appendChild(c)}
   finally{b.disabled=false;b.textContent="Verifikasi"}
 };

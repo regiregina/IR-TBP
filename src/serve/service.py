@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import threading
 import time
 import uuid
@@ -86,7 +87,7 @@ class VerifierService:
                 continue
             rd = str(meta["release_date"])
             ok = rd != "" and rd <= as_of
-            snip = " ".join(str(self.text_fn(pid)).split())[:SNIPPET_CHARS]
+            snip = re.sub(r"(\d), (\d)", r"\1,\2", " ".join(str(self.text_fn(pid)).split()))[:SNIPPET_CHARS]
             out.append({"doc_id": meta["doc_id"], "passage_id": pid, "release_date": rd,
                         "quote": e.quote, "snippet": snip, "known": True, "within_as_of": ok,
                         "source": meta.get("source", ""),
@@ -98,10 +99,11 @@ class VerifierService:
         from src.eval.contract import parse
         claim, as_of = validate_input(claim, as_of)
         rid = uuid.uuid4().hex[:12]
-        t0 = time.time()
+        t_req = time.time()
         status, raw, err, r = "ok", "", "", {}
         parsed = None
         with self._lock:
+            t0 = time.time()                              # waktu inferensi, tanpa antrean
             try:
                 r = self.system.verify(rid, claim, as_of)
                 raw = r.get("raw", "")
@@ -132,7 +134,7 @@ class VerifierService:
                 body["warning_evidence"] = (f"{len(bad)} bukti dikutip tidak sah (tidak ada di korpus "
                                             "atau dirilis setelah as_of); periksa sebelum dipercaya")
         res = {"id": rid, "claim": claim, "status": status, "system": self.name,
-               "latency_s": round(time.time() - t0, 3), "tokens_in": r.get("tokens_in"),
+               "queue_s": round(t0 - t_req, 3), "latency_s": round(time.time() - t0, 3), "tokens_in": r.get("tokens_in"),
                "tokens_out": r.get("tokens_out"), **body}
         if as_of > self.cutoff:
             res["warning_as_of"] = f"as_of melewati snapshot korpus ({self.cutoff}); bukti terbaru yang ada dipakai"

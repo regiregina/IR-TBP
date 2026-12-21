@@ -12,6 +12,10 @@ def launch(config: str = "configs/b3.yaml", port: int = 8000, preload: bool = Tr
     from .service import build_default_service
 
     os.environ["BI_SERVE_CONFIG"] = config
+    os.environ.setdefault("BI_INDEX_DIR", "/content/drive/MyDrive/IR-TBP-index")
+    idx = os.path.join(os.environ["BI_INDEX_DIR"], "fixed256_bge-m3", "index_manifest.json")
+    if not os.path.exists(idx):
+        raise SystemExit(f"Indeks tidak ditemukan di {idx}. Mount Drive dan periksa shortcut IR-TBP-index.")
     svc = build_default_service(config) if preload else None
     app = create_app(svc)
     server = uvicorn.Server(uvicorn.Config(app, host="0.0.0.0", port=port, log_level="warning"))
