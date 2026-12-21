@@ -1,0 +1,36 @@
+# A1 chunking: hierarchical (small-to-big). Retrieval chunk 256/32 (indeks sama dengan B3), konteks = passage induk.
+# Pembanding: b3v3 (fixed 256/32, 5 chunk, 1400 karakter). Hanya dev. Satu variabel: cara membentuk konteks.
+name: a1_hier_dev
+system: src.systems.a1_hier:B3Hier
+prompt: prompts/b1_v3.txt
+fewshot: prompts/fewshot_b1_v3.json
+schema_hint: v3
+normalize_numbers: true
+context_max_chars: 2000                   # passage induk utuh sampai 2000 karakter
+retrieval:
+  type: hybrid
+  index_name: fixed256_bge-m3
+  model: BAAI/bge-m3
+  chunking: fixed
+  chunk_size: 256
+  overlap: 32
+  k_context: 4                            # 4 passage induk (konteks tetap kira-kira setara 5 chunk)
+  k_eval: 10
+  date_filter: true
+  wiki_latest_only: true
+  bm25: true
+  rrf_k: 60
+  n_first: 50
+  n_rerank: 30
+  reranker: BAAI/bge-reranker-v2-m3
+model:
+  name: Qwen/Qwen2.5-3B-Instruct
+  revision: null
+  dtype: float16
+  load_in_4bit: false
+  adapter: null
+sampling:
+  temperature: 0.3
+  top_p: 0.9
+  max_new_tokens: 512
+allow_test: false
