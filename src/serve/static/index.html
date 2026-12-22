@@ -3,74 +3,185 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pemeriksa Fakta Temporal BI</title>
+<title>Cek Fakta Moneter</title>
 <style>
-:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6878;--line:#dde2ea;--accent:#1f5fbf;
---sup:#146c43;--supbg:#e3f4ea;--ref:#b42318;--refbg:#fdeceb;--nei:#8a5a00;--neibg:#fff3d6;--warn:#b54708}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--mute:#9aa6b6;--line:#2c3542;--accent:#6aa5ff;
---sup:#5ed39a;--supbg:#12301f;--ref:#ff8d82;--refbg:#3a1a18;--nei:#f2c26b;--neibg:#33290f;--warn:#f0a35c}}
+:root{--bg:#f4f8fd;--card:#fff;--ink:#10243e;--mute:#5b6b80;--line:#dbe6f3;--accent:#005596;--accent2:#1479c9;--deep:#00396b;--soft:#e8f1fb;
+--sup:#146c43;--supbg:#e3f4ea;--ref:#b42318;--refbg:#fdeceb;--nei:#8a5a00;--neibg:#fff3d6;--warn:#b54708;--shadow:0 10px 30px rgba(11,79,158,.10)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1624;--card:#111f33;--ink:#e6eef9;--mute:#9db0c6;--line:#243a57;--accent:#6aa9f5;--accent2:#4f93e6;--deep:#cfe3fb;--soft:#16294a;
+--sup:#5ed39a;--supbg:#12301f;--ref:#ff8d82;--refbg:#3a1a18;--nei:#f2c26b;--neibg:#33290f;--warn:#f0a35c;--shadow:0 10px 30px rgba(0,0,0,.35)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1000px;margin:0 auto;padding:24px 16px 64px}
-h1{font-size:1.35rem;margin:0 0 4px}
-.sub{color:var(--mute);margin:0 0 20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
-label{display:block;font-size:.85rem;color:var(--mute);margin-bottom:4px}
-textarea,input[type=date]{width:100%;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:9px 10px}
-textarea{min-height:76px;resize:vertical}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.nav{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid transparent}
+.nav .in{max-width:1040px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--deep);letter-spacing:-.01em}
+.brand .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent2),var(--accent));display:grid;place-items:center}
+.nav .links{display:flex;gap:6px;font-size:.88rem}
+.nav .links a{color:var(--mute);text-decoration:none;padding:6px 12px;border-radius:999px}
+.nav .links a:hover{background:var(--soft);color:var(--accent)}
+.hero{position:relative;overflow:hidden;text-align:center;padding:56px 20px 72px;
+ background:radial-gradient(900px 380px at 50% -10%,rgba(31,120,209,.22),transparent 70%),linear-gradient(180deg,var(--soft),var(--bg))}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;z-index:0}
+.hero:before{width:380px;height:380px;left:-150px;top:30px;background:radial-gradient(circle at 30% 30%,#8ec1ff,#1f78d1 60%,transparent 70%)}
+.hero:after{width:320px;height:320px;right:-130px;top:90px;background:radial-gradient(circle at 70% 30%,#b6d9ff,#0b4f9e 60%,transparent 70%)}
+.hero>*{position:relative;z-index:1}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:.8rem;color:var(--accent);background:var(--card);border:1px solid var(--line);padding:4px 12px;border-radius:999px;box-shadow:var(--shadow)}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:18px auto 12px;max-width:760px;letter-spacing:-.025em;color:var(--deep)}
+h1 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;color:var(--accent2)}
+.sub{color:var(--mute);max-width:620px;margin:0 auto 28px}
+form.card{max-width:780px;margin:0 auto;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+label{display:block;font-size:.78rem;color:var(--mute);margin:0 0 4px 2px}
+textarea,input[type=date]{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:11px 14px;outline:none}
+textarea:focus,input[type=date]:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(31,120,209,.18)}
+textarea{min-height:84px;resize:vertical}
 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-top:12px}
 .row>div{flex:1 1 170px}
-button{font:inherit;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:9px 16px;cursor:pointer}
-button.ghost{background:transparent;color:var(--accent)}
+button{font:inherit;font-weight:600;border:0;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;border-radius:999px;padding:11px 26px;cursor:pointer;box-shadow:0 6px 16px rgba(0,85,150,.32)}
+button:hover{filter:brightness(1.07)}
 button:disabled{opacity:.55;cursor:wait}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.chip{font-size:.82rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer;text-align:left}
-.chip:hover{border-color:var(--accent)}
-.cols{display:grid;gap:16px;grid-template-columns:1fr}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-size:.8rem;font-weight:400;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer;text-align:left;box-shadow:none}
+.chip:hover{border-color:var(--accent2);color:var(--accent);filter:none}
+.chk{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:.88rem;margin:0;padding-bottom:10px}
+main{max-width:1040px;margin:0 auto;padding:0 20px 56px}
+.cols{display:grid;gap:18px;grid-template-columns:1fr;margin-top:-26px;position:relative}
 .cols.two{grid-template-columns:1fr 1fr}
-@media(max-width:760px){.cols.two{grid-template-columns:1fr}}
-.verdict{display:inline-block;font-weight:600;padding:3px 12px;border-radius:999px;font-size:.95rem}
+@media(max-width:760px){.cols.two{grid-template-columns:1fr}.nav .links{display:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.verdict{display:inline-block;font-weight:700;padding:5px 16px;border-radius:999px;font-size:1rem}
 .v-SUPPORTED{background:var(--supbg);color:var(--sup)}
 .v-REFUTED{background:var(--refbg);color:var(--ref)}
 .v-NOT_ENOUGH_EVIDENCE{background:var(--neibg);color:var(--nei)}
-.meta{color:var(--mute);font-size:.82rem;margin-top:6px}
-h3{font-size:.95rem;margin:16px 0 6px}
+.meta{color:var(--mute);font-size:.82rem;margin-top:8px}
+h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin:20px 0 8px}
 ul.atoms{margin:0;padding-left:20px}
-.ev{border:1px solid var(--line);border-left-width:4px;border-radius:8px;padding:9px 11px;margin-bottom:8px;font-size:.9rem}
+.ev{border:1px solid var(--line);border-left-width:4px;border-radius:12px;padding:10px 13px;margin-bottom:8px;font-size:.9rem;background:var(--bg)}
 .ev.for{border-left-color:var(--sup)}.ev.against{border-left-color:var(--ref)}.ev.bad{border-left-color:var(--warn);background:var(--neibg)}
-.ev .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;color:var(--mute);word-break:break-all}
+.ev .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.76rem;color:var(--mute);word-break:break-all}
 .ev q{display:block;margin-top:4px}
 .ev .snip{color:var(--mute);margin-top:4px;font-size:.82rem}
 .warn{color:var(--warn);font-size:.85rem;margin-top:8px}
 .err{color:var(--ref)}
 .empty{color:var(--mute);font-size:.88rem}
-a{color:var(--accent)}
-details{margin-top:12px}
+a{color:var(--accent2)}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--mute);font-size:.85rem}
+section.how{max-width:1040px;margin:0 auto;padding:40px 20px 8px}
+section.how h2{text-align:center;font-size:1.5rem;letter-spacing:-.02em;color:var(--deep);margin:0 0 6px}
+section.how p.lead{text-align:center;color:var(--mute);margin:0 0 22px}
+.grid3{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.grid3{grid-template-columns:1fr}}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.feat .n{width:34px;height:34px;border-radius:11px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-weight:700;margin-bottom:10px}
+.feat h4{margin:0 0 4px;font-size:1rem;color:var(--deep)}
+.feat p{margin:0;color:var(--mute);font-size:.88rem}
+footer{max-width:1040px;margin:0 auto;padding:24px 20px 40px;color:var(--mute);font-size:.8rem;text-align:center}
+
+/* ===== glass ===== */
+body{background:#dbe7f8;position:relative;min-height:100vh}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
+ background:
+  radial-gradient(40% 36% at 12% 14%,#0062b8 0%,rgba(0,98,184,0) 70%),
+  radial-gradient(34% 32% at 88% 10%,#4db3ff 0%,rgba(77,179,255,0) 70%),
+  radial-gradient(38% 34% at 80% 62%,#005596 0%,rgba(0,85,150,0) 72%),
+  radial-gradient(34% 30% at 8% 70%,#8fd0ff 0%,rgba(143,208,255,0) 70%),
+  radial-gradient(30% 26% at 50% 100%,#c9b8ff 0%,rgba(201,184,255,0) 70%);
+ filter:blur(26px) saturate(125%)}
+.hero{background:none}
+.hero:before,.hero:after{display:none}
+.card,.feat,form.card,.nav,.pill{
+ background:rgba(255,255,255,.42);
+ -webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);
+ border:1px solid rgba(255,255,255,.75);
+ box-shadow:0 10px 36px rgba(8,58,120,.20),inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(255,255,255,.25)}
+.nav{background:rgba(255,255,255,.35);border-radius:0 0 20px 20px;border-top:0}
+.nav .in{padding:10px 20px}
+.pill{background:rgba(255,255,255,.55)}
+textarea,input[type=date]{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 3px rgba(8,58,120,.10)}
+.chip{background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.85)}
+.ev{background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.8)}
+.ev.bad{background:rgba(255,243,214,.75)}
+.feat .n{background:rgba(255,255,255,.7)}
+button{box-shadow:0 8px 20px rgba(0,85,150,.38),inset 0 1px 0 rgba(255,255,255,.35)}
+h1{text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.sub,.meta,label,.empty{color:#34506f}
+footer{color:#34506f}
+section.how h2{color:#00396b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+ --ink:#e9f1fc;--mute:#a9bbd2}
+ body{background:#071225}
+ body::before{filter:blur(30px) saturate(115%);opacity:.8}
+ .card,.feat,form.card,.nav,.pill{background:rgba(16,32,58,.50);border-color:rgba(255,255,255,.14);
+  box-shadow:0 10px 36px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18)}
+ .nav{background:rgba(16,32,58,.45)}
+ textarea,input[type=date]{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+ .chip{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}
+ .ev{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+ .sub,.meta,label,.empty,footer{color:#a9bbd2}
+ section.how h2,h1{color:#e9f1fc}
+ h1{text-shadow:none}
+ .feat .n{background:rgba(255,255,255,.12);color:#9cc8ff}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .card,.feat,form.card,.nav,.pill{background:rgba(255,255,255,.92)}}
+
+/* ===== warna verdict: teal, magenta, amber ===== */
+.verdict{border:1px solid transparent;letter-spacing:.01em}
+.v-SUPPORTED{color:#067a69;background:rgba(45,212,191,.22);border-color:rgba(45,212,191,.65);box-shadow:0 0 16px rgba(45,212,191,.38)}
+.v-REFUTED{color:#b0125b;background:rgba(236,72,153,.16);border-color:rgba(236,72,153,.6);box-shadow:0 0 16px rgba(236,72,153,.34)}
+.v-NOT_ENOUGH_EVIDENCE{color:#8f5f00;background:rgba(255,196,64,.28);border-color:rgba(245,178,40,.7);box-shadow:0 0 16px rgba(255,196,64,.40)}
+.ev.for{border-left-color:#2dd4bf}
+.ev.against{border-left-color:#ec4899}
+.ev.bad{border-left-color:#ffbf3f;background:rgba(255,226,150,.45)}
+@media (prefers-color-scheme:dark){
+ .v-SUPPORTED{color:#5ff2d6;background:rgba(45,212,191,.16);box-shadow:0 0 20px rgba(45,212,191,.45)}
+ .v-REFUTED{color:#ff7ab8;background:rgba(236,72,153,.16);box-shadow:0 0 20px rgba(236,72,153,.45)}
+ .v-NOT_ENOUGH_EVIDENCE{color:#ffd36b;background:rgba(255,196,64,.15);box-shadow:0 0 20px rgba(255,196,64,.40)}
+ .ev.bad{background:rgba(255,196,64,.12)}}
 </style>
 </head>
 <body>
-<main>
-<h1>Pemeriksa Fakta Temporal: kebijakan moneter Bank Indonesia</h1>
-<p class="sub">Verifikasi klaim terhadap bukti yang sudah terbit pada tanggal acuan (<em>as_of</em>). Jawaban: didukung, dibantah, atau bukti tidak cukup.</p>
+<header class="nav"><div class="in">
+  <div class="brand"><span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>Cek Fakta Moneter</div>
+  <nav class="links"><a href="#cek">Periksa klaim</a><a href="#cara">Cara kerja</a><a href="/docs">API</a></nav>
+</div></header>
 
-<form class="card" id="f">
-  <label for="claim">Klaim</label>
-  <textarea id="claim" maxlength="600" required placeholder="Contoh: BI-Rate berada di level 5,75% per akhir Juli 2025."></textarea>
-  <div class="row">
-    <div><label for="asof">Tanggal acuan (as_of)</label><input type="date" id="asof" required></div>
-    <div id="asof2wrap" hidden><label for="asof2">Tanggal pembanding</label><input type="date" id="asof2"></div>
-    <div style="flex:0 0 auto;display:flex;gap:8px;align-items:center">
-      <label style="margin:0;display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="cmp"> Bandingkan dua tanggal</label>
+<section class="hero" id="cek">
+  <span class="pill">Proyek akademik NLP dan IR</span>
+  <h1>Periksa klaim. Tentukan tanggalnya. <em>Lihat buktinya.</em></h1>
+  <p class="sub">Verifikasi klaim kebijakan moneter Bank Indonesia terhadap bukti yang sudah terbit pada tanggal acuan (<em>as_of</em>). Jawaban: didukung, dibantah, atau bukti tidak cukup.</p>
+
+  <form class="card" id="f">
+    <label for="claim">Klaim</label>
+    <textarea id="claim" maxlength="600" required placeholder="Contoh: BI-Rate berada di level 5,75% per akhir Juli 2025."></textarea>
+    <div class="row">
+      <div><label for="asof">Tanggal acuan (as_of)</label><input type="date" id="asof" required></div>
+      <div id="asof2wrap" hidden><label for="asof2">Tanggal pembanding</label><input type="date" id="asof2"></div>
+      <div style="flex:0 0 auto"><label class="chk"><input type="checkbox" id="cmp"> Bandingkan dua tanggal</label></div>
+      <div style="flex:0 0 auto"><button id="go" type="submit">Verifikasi</button></div>
     </div>
-    <div style="flex:0 0 auto"><button id="go" type="submit">Verifikasi</button></div>
-  </div>
-  <div class="chips" id="chips" aria-label="Contoh klaim"></div>
-  <div class="warn" id="formwarn" role="status"></div>
-</form>
+    <div class="chips" id="chips" aria-label="Contoh klaim"></div>
+    <div class="warn" id="formwarn" role="status"></div>
+  </form>
+</section>
 
-<div id="out" class="cols" aria-live="polite"></div>
-<p class="meta" id="foot"></p>
+<main>
+  <div id="out" class="cols" aria-live="polite"></div>
 </main>
+
+<section class="how" id="cara">
+  <h2>Cara kerja</h2>
+  <p class="lead">Setiap jawaban selalu bertanggal dan bisa ditelusuri ke sumbernya.</p>
+  <div class="grid3">
+    <div class="feat"><div class="n">1</div><h4>Ambil bukti bertanggal</h4><p>Pencarian hibrida (BM25 dan dense) dengan penyaringan: hanya dokumen yang rilisnya tidak melewati tanggal acuan.</p></div>
+    <div class="feat"><div class="n">2</div><h4>Verifikasi klaim</h4><p>Model memecah klaim dan memutuskan didukung, dibantah, atau bukti tidak cukup.</p></div>
+    <div class="feat"><div class="n">3</div><h4>Penjelasan dan sitasi</h4><p>Setiap jawaban memuat rasional, kutipan, id dokumen, tanggal rilis, dan jejak permintaan.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div id="foot"></div>
+  <div>Proyek mata kuliah NLP dan IR, Universitas Sebelas Maret. Tidak berafiliasi dengan Bank Indonesia dan bukan produk resmi Bank Indonesia. Jawaban dihasilkan model dan dapat keliru; periksa kutipan sumbernya.</div>
+</footer>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
